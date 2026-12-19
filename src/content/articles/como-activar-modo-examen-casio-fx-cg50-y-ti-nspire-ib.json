@@ -1,0 +1,166 @@
+{
+  "id": 33,
+  "slug": "como-activar-modo-examen-casio-fx-cg50-y-ti-nspire-ib",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Activar y Salir del Modo Examen en Casio fx-CG50 y TI-Nspire",
+  "metaDescription": "Tutorial paso a paso para activar el Modo Examen IB sin bloquear funciones permitidas y cómo desbloquearlo al terminar la prueba.",
+  "primaryKeyword": "modo examen casio fx-cg50 ti-nspire",
+  "secondaryKeywords": [
+    "modo examen casio fx-cg50 ti-nspire espana",
+    "modo examen casio fx-cg50 ti-nspire latinoamerica",
+    "guia modo examen casio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre modo examen casio fx-cg50 ti-nspire en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-CG50",
+    "TI-Nspire CX II-T"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (IB), Bachillerato y Preparatoria",
+    "budgetTier": "Guía técnica sin coste adicional",
+    "compatibility": "Casio fx-CG50 (OS 3.10+) y Texas Instruments TI-Nspire CX II-T",
+    "durability": "Aplicable en todos los exámenes oficiales del ciclo IB"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "7 min de lectura",
+  "wordCount": 1299,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para activar el Modo Examen en la Casio fx-CG50 hay que apagarla y pulsar simultáneamente COS, 7 y AC/ON; para salir se requiere conectarla por USB a un ordenador o a otra calculadora fuera de modo examen. En la TI-Nspire CX II-T se pulsa ESC y ON al encenderla y se desbloquea mediante cable USB o el software TI-Nspire Student.",
+  "sections": [
+    {
+      "id": "por-que-exige-ib-modo-examen",
+      "heading": "Por qué el Bachillerato Internacional exige el Modo Examen y qué bloquea exactamente",
+      "level": 2,
+      "paragraphs": [
+        "Los exámenes de Matemáticas (Análisis y Enfoques, y Aplicaciones e Interpretación), Física y Química del Programa del Diploma IB permiten el uso de calculadoras gráficas de pantalla a color, siempre que no almacenen apuntes en texto, programas en Python con fórmulas ni librerías externas. El Modo Examen no borra la memoria del estudiante de forma permanente: crea un entorno aislado temporal que oculta las carpetas personales y desactiva únicamente las aplicaciones prohibidas.",
+        "Tanto en colegios privados de España como en instituciones bilingües de México, Colombia, Perú o Argentina, los supervisores revisan visualmente cada calculadora antes de repartir los cuadernillos. En la Casio fx-CG50 aparece un marco verde parpadeante alrededor de la pantalla y una letra 'E' en la esquina superior; en la TI-Nspire CX II-T parpadea un LED verde o amarillo en el borde superior del chasis."
+      ],
+      "bullets": [
+        "Oculta archivos de texto, notas e imágenes guardadas en la memoria flash.",
+        "Desactiva aplicaciones de terceros, Python, geometría dinámica avanzada y comunicación inalámbrica.",
+        "Mantiene operativas las funciones gráficas, estadísticas, matrices, distribuciones de probabilidad y cálculo numérico.",
+        "Registra la hora de activación para que el coordinador IB confirme que no se reinició durante la prueba."
+      ]
+    },
+    {
+      "id": "activar-modo-examen-casio-fx-cg50",
+      "heading": "Paso a paso para activar y salir del Modo Examen en la Casio fx-CG50",
+      "level": 2,
+      "paragraphs": [
+        "Antes de acudir al aula, conviene comprobar en la opción System que la Casio fx-CG50 tenga instalado al menos el sistema operativo 3.10 o superior (idealmente 3.80), ya que las versiones más recientes integran el perfil específico 'IB Exam Mode' con las restricciones exactas del reglamento vigente.",
+        "El procedimiento de entrada toma menos de quince segundos y no requiere cable ni ordenador. El alumno debe asegurarse de que las pilas AAA estén por encima del 50 % de carga para evitar apagados inesperados durante el examen."
+      ],
+      "bullets": [
+        "Paso 1: Apaga completamente la calculadora pulsando SHIFT y AC/ON.",
+        "Paso 2: Mantén pulsadas al mismo tiempo las teclas COS y 7, y sin soltarlas presiona AC/ON.",
+        "Paso 3: En la pantalla aparecerá el aviso 'Enter Examination Mode?'; pulsa F1 (Yes) y luego F2 (Continue) para confirmar.",
+        "Paso 4: Verifica que el borde verde rodea la pantalla. Para salir tras las 12 horas reglamentarias o inmediatamente en casa, conecta la fx-CG50 a un PC o Mac mediante cable Mini-USB (o a otra fx-CG50 desbloqueada) y transfiere cualquier archivo vacío o usa el modo USB Flash."
+      ],
+      "callout": {
+        "label": "Advertencia para exámenes consecutivos",
+        "text": "La Casio fx-CG50 permanece bloqueada durante 12 horas si no se conecta por cable USB. Si tu hijo tiene Paper 1 por la mañana y Paper 2 por la tarde, no necesita desbloquearla entre pruebas; al contrario, debe conservar el marco verde intacto."
+      }
+    },
+    {
+      "id": "activar-modo-examen-ti-nspire-cx-ii-t",
+      "heading": "Cómo activar y desbloquear el Modo Examen en la TI-Nspire CX II-T",
+      "level": 2,
+      "paragraphs": [
+        "En la Texas Instruments TI-Nspire CX II-T (el modelo no-CAS homologado para el IB en Europa y Latinoamérica), el Modo Examen —llamado Press-to-Test— permite elegir qué funciones desactivar mediante casillas de verificación. Para las pruebas del IB, el coordinador suele indicar qué casillas deben quedar marcadas antes de pulsar Enter.",
+        "A diferencia de la Casio, la TI-Nspire funciona con batería recargable de litio interna. Es indispensable cargarla al 100 % la noche anterior, porque si se agota por completo durante la semana de exámenes, el alumno perderá tiempo valioso esperando a que el centro le preste una unidad de respaldo."
+      ],
+      "bullets": [
+        "Paso 1: Con la calculadora apagada, mantén pulsada la tecla ESC y presiona el botón ON (casita) durante dos segundos.",
+        "Paso 2: Selecciona las restricciones indicadas por el profesor o elige directamente el perfil preconfigurado para IB si el OS 5.4+ está instalado.",
+        "Paso 3: Pulsa Enter en 'Enter Press-to-Test'. La calculadora se reiniciará y el LED superior comenzará a parpadear en verde o ámbar.",
+        "Paso 4: Para salir del Modo Examen, conecta la calculadora al ordenador con el cable USB y abre TI-Nspire Student Software (o conecta dos TI-Nspire con el cable unit-to-unit) y selecciona 'Exit Press-to-Test' o envía un archivo llamado 'Exit Test Mode.tns'."
+      ]
+    },
+    {
+      "id": "comparativa-modo-examen-casio-vs-ti",
+      "heading": "Diferencias prácticas entre Casio fx-CG50 y TI-Nspire CX II-T durante la prueba",
+      "level": 2,
+      "paragraphs": [
+        "Aunque ambos modelos cumplen estrictamente con la normativa del Bachillerato Internacional, la experiencia operativa frente al tribunal de examen varía bastante. La siguiente tabla resume los detalles que más dudas generan entre padres y estudiantes durante las semanas de simulacros y exámenes finales."
+      ],
+      "table": {
+        "caption": "Comparativa operativa del Modo Examen en los dos modelos homologados más usados en IB",
+        "headers": [
+          "Característica",
+          "Casio fx-CG50",
+          "TI-Nspire CX II-T"
+        ],
+        "rows": [
+          [
+            "Combinación de activación",
+            "Apagada + COS + 7 + AC/ON",
+            "Apagada + ESC + ON"
+          ],
+          [
+            "Indicador visual para el supervisor",
+            "Marco verde en pantalla e icono 'E'",
+            "LED parpadeante verde/ámbar superior"
+          ],
+          [
+            "Desbloqueo sin ordenador",
+            "Automático tras 12 horas o vía cable a otra Casio",
+            "Solo vía cable a otra TI-Nspire o mediante PC/Mac"
+          ],
+          [
+            "Tipo de cable requerido",
+            "USB-A a Mini-USB (incluido en caja)",
+            "USB-A a Mini-USB o Micro-USB según revisión"
+          ],
+          [
+            "Alimentación crítica en examen",
+            "4 pilas AAA alcalinas (lleva repuesto en el estuche)",
+            "Batería interna recargable (cargar noche previa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "errores-frecuentes-dia-del-examen",
+      "heading": "Errores frecuentes antes de entrar al examen y cómo evitarlos en casa",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más habitual ocurre cuando el estudiante activa el Modo Examen por primera vez en el pasillo cinco minutos antes de la prueba y descubre que ha olvidado actualizar el sistema operativo o que ha pulsado una combinación equivocada y ha borrado sus ajustes de idioma y radianes. Practicar la activación y la salida dos semanas antes en casa elimina por completo ese estrés.",
+        "También conviene revisar que la configuración de ángulos (Radianes vs Grados sexagesimales) quede tal como la pide el examen, ya que al entrar en Modo Examen algunas unidades restablecen los valores de fábrica en modo Radianes. Verificar este ajuste en el primer minuto del Paper 2 evita errores de cálculo en trigonometría."
+      ],
+      "bullets": [
+        "Actualizar el firmware desde la web oficial de Casio o Texas Instruments al menos un mes antes de mayo o noviembre.",
+        "Guardar el cable USB original en casa para desbloquear la calculadora cuando terminen todas las convocatorias.",
+        "Comprobar el modo de ángulo (DEG o RAD) nada más recibir la autorización para empezar a escribir."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El Modo Examen borra los apuntes o programas que mi hijo tenía guardados?",
+      "answer": "No los borra de forma definitiva. Tanto en la Casio fx-CG50 como en la TI-Nspire CX II-T, el Modo Examen oculta temporalmente la carpeta de documentos personales y desactiva aplicaciones restringidas. Cuando la prueba termina y se desbloquea la calculadora conectándola al ordenador, todos los archivos anteriores vuelven a estar accesibles."
+    },
+    {
+      "question": "¿Qué pasa si la Casio fx-CG50 se queda bloqueada más de 12 horas sin cable?",
+      "answer": "Si no tienes a mano el cable Mini-USB ni un ordenador, la Casio fx-CG50 sale del Modo Examen automáticamente al cumplirse 12 horas desde la activación, siempre que no se vuelva a reiniciar el modo antes. Con el cable USB conectado a un PC en modo almacenamiento masivo, el desbloqueo es inmediato."
+    },
+    {
+      "question": "¿Sirve el mismo procedimiento para exámenes de Selectividad/EBAU en España?",
+      "answer": "En la mayoría de comunidades autónomas de España las calculadoras gráficas programables están prohibidas en la EBAU/PAU, incluso con Modo Examen activado. Solo en algunas comunidades concretas se permiten modelos científicos no programables como la Casio fx-991SP CW. Conviene consultar la normativa autonómica antes de llevar una gráfica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

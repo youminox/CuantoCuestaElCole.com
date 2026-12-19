@@ -1,0 +1,258 @@
+{
+  "id": 228,
+  "slug": "mejores-sets-dibujo-tecnico-reglas-compas-secundaria",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "utiles-escolares-y-zona-de-estudio",
+  "title": "Mejores Kits de Dibujo Técnico (Escuadra, Cartabón y Compás)",
+  "metaDescription": "Selección de reglas sin bisel, compases con rueda central y portaminas calibrados (Staedtler, Faber-Castell, Rotring) para tecnología y plástica.",
+  "primaryKeyword": "kits dibujo tecnico secundaria",
+  "secondaryKeywords": [
+    "kits dibujo tecnico secundaria espana",
+    "kits dibujo tecnico secundaria latinoamerica",
+    "comparativa kits dibujo tecnico amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en analizar y comparar Staedtler Mars Comfort 552, Faber-Castell Set Geometría, Rotring Tikky en Amazon.",
+  "amazonBrandsModels": [
+    "Staedtler Mars Comfort 552",
+    "Faber-Castell Set Geometría",
+    "Rotring Tikky"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria (ESO) y Bachillerato Técnico",
+    "budgetTier": "15 – 40 € / USD por kit completo",
+    "compatibility": "Tecnología, Plástica y Dibujo Técnico (Amazon.es / .com)",
+    "durability": "Todo el ciclo de Secundaria y Bachillerato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-06",
+  "publishedAt": "2027-03-06",
+  "updatedAt": "2027-03-06",
+  "readTime": "9 min de lectura",
+  "wordCount": 1860,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para Tecnología y Dibujo Técnico en Secundaria y Bachillerato, el compás más fiable es el Staedtler Mars Comfort 552 con rueda central de ajuste fino, combinado con un juego de escuadra y cartabón sin bisel ni graduación de Faber-Castell o Staedtler (25–32 cm) y un portaminas calibrado Rotring Tikky de 0,5 mm. Esta combinación evita arcos movidos y manchas de tinta al trazar paralelas.",
+  "comparisonTable": {
+    "caption": "Comparativa de herramientas y sets de dibujo técnico escolar en Amazon",
+    "headers": [
+      "Producto / Marca",
+      "Tipo de pieza",
+      "Característica clave",
+      "Etapa recomendada",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Staedtler Mars Comfort 552",
+        "Compás de precisión",
+        "Rueda central, brazos articulados, alargadera",
+        "ESO y Bachillerato",
+        "18–26 € / USD"
+      ],
+      [
+        "Faber-Castell Set Geometría",
+        "Regla, escuadra, cartabón, transportador",
+        "Metacrilato transparente / sin bisel",
+        "Secundaria y Bachillerato",
+        "10–16 € / USD"
+      ],
+      [
+        "Rotring Tikky (0,5 mm / set)",
+        "Portaminas técnico",
+        "Cuerpo triangular ergonómico, manguito fijo",
+        "Secundaria y Bachillerato",
+        "6–14 € / USD"
+      ],
+      [
+        "Staedtler Mars 567 Set Escolar",
+        "Escuadra y cartabón técnicos",
+        "Sin bisel ni escala (norma Dibujo Técnico)",
+        "Bachillerato Tecnológico",
+        "12–18 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Staedtler Mars Comfort 552",
+      "badge": "Mejor Compás Escolar",
+      "bestFor": "Trazar circunferencias y tangencias exactas sin que se abra la pata en mitad del giro",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": [
+        "Sistema de husillo con rueda central de ajuste milimétrico",
+        "Dos brazos articulados + adaptador universal para estilógrafo",
+        "Diámetro máximo de círculo 350 mm (hasta 585 mm con alargadera)",
+        "Estuche rígido con caja de minas de repuesto y aguja"
+      ],
+      "pros": [
+        "La rueda central bloquea el radio con firmeza: no cede al apretar sobre el papel",
+        "Incluye alargadera para arcos grandes de Bachillerato",
+        "Punta con tope antideslizante que no rasga la lámina A4"
+      ],
+      "cons": [
+        "Más caro que un compás escolar básico sin tornillo central",
+        "Si se aprieta en exceso el tornillo de la mina sin cuidado puede pasarse de rosca"
+      ],
+      "analysis": "Quien haya intentado hacer láminas de tangencias con un compás barato de papelería sabe lo frustrante que es ver cómo las patas se abren dos milímetros justo al cerrar la circunferencia. El Staedtler Mars Comfort 552 elimina ese problema gracias a su husillo con rueda central dentada y doble brazo articulado, que permite mantener la aguja y la mina perpendiculares al papel. Viene dentro de un estuche plástico con tapa abatible, cajita de minas de recambio y barra alargadera para círculos de gran radio en Bachillerato. Es una compra única: bien cuidado, acompaña al estudiante desde 1.º de ESO hasta Selectividad o la universidad técnica.",
+      "queryES": "Staedtler Mars Comfort 552 compas",
+      "queryUS": "Staedtler Mars Comfort 552 compass"
+    },
+    {
+      "name": "Faber-Castell Set de Geometría Escolar",
+      "badge": "Mejor Set de Reglas",
+      "bestFor": "Estudiantes de Secundaria que necesitan regla de 30 cm, escuadra, cartabón y transportador",
+      "gradeLevel": "Primaria alta y Secundaria",
+      "priceRange": "10–16 € / USD",
+      "keySpecs": [
+        "4 piezas: regla 30 cm, escuadra, cartabón y transportador 180°",
+        "Plástico transparente de alta resistencia a los arañazos",
+        "Grabado numérico nítido resistente al roce",
+        "Funda protectora transparente incluida"
+      ],
+      "pros": [
+        "Transparencia excelente para alinear aristas de trazos previos",
+        "Precio contenido para traer las cuatro piezas básicas del curso",
+        "No se amarillea con facilidad ni se deforma en la mochila"
+      ],
+      "cons": [
+        "Algunos sets escolares básicos traen bisel o graduación: revisa si tu profesor exige sin bisel",
+        "Conviene guardarlas en carpeta rígida para que no se partan las puntas"
+      ],
+      "analysis": "Para las asignaturas de Matemáticas, Plástica y Tecnología de Secundaria, el set de geometría de Faber-Castell ofrece un equilibrio muy sólido entre visibilidad, rigidez del plástico y precio. A diferencia de las reglas flexibles económicas que se doblan cuando el alumno presiona el lápiz, las piezas de Faber-Castell mantienen un canto recto fiable para trazar paralelas y perpendiculares limpias. Es importante verificar el listado del centro antes de pedirlo: en Tecnología de ESO suele aceptarse perfectamente el set graduado, mientras que en Dibujo Técnico de Bachillerato muchos docentes exigen escuadra y cartabón completamente lisos (sin milímetros impresos ni bisel).",
+      "queryES": "Faber-Castell set geometria escuadra cartabon",
+      "queryUS": "Faber-Castell geometry set"
+    },
+    {
+      "name": "Rotring Tikky Portaminas (0,5 mm / Kit)",
+      "badge": "Mejor Portaminas Técnico",
+      "bestFor": "Líneas finas de construcción y trazado limpio en láminas A4 y A3",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "6–14 € / USD",
+      "keySpecs": [
+        "Punta metálica fija para apoyar contra el canto de la regla",
+        "Cuerpo ligero de agarre triangular con grip de goma suave",
+        "Disponible en calibres 0,35 / 0,5 / 0,7 mm (código de color ISO)",
+        "Goma integrada bajo el pulsador y clip metálico"
+      ],
+      "pros": [
+        "La puntera metálica guía el trazo pegado a la escuadra sin gastar el plástico",
+        "Muy ligero para sesiones largas de láminas sin fatiga en los dedos",
+        "Precio accesible y recambios de minas HB/2H fáciles de encontrar"
+      ],
+      "cons": [
+        "La punta fina de 0,5 mm puede doblarse si cae de pico al suelo",
+        "La goma trasera es solo de emergencia; hace falta goma blanca aparte"
+      ],
+      "analysis": "Dibujar láminas técnicas con un lápiz de madera convencional obliga a afilar cada diez minutos si quieres mantener el grosor de línea constante. El Rotring Tikky resuelve esto con un calibre fijo de 0,5 mm (para resultados finales) o 0,35 mm / minas 2H (para líneas auxiliares suaves). Su manguito metálico rígido permite deslizar el portaminas pegado al canto de la escuadra sin que la punta se meta por debajo de la regla ni manche el metacrilato, y su agarre estriado de goma evita que los dedos suden o resbalen. Junto a una goma Staedtler Mars Plastic, marca una diferencia inmediata en la limpieza del trabajo entregado.",
+      "queryES": "Rotring Tikky 0.5 portaminas",
+      "queryUS": "Rotring Tikky mechanical pencil 0.5"
+    },
+    {
+      "name": "Staedtler Mars 567 Escuadra y Cartabón Técnicos",
+      "badge": "Mejor para Bachillerato Técnico",
+      "bestFor": "Estudiantes de Dibujo Técnico en Bachillerato que trabajan con escuadra y cartabón sin bisel",
+      "gradeLevel": "4.º ESO y Bachillerato",
+      "priceRange": "12–18 € / USD",
+      "keySpecs": [
+        "Metacrilato verde o transparente de 2,5–3 mm de espesor",
+        "Cantos rectos sin bisel ni numeración grabada",
+        "Tamaño habitual 25 o 32 cm de hipotenusa",
+        "Ángulos calibrados de 45° y 30°/60° de alta precisión"
+      ],
+      "pros": [
+        "Cumple con la exigencia estricta de exámenes de Dibujo Técnico y EBAU/Selectividad",
+        "El grosor del metacrilato facilita deslizar una pieza sobre otra sin montarse",
+        "Sin tintas ni relieves que distorsionen la visión de la lámina"
+      ],
+      "cons": [
+        "No incluye regla milimetrada ni transportador aparte",
+        "Más frágil ante caídas que el plástico flexible"
+      ],
+      "analysis": "Cuando el estudiante pasa a Dibujo Técnico de Bachillerato, las reglas escolares con bisel (borde inclinado) dejan de servir porque al apoyar la escuadra contra el cartabón para deslizar paralelas, el bisel hace que una regla se monte encima de la otra y pierda el ángulo. El juego Staedtler Mars 567 en metacrilato plano de 25 o 32 cm sin numeración está pensado justo para esa técnica de deslizamiento preciso. Su transparencia permite ver las aristas ocultas debajo y la ausencia de escalas impresas evita distracciones al medir con una regla milimetrada independiente o escalímetro.",
+      "queryES": "Staedtler Mars 567 escuadra cartabon sin bisel",
+      "queryUS": "Staedtler Mars set square"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-sin-bisel-y-sin-graduar",
+      "heading": "Qué significa «sin bisel» y por qué lo piden los profesores de Dibujo",
+      "level": 2,
+      "paragraphs": [
+        "En la lista de material de Tecnología o Dibujo Técnico aparece casi siempre una frase que confunde a muchos padres: «escuadra y cartabón sin bisel ni graduación». El bisel es ese rebaje inclinado en uno de los bordes de la regla. Cuando se desliza la escuadra apoyada en el cartabón para trazar rectas paralelas, un borde biselado tiende a meterse por debajo de la otra pieza, torciendo el ángulo en cuestión de milímetros.",
+        "Por su parte, la ausencia de graduación obliga al estudiante a usar la regla milimetrada aparte para medir y reservar la escuadra y el cartabón únicamente para guiar ángulos de 30°, 45°, 60° y 90°, ganando limpieza y rapidez."
+      ],
+      "callout": {
+        "label": "Regla de oro en láminas",
+        "text": "Si compras escuadra y cartabón sin escala, añade una regla metálica o de metacrilato de 30 cm para medir segmentos. Nunca uses el mismo borde para medir y cortar con cúter si la regla es de plástico."
+      }
+    },
+    {
+      "id": "compas-con-rueda-central-vs-basico",
+      "heading": "Compás escolar básico vs compás bigotera con rueda central",
+      "level": 2,
+      "paragraphs": [
+        "Los compases de fricción simple (sin tornillo en medio) sirven apenas para hacer círculos aproximados en Primaria. En cuanto el alumno debe copiar distancias exactas o enlazar arcos con rectas en Secundaria, las patas ceden al apoyarlas en la mesa y el enlace queda escalonado.",
+        "Invertir desde 1.º de ESO en un compás de rueda central (como el Staedtler Mars Comfort 552) ahorra repetir láminas enteras y dura hasta terminar el instituto si se guarda siempre en su caja rígida."
+      ],
+      "bullets": [
+        "Comprueba que las puntas puedan sustituirse o adaptarse a un portaminas/estilógrafo.",
+        "Afila la mina del compás en forma de bisel plano (con lija fina) para obtener un trazo nítido.",
+        "No uses el compás como punzón ni dejes las patas abiertas dentro del estuche."
+      ]
+    },
+    {
+      "id": "calibres-de-minas-y-gomas-tecnicas",
+      "heading": "Minas 2H vs HB y portaminas recomendados para no manchar la hoja",
+      "level": 2,
+      "paragraphs": [
+        "En Dibujo Técnico se trabaja con dos intensidades de trazo: líneas auxiliares muy finas y claras (construcción) y aristas definitivas oscuras y nítidas (solución). Usar un único lápiz blando 2B emborrona toda la lámina en cuanto pasa la escuadra por encima.",
+        "La pareja clásica que recomiendan los departamentos de Plástica consiste en un portaminas de 0,5 mm con mina dura 2H para construir, y otro de 0,5 o 0,7 mm con mina HB para repasar la solución final, acompañados de una goma blanca blanda que no levante el grano del papel."
+      ]
+    },
+    {
+      "id": "como-transportar-reglas-sin-romperlas",
+      "heading": "Cómo llevar las reglas al instituto sin partir las puntas en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "La vida útil de una escuadra de metacrilato suelta en una mochila llena de libros suele ser de dos semanas. Guarda siempre el juego de escuadra, cartabón y regla dentro de una carpeta de plástico rígido o portafolios A4/A3 con gomas, separado de las llaves o la botella de agua, y limpia sus bordes con un paño seco antes de empezar cada lámina para eliminar restos de grafito."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía de compra: arma tu kit según el curso escolar",
+    "paragraphs": [
+      "Para 1.º a 3.º de ESO (Secundaria inicial), basta con un compás de rueda central como el Staedtler Mars Comfort 552, el set de geometría Faber-Castell de 4 piezas, un portaminas Rotring Tikky de 0,5 mm y una goma blanca. Es una inversión de unos 35 euros en total que cubre varios años.",
+      "Si el estudiante cursa 4.º de ESO o Bachillerato Tecnológico, sustituye las reglas graduadas por un juego de escuadra y cartabón sin bisel de 25 o 32 cm (como Staedtler Mars 567), añade un segundo portaminas para distinguir durezas (2H y HB) y guarda todo en una carpeta rígida."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué tamaño de escuadra y cartabón recomiendan para Secundaria: 25 cm o 32 cm?",
+      "answer": "Para trabajar en láminas estándar DIN A4, el tamaño de 25 cm (medida de la hipotenusa) resulta más cómodo y cabe en carpetas normales. Si en Bachillerato van a trabajar en formato DIN A3, es preferible pasar directamente a 32 cm para poder trazar rectas largas de una sola pasada."
+    },
+    {
+      "question": "¿Vale la pena comprar un compás barato de supermercado para 1.º de ESO?",
+      "answer": "Generalmente no. Los compases sin rueda central pierden precisión tras pocos usos y frustran al alumno cuando los arcos no coinciden. Un compás de rueda central cuesta unos 20 euros y dura toda la Secundaria y Bachillerato."
+    },
+    {
+      "question": "¿Qué dureza de mina conviene comprar para Dibujo Técnico?",
+      "answer": "La combinación más práctica es 2H (dura y clara) para líneas auxiliares de construcción y HB (media) para marcar el resultado definitivo. Evita minas muy blandas como 2B porque manchan la lámina al arrastrar las reglas."
+    },
+    {
+      "question": "¿Se puede usar portaminas de 0,5 mm en lugar de lápiz de madera?",
+      "answer": "Sí, de hecho la mayoría de profesores de Secundaria y Bachillerato prefieren el portaminas de 0,5 mm porque mantiene siempre el mismo grosor de línea sin tener que sacar punta constantemente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-led-escritorio-estudiar-ninos",
+    "mejores-lapices-de-colores-escolares-calidad-precio",
+    "mejores-sillas-ergonomicas-juveniles-escritorio-estudio",
+    "mejores-cuadernos-escolares-papel-grueso-no-traspasa"
+  ]
+}

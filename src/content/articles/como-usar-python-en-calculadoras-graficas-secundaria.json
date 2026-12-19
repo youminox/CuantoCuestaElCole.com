@@ -1,0 +1,158 @@
+{
+  "id": 217,
+  "slug": "como-usar-python-en-calculadoras-graficas-secundaria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Empezar a Programar en Python con una Calculadora Gráfica",
+  "metaDescription": "Qué se puede programar en MicroPython en Casio fx-CG50, TI-84 Plus CE-T y NumWorks para reforzar algoritmos en clase.",
+  "primaryKeyword": "python en calculadora grafica escolar",
+  "secondaryKeywords": [
+    "python en calculadora grafica escolar espana",
+    "python en calculadora grafica escolar latinoamerica",
+    "guia python en calculadora padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre python en calculadora grafica escolar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "NumWorks Graphing Calculator"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "3.º–4.º ESO, Bachillerato y Programa IB",
+    "budgetTier": "Incluido de serie en modelos Python actuales",
+    "compatibility": "NumWorks, Casio fx-CG50, TI-84 Plus CE-T Python, TI-Nspire CX II",
+    "durability": "Útil en Matemáticas, Física y Tecnología"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-01",
+  "publishedAt": "2027-03-01",
+  "updatedAt": "2027-03-01",
+  "readTime": "5 min de lectura",
+  "wordCount": 1024,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Programar en Python desde una calculadora gráfica permite practicar bucles, condicionales y métodos numéricos sin depender del ordenador ni de internet. Modelos como la NumWorks, la Casio fx-CG50 y la TI-84 Plus CE-T Python Edition ejecutan MicroPython nativo: el alumno puede escribir scripts cortos en el teclado físico o transferir archivos .py desde el portátil por USB para comprobar sucesiones, probabilidades y gráficas.",
+  "sections": [
+    {
+      "id": "por-que-micropython-en-calculadoras",
+      "heading": "Qué es MicroPython y qué se puede hacer realmente en clase",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras gráficas modernas no ejecutan Python completo de escritorio con librerías pesadas como Pandas, sino MicroPython: una versión ligera del lenguaje optimizada para procesadores de bajo consumo. Para un estudiante de Secundaria o Bachillerato, resulta más que suficiente para aprender lógica de programación real.",
+        "En lugar de estudiar pseudocódigo abstracto en papel, el alumno puede programar en tres minutos un simulador de lanzamiento de dados (Ley de los Grandes Números), una búsqueda de raíces por el método de bisección, la sucesión de Fibonacci o un conversor de bases numéricas y verlo ejecutarse al instante en su pupitre."
+      ],
+      "bullets": [
+        "Módulos habituales disponibles: math, random, time y librerías gráficas propias (turtle, matplotlib/kandinsky según marca).",
+        "Sin distracciones: el estudiante programa sin notificaciones de redes sociales ni navegadores abiertos.",
+        "Portabilidad: los scripts se guardan en la memoria flash como archivos .py estándar."
+      ]
+    },
+    {
+      "id": "comparativa-experiencia-python-por-marca",
+      "heading": "NumWorks vs Casio fx-CG50 vs Texas Instruments: dónde es más cómodo programar",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas las grandes marcas incorporan Python en sus modelos recientes, la facilidad para escribir código en el teclado numérico varía muchísimo de una calculadora a otra. Escribir comillas, dos puntos o sangrías (indentación) puede ser ágil o tedioso según el diseño de menús.",
+        "Esta tabla compara la experiencia real de programación para un estudiante que empieza desde cero."
+      ],
+      "table": {
+        "caption": "Experiencia de programación Python en las principales calculadoras escolares",
+        "headers": [
+          "Calculadora",
+          "Edición de código en teclado",
+          "Conexión y carga desde PC",
+          "Librería gráfica",
+          "Facilidad para principiantes"
+        ],
+        "rows": [
+          [
+            "NumWorks",
+            "Muy ágil (autocompletado y menús claros)",
+            "WebUSB directo en navegador (sin instalar)",
+            "kandinsky, ion y turtle integradas",
+            "Excelente (la más intuitiva)"
+          ],
+          [
+            "Casio fx-CG50",
+            "Media (catálogo CHAR y funciones con SHIFT)",
+            "Memoria USB masiva (arrastrar y soltar .py)",
+            "matplotlib básica y turtle",
+            "Buena tras 1 semana de práctica"
+          ],
+          [
+            "TI-84 Plus CE-T Python",
+            "Media (teclas Fns muy bien organizadas)",
+            "Software TI Connect CE en Windows/Mac",
+            "ti_plotlib y ti_draw",
+            "Muy buena en entorno escolar"
+          ],
+          [
+            "TI-Nspire CX II-T",
+            "Cómoda (teclado alfabético inferior dedicado)",
+            "Software TI-Nspire Student",
+            "ti_plotlib y módulos avanzados",
+            "Alta (ideal si también usa CAS/Hojas)"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Ojo con el Modo Examen",
+        "text": "En exámenes oficiales como el Bachillerato Internacional (IB), el Modo Examen bloquea por defecto la aplicación de Python o impide acceder a scripts previamente guardados. Comprueba el reglamento de tu asignatura antes de confiar en un programa propio durante una prueba."
+      }
+    },
+    {
+      "id": "primeros-ejercicios-utiles-secundaria",
+      "heading": "Tres programas sencillos para empezar en 1.º de Bachillerato o 4.º ESO",
+      "level": 2,
+      "paragraphs": [
+        "El mejor modo de arrancar no es copiar código largo, sino escribir scripts de 8 a 15 líneas que resuelvan problemas reales de clase. Un primer ejercicio clásico es calcular los términos de una progresión geométrica con un bucle `for` y comprobar cuánto tarda en converger la suma.",
+        "El segundo paso ideal es usar el módulo `random` para simular 1.000 tiradas de dos dados y contar cuántas veces sale el 7, conectando Estadística y Probabilidad con programación. Y el tercer proyecto motivador es dibujar espirales o polígonos regulares usando `turtle`, lo que ayuda a visualizar ángulos exteriores e interiores."
+      ]
+    },
+    {
+      "id": "escribir-en-pc-vs-teclado-calculadora",
+      "heading": "El método híbrido: escribir en el portátil y probar en la calculadora",
+      "level": 2,
+      "paragraphs": [
+        "Teclear un programa de 40 líneas letra por letra en una calculadora puede resultar lento al principio. Por eso los profesores de Tecnología y Matemáticas recomiendan un flujo híbrido: redactar y depurar el código en el ordenador (por ejemplo, en el simulador online gratuito de NumWorks o en un editor sencillo como Thonny) y luego copiar el archivo `.py` a la calculadora mediante el cable USB.",
+        "En la Casio fx-CG50 basta con conectarla al ordenador para que aparezca como un pendrive normal y copiar el archivo en la carpeta raíz. En la NumWorks, ni siquiera hace falta instalar programas: su web oficial sincroniza los scripts desde Chrome en diez segundos."
+      ],
+      "bullets": [
+        "Mantén los nombres de archivo cortos y sin tildes ni espacios (ej. `binomio.py` o `primos.py`).",
+        "Respeta siempre la indentación de 2 o 4 espacios; las calculadoras suelen insertarla automáticamente tras dos puntos `:`).",
+        "Actualiza el firmware oficial de la calculadora al comprarla para asegurarte de tener la última versión de Python."
+      ]
+    },
+    {
+      "id": "errores-comunes-principiantes",
+      "heading": "Errores típicos al empezar y cómo resolverlos rápido",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más frecuente en estudiantes novatos es confundir la entrada de texto (`input()`) con números enteros o decimales: en Python, `input()` siempre devuelve texto, por lo que hay que envolverlo con `float(input())` o `int(input())` antes de hacer operaciones matemáticas.",
+        "Otro tropiezo habitual es olvidar que las calculadoras antiguas sin la etiqueta 'Python' (como las primeras TI-84 Plus CE no Python o Casio fx-CG20) no soportan MicroPython de forma nativa. Si vas a comprar calculadora nueva este curso, verifica que en la caja o ficha técnica figure explícitamente 'Python'."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Hace falta saber programar antes para usar Python en la calculadora?",
+      "answer": "No. Las calculadoras actuales incluyen menús de plantillas donde puedes insertar estructuras como `for`, `if/else` o `def` con dos pulsaciones sin memorizar toda la sintaxis. Empezar con pequeños cálculos matemáticos es una forma excelente de aprender lógica desde cero."
+    },
+    {
+      "question": "¿Qué calculadora gráfica es mejor si el objetivo principal es aprender Python?",
+      "answer": "La NumWorks ofrece el entorno Python más cómodo, rápido y moderno gracias a su menú limpio y su conexión directa por navegador web sin instalar software. Si el colegio exige Casio o Texas Instruments, la Casio fx-CG50 y la TI-84 Plus CE-T Python Edition cumplen perfectamente."
+    },
+    {
+      "question": "¿Se borran mis programas de Python si se agotan las pilas o la batería?",
+      "answer": "No, los archivos `.py` se almacenan en la memoria flash interna no volátil. Incluso si quitas las pilas de una Casio fx-CG50 para cambiarlas, tus programas seguirán intactos al encenderla de nuevo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

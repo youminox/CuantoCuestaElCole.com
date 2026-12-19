@@ -1,0 +1,255 @@
+{
+  "id": 196,
+  "slug": "mejores-calculadoras-sat-act-ap-colegios-americanos",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Mejores Calculadoras para Exámenes SAT, ACT y Cursos AP",
+  "metaDescription": "Qué calculadoras gráficas están aprobadas por College Board y ACT: comparativa entre TI-84 Plus CE, TI-Nspire CX II y Casio fx-CG50.",
+  "primaryKeyword": "calculadoras sat act ap",
+  "secondaryKeywords": [
+    "calculadoras sat act ap espana",
+    "calculadoras sat act ap latinoamerica",
+    "comparativa calculadoras amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en analizar y comparar TI-84 Plus CE-T, TI-Nspire CX II-T, Casio fx-CG50 en Amazon.",
+  "amazonBrandsModels": [
+    "TI-84 Plus CE-T",
+    "TI-Nspire CX II-T",
+    "Casio fx-CG50"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "High School (Grades 9–12) / SAT / ACT / AP",
+    "budgetTier": "Gama media-alta",
+    "compatibility": "College Board (SAT/AP) y ACT",
+    "durability": "5 a 7 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-19",
+  "publishedAt": "2027-02-19",
+  "updatedAt": "2027-02-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1813,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Texas Instruments TI-84 Plus CE (o CE-T en Europa) es la calculadora gráfica más segura y universal para colegios americanos porque está aprobada sin restricciones en el SAT, el ACT y todos los exámenes AP (Calculus, Statistics, Chemistry, Physics). Si buscas mejor relación calidad-precio con pantalla a color y gráficos 3D rápidos, la Casio fx-CG50 también está aceptada en SAT, ACT y AP; en cambio, la TI-Nspire CX II CAS solo sirve en SAT y AP, pero está prohibida en el ACT.",
+  "comparisonTable": {
+    "caption": "Compatibilidad oficial en SAT, ACT y exámenes AP (College Board)",
+    "headers": [
+      "Modelo",
+      "SAT (Digital)",
+      "ACT",
+      "AP Calculus / Stats",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "TI-84 Plus CE / CE-T",
+        "Aprobada",
+        "Aprobada",
+        "Aprobada",
+        "115–145 € / USD"
+      ],
+      [
+        "Casio fx-CG50 (fx-CG500 NO)",
+        "Aprobada",
+        "Aprobada",
+        "Aprobada",
+        "85–115 € / USD"
+      ],
+      [
+        "TI-Nspire CX II / CX II-T (sin CAS)",
+        "Aprobada",
+        "Aprobada",
+        "Aprobada",
+        "135–165 € / USD"
+      ],
+      [
+        "TI-Nspire CX II CAS",
+        "Aprobada",
+        "PROHIBIDA",
+        "Aprobada",
+        "145–175 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Texas Instruments TI-84 Plus CE / CE-T",
+      "badge": "Estándar #1 Colegios Americanos",
+      "bestFor": "Estudiantes en sistema estadounidense (SAT, ACT y AP) que siguen las clases paso a paso",
+      "gradeLevel": "Grades 9–12 (Secundaria alta y Bachillerato)",
+      "priceRange": "115–145 € / USD",
+      "keySpecs": [
+        "Pantalla a color retroiluminada de 2,8\" (320 x 240 px)",
+        "Batería recargable integrada de larga duración por USB",
+        "Aprobada al 100% en SAT, ACT, PSAT y todos los exámenes AP",
+        "Versión CE-T en Europa con LED indicador de modo examen"
+      ],
+      "pros": [
+        "El 90% de libros de texto americanos y profesores de AP explican con sus menús exactos",
+        "Aceptada sin excepciones tanto en ACT como en SAT y AP",
+        "Muy fina, ligera y con batería recargable de semanas de autonomía"
+      ],
+      "cons": [
+        "Gráficos más lentos y menos intuitivos que la Casio fx-CG50 o la TI-Nspire",
+        "Precio elevado para el hardware interno que monta"
+      ],
+      "analysis": "En un colegio americano o bilingüe con currículo AP, elegir la TI-84 Plus CE es jugar sobre seguro. Aunque técnicamente no es la calculadora más rápida ni la más barata, goza de una ventaja pedagógica decisiva: prácticamente todos los manuales de AP Calculus, AP Statistics y cursos preparatorios de SAT y ACT muestran las pulsaciones exactas de teclas de la TI-84. Eso evita que el alumno pierda tiempo buscando cómo hacer una regresión lineal o una distribución normal en clase mientras el profesor avanza. Además, al carecer de cálculo simbólico CAS, cumple las reglas más estrictas del ACT, evitando tener que comprar dos calculadoras distintas si el estudiante se presenta a ambas pruebas de acceso universitario estadounidense.",
+      "queryES": "Texas Instruments TI 84 Plus CE T",
+      "queryUS": "Texas Instruments TI-84 Plus CE"
+    },
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Mejor Calidad-Precio Gráfica",
+      "bestFor": "Familias que buscan ahorrar 30–40 € / USD o compatibilidad doble AP + IB",
+      "gradeLevel": "Grades 9–12 / AP / IB",
+      "priceRange": "85–115 € / USD",
+      "keySpecs": [
+        "Pantalla LCD a color de alta resolución (216 x 384 px) muy nítida",
+        "Menú visual por iconos fácil de aprender sin memorizar atajos",
+        "Gráficos 3D integrados y modo examen oficial",
+        "Aprobada en SAT, ACT, AP y Bachillerato Internacional (IB)"
+      ],
+      "pros": [
+        "Cuesta entre 25 y 40 € / USD menos que las Texas Instruments equivalentes",
+        "Representa curvas e intersecciones mucho más rápido que la TI-84 Plus CE",
+        "Funciona con 4 pilas AAA (no te deja tirado si olvidas cargarla la noche del examen)"
+      ],
+      "cons": [
+        "Menos profesores en colegios americanos conocen sus menús de memoria",
+        "Ligeramente más gruesa que la TI-84 Plus CE"
+      ],
+      "analysis": "La Casio fx-CG50 es la gran tapada frente al monopolio de Texas Instruments en las pruebas estadounidenses. Cuesta sensiblemente menos en Amazon, dibuja funciones complejas en una fracción del tiempo gracias a su procesador más rápido y organiza todas sus herramientas en iconos claros en pantalla. Está oficialmente aprobada por el College Board para el SAT y todos los AP, por el ACT y también por el Bachillerato Internacional (IB), lo que la convierte en la compra más versátil si el estudiante aún no decide en qué sistema cursará los dos últimos años. El único detalle a tener en cuenta es que funciona con pilas AAA en lugar de batería recargable, algo que muchos padres incluso prefieren porque basta llevar cuatro pilas nuevas al examen.",
+      "queryES": "Casio fx CG50 calculadora grafica",
+      "queryUS": "Casio fx-CG50 graphing calculator"
+    },
+    {
+      "name": "Texas Instruments TI-Nspire CX II / CX II-T (Sin CAS)",
+      "badge": "Más Potente Permitida en ACT",
+      "bestFor": "Estudiantes de AP Calculus BC, Física C y Estadística que quieren interfaz moderna",
+      "gradeLevel": "Grades 10–12 / AP / Universidad",
+      "priceRange": "135–165 € / USD",
+      "keySpecs": [
+        "Pantalla a color de 3,2\" con navegación tipo trackpad/cursor",
+        "Gestión de documentos por pestañas (gráfico, tabla y notas vinculados)",
+        "Aprobada en SAT, ACT, AP y exámenes IB (en versión sin CAS)",
+        "Batería recargable y software de PC incluido"
+      ],
+      "pros": [
+        "Interfaz tipo ordenador muchísimo más rápida y visual que la TI-84",
+        "Permite guardar y revisar problemas organizados por documentos en clase",
+        "La versión no-CAS sí está permitida en el examen ACT"
+      ],
+      "cons": [
+        "Curva de aprendizaje inicial mayor durante las primeras semanas",
+        "Precio más alto de toda la comparativa"
+      ],
+      "analysis": "La TI-Nspire CX II (versión estándar sin CAS, identificada como CX II o CX II-T en Europa, nunca la versión negra/azul marcada como CAS) ofrece la experiencia más moderna dentro de lo que permiten los tribunales de SAT y ACT. Su pequeño panel táctil central mueve un puntero en pantalla para arrastrar gráficos y ajustar parámetros en tiempo real, ayudando a entender conceptos de cálculo y estadística de forma visual. Si el estudiante va a cursar AP Calculus BC o ingeniería posteriormente, la potencia de la Nspire CX II marca una diferencia notable frente a la veterana TI-84, aunque conviene confirmar que no adquieres por error la variante CAS si planeas hacer el ACT.",
+      "queryES": "TI Nspire CX II T",
+      "queryUS": "Texas Instruments TI-Nspire CX II"
+    },
+    {
+      "name": "TI-Nspire CX II CAS",
+      "badge": "Solo Para SAT y AP (NO ACT)",
+      "bestFor": "Estudiantes que únicamente harán SAT y exámenes AP y quieren álgebra simbólica",
+      "gradeLevel": "Grades 11–12 / AP Calculus / Ingeniería",
+      "priceRange": "145–175 € / USD",
+      "keySpecs": [
+        "Motor de álgebra simbólica CAS (resuelve derivadas e integrales con letras)",
+        "Aprobada oficialmente en SAT y exámenes AP de College Board",
+        "PROHIBIDA en el examen ACT y en el Bachillerato Internacional (IB)",
+        "Misma pantalla a color y batería recargable que la CX II estándar"
+      ],
+      "pros": [
+        "Factoriza expresiones algebraicas y calcula derivadas simbólicas exactas",
+        "Enorme utilidad en los primeros años de universidad técnica",
+        "Aprobada expresamente por College Board para SAT y AP"
+      ],
+      "cons": [
+        "Prohibida terminantemente en el examen ACT (te impiden entrar con ella)",
+        "Tampoco sirve si el colegio sigue el programa IB"
+      ],
+      "analysis": "Es curioso pero oficial: mientras el examen ACT prohíbe cualquier calculadora con sistema de álgebra computacional (CAS), el College Board sí permite calculadoras CAS tanto en el SAT como en las pruebas AP de Cálculo, Física, Química y Estadística. Eso hace que la TI-Nspire CX II CAS sea una herramienta potentísima para comprobar derivadas simbólicas o factorizaciones algebraicas en el SAT o en AP Calculus. Sin embargo, es una compra especializada: solo deberías elegirla si estás 100% seguro de que el estudiante no se presentará al ACT ni cursará el Bachillerato Internacional (IB), ya que ambos organismos vetan los modelos CAS.",
+      "queryES": "TI Nspire CX II T CAS",
+      "queryUS": "Texas Instruments TI-Nspire CX II CAS"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-sat-digital-y-desmos",
+      "heading": "El Digital SAT ya incluye calculadora Desmos en pantalla: ¿sigue haciendo falta una física?",
+      "level": 2,
+      "paragraphs": [
+        "Con la transición al Digital SAT, la aplicación oficial Bluebook incorpora integrada la calculadora gráfica Desmos directamente en la pantalla del examen. Muchos padres se preguntan si esto hace innecesario gastar más de 100 € / USD en una TI-84 o una Casio fx-CG50.",
+        "La respuesta práctica es que sí sigue mereciendo la pena para High School por dos razones: primero, los cursos diarios de clase (Precalculus, AP Calculus, AP Stats) y los exámenes trimestrales en papel del colegio siguen exigiendo calculadora física sin acceso a internet; segundo, el examen ACT sigue aplicándose mayoritariamente sin Desmos integrado en muchas sedes y exige calculadora propia aprobada."
+      ],
+      "callout": {
+        "label": "Diferencia clave SAT vs ACT",
+        "text": "College Board (SAT y AP) admite calculadoras con CAS como la TI-Nspire CX II CAS. El organismo ACT prohíbe terminantemente cualquier modelo con siglas CAS en la carcasa."
+      }
+    },
+    {
+      "id": "significado-siglas-ce-t-y-cx-ii-t",
+      "heading": "Qué significan las siglas 'CE-T' o 'CX II-T' al comprar en Amazon Europa frente a EE. UU.",
+      "level": 2,
+      "paragraphs": [
+        "Si compras en Amazon.es o en distribuidores europeos, verás que Texas Instruments añade una '-T' al final del nombre (TI-84 Plus CE-T, TI-Nspire CX II-T). No es un recorte de funciones: la 'T' indica la versión europea con luz LED superior para verificar el 'Modo Examen' (Press-to-Test) exigido en Europa e IB.",
+        "A nivel de exámenes estadounidenses (SAT, ACT y AP), tanto la versión americana sin '-T' como la europea con '-T' son idénticas en potencia matemática y están igualmente aceptadas."
+      ]
+    },
+    {
+      "id": "modo-examen-y-preparacion-dia-prueba",
+      "heading": "Cómo preparar la calculadora la noche anterior al SAT, ACT o AP",
+      "level": 2,
+      "paragraphs": [
+        "En los exámenes de College Board y ACT no suelen exigir activar el modo examen restrictivo del IB (salvo políticas concretas del centro), pero sí revisan que no lleves fundas con chuletas escritas, cables ni baterías descargadas. Aunque la TI-84 Plus CE y la Nspire tienen excelente autonomía, cargarlas al 100% dos días antes es obligatorio.",
+        "También conviene desactivar cualquier programa de terceros extraño si te presentas al ACT y llevar una calculadora científica sencilla de respaldo (como una Casio fx-82 o TI-30XS) por si fallara la batería en mitad de la sección de Matemáticas."
+      ],
+      "bullets": [
+        "Verifica el modo de ángulo (Radianes vs Grados) al cambiar de Física a Cálculo.",
+        "No lleves tapas ni pegatinas con fórmulas escritas en el interior.",
+        "Si usas Casio fx-CG50, coloca cuatro pilas alcalinas nuevas la semana del examen."
+      ]
+    },
+    {
+      "id": "cuando-comprar-durante-high-school",
+      "heading": "En qué curso conviene comprar la calculadora gráfica para amortizarla",
+      "level": 2,
+      "paragraphs": [
+        "Muchos colegios americanos piden la calculadora gráfica en Grade 9 (Algebra 1 / Geometry) o Grade 10 (Algebra 2). Comprarla en ese momento permite amortizar sus 100–130 € / USD durante cuatro años completos de High School, el SAT/ACT y los dos primeros cursos universitarios.",
+        "Esperar al último mes antes de un examen AP para estrenar una calculadora gráfica es un error grave: dominar los menús de regresiones, matrices e integrales numéricas requiere meses de práctica habitual en clase."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Pregunta primero al departamento de Matemáticas de tu colegio qué modelo utilizan los profesores para proyectar en clase. Si todo el aula usa TI-84 Plus CE, comprar la misma te ahorrará frustraciones; si el profesor deja libertad o combina con currículo IB, la Casio fx-CG50 ahorra dinero y es igual de válida en SAT, ACT y AP.",
+      "Revisa con lupa el título en Amazon si vas a por una TI-Nspire: asegúrate de no comprar por error la versión CAS si el estudiante tiene previsto presentarse al examen ACT."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La Casio fx-CG500 está permitida en el SAT o en el ACT?",
+      "answer": "No te confíes por el nombre parecido: mientras la Casio fx-CG50 sí está aprobada en SAT, ACT y AP, el modelo superior Casio fx-CG500 tiene pantalla táctil tipo PDA con lápiz y CAS, por lo que está prohibida en el ACT y restringida en otras pruebas."
+    },
+    {
+      "question": "¿Puedo llevar dos calculadoras al examen SAT o ACT?",
+      "answer": "Sí, tanto College Board como ACT permiten llevar una calculadora de repuesto aprobada (por ejemplo, una científica básica o una segunda gráfica), aunque debe permanecer guardada bajo el pupitre salvo que la principal falle."
+    },
+    {
+      "question": "¿Sirve una TI-84 Plus antigua en blanco y negro comprada de segunda mano?",
+      "answer": "Sí, las TI-84 Plus clásicas y Silver Edition siguen estando aprobadas en SAT, ACT y AP. Sin embargo, su pantalla monocroma de baja resolución dificulta distinguir varias curvas superpuestas frente a la pantalla a color de la TI-84 Plus CE."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

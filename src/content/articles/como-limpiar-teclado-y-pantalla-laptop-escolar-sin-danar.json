@@ -1,0 +1,148 @@
+{
+  "id": 187,
+  "slug": "como-limpiar-teclado-y-pantalla-laptop-escolar-sin-danar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Cómo Limpiar Pantalla y Teclado de la Laptop Escolar Sin Dañarla",
+  "metaDescription": "Qué líquidos evitar para no arruinar el recubrimiento antirreflejos y rutina mensual de higiene para dispositivos que van al aula.",
+  "primaryKeyword": "limpiar pantalla teclado laptop escolar",
+  "secondaryKeywords": [
+    "limpiar pantalla teclado laptop escolar espana",
+    "limpiar pantalla teclado laptop escolar latinoamerica",
+    "guia limpiar pantalla teclado padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre limpiar pantalla teclado laptop escolar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Tomtoc 360 Sleeve"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Mantenimiento preventivo",
+    "compatibility": "MacBook, Windows y Chromebooks",
+    "durability": "Alarga vida útil 2+ años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-15",
+  "publishedAt": "2027-02-15",
+  "updatedAt": "2027-02-15",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para limpiar la pantalla de una laptop o portátil escolar sin dañar su capa antirreflejos, apaga el equipo y pasa un paño de microfibra limpio ligeramente humedecido con agua destilada (nunca rocíes líquido directo sobre el panel ni uses alcohol, amoniaco o limpiacristales). En el teclado, usa aire comprimido o una brocha suave en ángulo para sacar migas y repasa las teclas con microfibra apenas húmeda en alcohol isopropílico al 70%.",
+  "sections": [
+    {
+      "id": "liquidos-prohibidos-en-pantallas-escolares",
+      "heading": "Por qué el limpiacristales y el alcohol arruinan las pantallas modernas",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los desperfectos más costosos en portátiles escolares —especialmente en MacBook Air, ThinkPad y pantallas táctiles de Chromebooks— no se produce por caídas, sino por limpiar el cristal con productos domésticos equivocados. Los limpiacristales convencionales llevan amoniaco y el gel hidroalcohólico contiene etanol y espesantes.",
+        "Estos compuestos disuelven el finísimo recubrimiento oleofóbico y antirreflejos del panel. El resultado aparece al cabo de pocas semanas en forma de manchas irisadas permanentes o zonas opacas conocidas como 'staingate', un daño estético y visual que la garantía del fabricante no cubre."
+      ],
+      "table": {
+        "caption": "Qué producto usar en cada parte de la laptop escolar",
+        "headers": [
+          "Zona del equipo",
+          "Producto seguro",
+          "Producto prohibido",
+          "Frecuencia recomendada"
+        ],
+        "rows": [
+          [
+            "Pantalla mate o cristal antirreflejo",
+            "Microfibra + agua destilada",
+            "Limpiacristales, amoniaco, lejía, papel cocina",
+            "Cada 1–2 semanas"
+          ],
+          [
+            "Teclado y reposamuñecas",
+            "Microfibra + alcohol isopropílico 70% (escurrido)",
+            "Rociar spray directo sobre las teclas",
+            "Cada 2 semanas"
+          ],
+          [
+            "Ranuras entre teclas y ventilación",
+            "Pera de aire manual o brocha fina",
+            "Aspiradora potente pegada o palillos metálicos",
+            "1 vez al mes"
+          ],
+          [
+            "Funda protectora (tipo Tomtoc 360)",
+            "Paño húmedo con jabón neutro",
+            "Lavadora con agua caliente",
+            "1 vez al trimestre"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-limpiar-pantalla",
+      "heading": "Paso a paso seguro para dejar la pantalla sin huellas ni rayones",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar la pantalla, apaga completamente el portátil y desconecta el cargador. Con la pantalla negra y fría se distinguen mucho mejor las marcas de dedos, y evitas que el calor del panel evapore la humedad dejando cercos.",
+        "Primero pasa una microfibra seca —como las de las gafas— sin apretar para retirar el polvo y los granos de arena que hayan podido entrar en la mochila; si frotas polvo seco con fuerza, actuarán como lija sobre el plástico. Después humedece una esquina de otro paño de microfibra con agua destilada (no debe gotear al apretarlo) y limpia en movimientos suaves lineales, secando al momento con la parte seca del paño."
+      ],
+      "callout": {
+        "label": "Nunca uses papel de cocina o servilletas",
+        "text": "Aunque parezcan suaves al tacto, las servilletas de papel y los pañuelos desechables contienen fibras de celulosa rígidas que dejan microrayones visibles a contraluz en paneles mate y táctiles."
+      }
+    },
+    {
+      "id": "higiene-teclado-y-trackpad",
+      "heading": "Cómo desinfectar el teclado y sacar migas atrapadas bajo las teclas",
+      "level": 2,
+      "paragraphs": [
+        "Los teclados de los portátiles que van al colegio acumulan grasa de las manos, restos de bocadillo o snacks y polvo del aula. Cuando una tecla empieza a quedarse pegada o no registra pulsaciones, suele haber una miga atascada debajo del mecanismo de tijera.",
+        "Inclina el equipo unos 75 grados hacia un lado y pasa una brocha de cerdas suaves o ráfagas cortas de aire comprimido manteniendo el bote siempre vertical. Después, humedece ligeramente una microfibra con alcohol isopropílico al 70% —que se evapora rápido y no conduce electricidad como el agua del grifo— y repasa tecla por tecla y el trackpad."
+      ],
+      "bullets": [
+        "Nunca soples con la boca sobre el teclado: proyectas microgotas de saliva hacia la placa base.",
+        "No intentes arrancar las teclas de un portátil fino o MacBook con las uñas; los clips plásticos son frágiles.",
+        "Evita poner protectores de silicona gruesos sobre el teclado al cerrar la tapa: presionan la pantalla y marcan las teclas en el cristal."
+      ]
+    },
+    {
+      "id": "marcas-de-teclado-en-pantalla",
+      "heading": "Cómo evitar que el teclado marque la pantalla dentro de la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes descubren una línea horizontal de marcas en mitad de la pantalla tras unos meses de llevar el portátil en una mochila apretada. Esto sucede cuando los libros presionan la tapa superior contra las teclas sucias de grasa.",
+        "La prevención cuesta cero o muy poco: guarda el portátil dentro de una funda acolchada rígida (como las Tomtoc 360 o equivalentes con refuerzo en esquinas), limpia el teclado semanalmente y, si el equipo viaja muy comprimido, coloca una lámina ultrafina de microfibra entre el teclado y la pantalla al cerrarlo."
+      ]
+    },
+    {
+      "id": "rutina-mensual-en-casa",
+      "heading": "Rutina mensual de cinco minutos para alargar la vida del equipo escolar",
+      "level": 2,
+      "paragraphs": [
+        "Establecer el primer domingo de cada mes como día de revisión rápida evita averías caras al final del curso. En cinco minutos puedes limpiar pantalla y teclado, comprobar que las rejillas de ventilación inferiores no estén tapadas por pelusa y revisar el estado del cable USB-C del cargador.",
+        "Un portátil limpio no solo resulta más higiénico para el estudiante tras compartir pupitre en clase, sino que mantiene intacto su valor de reventa o herencia para un hermano menor cuando toque cambiar de etapa educativa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirven las toallitas húmedas para gafas en la pantalla de la laptop?",
+      "answer": "Algunas toallitas específicas para ópticas contienen alcoholes fuertes que, usadas a diario, pueden deteriorar recubrimientos antirreflejos delicados como los de MacBook. Resulta mucho más seguro y barato usar un paño de microfibra lavado sin suavizante y agua destilada."
+    },
+    {
+      "question": "¿Qué hago si se ha derramado agua o zumo sobre el teclado del portátil?",
+      "answer": "Apaga el equipo de inmediato manteniendo pulsado el botón de encendido, desconecta el cargador y colócalo boca abajo en forma de V invertida sobre una toalla durante al menos 48 horas. Si fue zumo o leche, llévalo a servicio técnico antes de encenderlo para limpiar la placa."
+    },
+    {
+      "question": "¿Se puede lavar el paño de microfibra después de limpiar?",
+      "answer": "Sí, lávalo a mano o en lavadora con agua templada y detergente suave, pero jamás uses suavizante de ropa, porque deja una película cerosa que luego mancha la pantalla al frotar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

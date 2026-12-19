@@ -1,0 +1,152 @@
+{
+  "id": 233,
+  "slug": "batch-cooking-domingo-para-loncheras-escolares-toda-semana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Batch Cooking de Domingo: Prepara 5 Loncheras Escolares en 45 Minutos",
+  "metaDescription": "Plan de organización semanal para padres con poco tiempo: bases congelables, fruta lavada y montaje rápido en 5 minutos cada mañana.",
+  "primaryKeyword": "batch cooking loncheras escolares",
+  "secondaryKeywords": [
+    "batch cooking loncheras escolares espana",
+    "batch cooking loncheras escolares latinoamerica",
+    "guia batch cooking loncheras padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre batch cooking loncheras escolares en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Monbento MB Tresor"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria",
+    "budgetTier": "Ahorro semanal en compras",
+    "compatibility": "Fiambreras bento y termos escolares",
+    "durability": "Sistema semanal en 45 minutos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-09",
+  "publishedAt": "2027-03-09",
+  "updatedAt": "2027-03-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El batch cooking escolar de domingo consiste en dedicar 45 minutos a preparar dos bases proteicas horneadas o cocidas (por ejemplo, muffins salados de huevo/queso y albóndigas o tiras de pollo), lavar y escurrir fruta firme en táperes con papel absorbente, y dejar listos tres carbohidratos base. Así, cada mañana solo tardas 5 minutos en ensamblar la lonchera o fiambrera bento.",
+  "sections": [
+    {
+      "id": "por-que-fallan-loncheras-improvisadas",
+      "heading": "Por qué improvisar la lonchera a las 7 de la mañana cuesta tiempo y dinero",
+      "level": 2,
+      "paragraphs": [
+        "Cuando no hay un plan previo el lunes por la mañana, la solución de emergencia suele caer en galletas envasadas, zumos industriales o bollería rápida, que además de disparar el gasto semanal en el supermercado provocan picos y caídas de energía antes de las 11:00 en clase.",
+        "El batch cooking para loncheras no significa cocinar cinco menús completos y encerrarlos en cinco fiambreras el domingo (lo que reblandece el pan y oxida la fruta). La técnica real consiste en dejar listos los «bloques de construcción» en la nevera y el congelador para combinar y montar en cinco minutos diarios."
+      ],
+      "bullets": [
+        "Ahorra entre 15 y 20 minutos de estrés cada mañana entre semana.",
+        "Reduce el desperdicio de fruta y verdura que se olvida en el fondo del frigorífico.",
+        "Permite variar texturas y sabores sin cocinar todos los días."
+      ]
+    },
+    {
+      "id": "cronograma-de-45-minutos-domingo",
+      "heading": "Cronograma exacto de 45 minutos cada domingo por la tarde",
+      "level": 2,
+      "paragraphs": [
+        "La clave para no pasar la tarde entera en la cocina es trabajar en paralelo aprovechando el horno o la freidora de aire mientras cortas ingredientes en frío. En tres cuartos de hora quedan resueltos los recreos y almuerzos ligeros de lunes a viernes.",
+        "Organiza los elementos por durabilidad: lo que se consume lunes y martes va directo a la zona media de la nevera; lo del jueves y viernes (como muffins, mini tortillas, panecillos o albóndigas) se congela en bolsas planas etiquetadas y se saca la noche anterior."
+      ],
+      "table": {
+        "caption": "Plan de 45 minutos en paralelo para 5 días escolares",
+        "headers": [
+          "Tramo horario",
+          "Acción en cocina",
+          "Resultado para la semana"
+        ],
+        "rows": [
+          [
+            "Minutos 0 – 15",
+            "Precalentar horno/airfryer + mezclar 12 muffins salados de huevo, queso y espinaca",
+            "Proteína lista para 3–4 días (mitad nevera, mitad congelador)"
+          ],
+          [
+            "Minutos 15 – 25",
+            "Cocer 8 huevos duros + hornear pechuga o tiras de pavo/garbanzos especiados",
+            "Segunda fuente proteica fría o para wraps"
+          ],
+          [
+            "Minutos 25 – 35",
+            "Lavar fresas, uvas y arándanos; secar bien y guardar con servilleta abajo",
+            "Fruta lista para servir sin que se enmohezca"
+          ],
+          [
+            "Minutos 35 – 45",
+            "Cortar bastones de zanahoria/pepino y porcionar queso en dados o frutos secos",
+            "Snacks crujientes en táper hermético"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "estructura-equilibrada-fiambrera-bento",
+      "heading": "La fórmula 1 + 1 + 1 + 1 para rellenar cualquier caja bento",
+      "level": 2,
+      "paragraphs": [
+        "En lugar de pensar recetas complicadas cada noche, aplica una plantilla fija de cuatro casillas que encaja perfectamente en fiambreras compartimentadas como una Monbento MB Tresor o cajas bento de 4–5 huecos: una proteína saciante, un carbohidrato integral o energético, una fruta fresca y un toque crujiente o lácteo.",
+        "Con dos proteínas preparadas el domingo y dos opciones de pan/tortilla/pasta fría, obtienes más de doce combinaciones distintas sin repetir exactamente la misma lonchera dos días seguidos."
+      ],
+      "callout": {
+        "label": "Regla de seguridad alimentaria",
+        "text": "Si la lonchera incluye huevo cocido, queso fresco, yogur o carne fría y el colegio no tiene nevera, añade siempre un acumulador de frío delgado en la bolsa térmica."
+      }
+    },
+    {
+      "id": "que-se-puede-congelar-y-que-no",
+      "heading": "Alimentos que aguantan toda la semana vs los que deben montarse al día",
+      "level": 2,
+      "paragraphs": [
+        "No todo sobrevive bien cinco días en refrigeración. La manzana cortada se oxida salvo que se rocíe con unas gotas de limón o se corte entera con cortador de gajos por la mañana; del mismo modo, el tomate cherry entero aguanta cinco días perfecto, pero el tomate en rodajas empapa el pan del sándwich si se arma el domingo.",
+        "Congelar sándwiches ya montados (solo pan, jamón o pavo y queso, sin lechuga ni tomate) funciona sorprendentemente bien: los sacas del congelador a las 7:30 y a la hora del recreo (11:00) están descongelados, frescos y como recién hechos."
+      ],
+      "bullets": [
+        "Aguantan 5 días en nevera: huevos duros con cáscara, zanahoria en bastones en agua fría, uvas, mandarinas, queso en cubos, hummus.",
+        "Mejor congelar en porciones: mini pancakes de avena/plátano, muffins salados, albóndigas caseras, sándwiches de queso/pavo sin verdura húmeda.",
+        "Montar en el momento (2 min): cortar plátano/manzana, añadir aliño o untar guacamole."
+      ]
+    },
+    {
+      "id": "rutina-nocturna-y-montaje-en-5-minutos",
+      "heading": "El truco de las 21:00 horas para salir sin prisas por la mañana",
+      "level": 2,
+      "paragraphs": [
+        "La mitad del éxito del batch cooking ocurre la noche anterior: mientras recoges la cocina tras la cena, saca del congelador la porción del día siguiente y pásala a la nevera, deja la fiambrera limpia abierta sobre la encimera y llena la botella de agua.",
+        "Por la mañana, entre el desayuno y ponerse los zapatos, basta con distribuir los ingredientes fríos en los compartimentos de la caja bento, cerrar la tapa hermética y meter el acumulador de frío congelado. Incluso los niños a partir de 7 años pueden elegir qué fruta y qué snack crujiente añaden a su propia lonchera."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos días aguanta segura la comida preparada el domingo en la nevera?",
+      "answer": "Los platos cocinados (pollo horneado, muffins de huevo, pasta cocida) se mantienen seguros 3 a 4 días en nevera a 4 °C. Para el jueves y viernes es recomendable congelar las porciones el mismo domingo y descongelarlas en la nevera la noche previa."
+    },
+    {
+      "question": "¿Cómo evitar que las fresas o frambuesas se pongan blandas antes del jueves?",
+      "answer": "Lávalas solo cuando vayas a guardarlas bien secas: escúrrelas, sécalas suavemente con papel de cocina y guárdalas en un recipiente hermético con una servilleta seca en el fondo que absorba la humedad sobrante."
+    },
+    {
+      "question": "¿Se puede hacer batch cooking si mi hijo lleva comida caliente en termo?",
+      "answer": "Sí. Deja preparados y porcionados en tuppers de cristal guisos, lentejas, albóndigas en salsa o pasta con boloñesa el domingo. Por la mañana solo calientas una porción hasta que hierva en 3 minutos y la viertes en el termo precalentado con agua hirviendo."
+    },
+    {
+      "question": "¿Qué hago si el colegio prohíbe frutos secos por alergias?",
+      "answer": "Sustituye almendras y nueces por semillas de calabaza o girasol tostadas, garbanzos crujientes al horno, palitos de pan integral o edamame cocido para mantener el aporte crujiente sin riesgos alérgenos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

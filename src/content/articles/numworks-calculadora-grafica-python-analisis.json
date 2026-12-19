@@ -1,0 +1,221 @@
+{
+  "id": 132,
+  "slug": "numworks-calculadora-grafica-python-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "NumWorks: Análisis de la Calculadora Gráfica Moderna con Python",
+  "metaDescription": "Revisión de la calculadora francesa NumWorks: interfaz intuitiva tipo smartphone, batería recargable, modo examen y aceptación en bachillerato.",
+  "primaryKeyword": "numworks calculadora grafica",
+  "secondaryKeywords": [
+    "numworks calculadora grafica espana",
+    "numworks calculadora grafica latinoamerica",
+    "comparativa numworks calculadora grafica amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar NumWorks Graphing Calculator, Casio fx-CG50 en Amazon.",
+  "amazonBrandsModels": [
+    "NumWorks Graphing Calculator",
+    "Casio fx-CG50"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato, Bachillerato Internacional (IB) y primeros cursos STEM",
+    "budgetTier": "Gama media-alta (95–120 € / USD)",
+    "compatibility": "Amazon.es y Amazon.com / Modo Examen IB, SAT, ACT, AP",
+    "durability": "5 a 6 cursos escolares (batería recargable USB-C / Micro-USB)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-20",
+  "publishedAt": "2027-01-20",
+  "updatedAt": "2027-01-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1526,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La NumWorks es la calculadora gráfica más intuitiva y moderna del mercado para estudiantes de Bachillerato: su menú por iconos se aprende en minutos, cuenta con batería recargable por USB de larga duración e integra un excelente entorno de Python. Está aprobada en exámenes internacionales (IB, SAT, ACT), aunque en España y Latinoamérica muchos profesores siguen enseñando pasos de menú pensados para la Casio fx-CG50 o la TI-Nspire CX II-T.",
+  "comparisonTable": {
+    "caption": "Comparativa de calculadoras gráficas aprobadas para Bachillerato e IB en Amazon",
+    "headers": [
+      "Modelo",
+      "Facilidad de uso",
+      "Alimentación",
+      "Aprobación IB / Exámenes",
+      "Precio aprox. Amazon"
+    ],
+    "rows": [
+      [
+        "NumWorks Graphing Calculator",
+        "Muy alta (interfaz moderna)",
+        "Batería recargable integrada (20+ h)",
+        "Aprobada IB (Modo Examen), SAT, ACT, AP",
+        "95–120 € / USD"
+      ],
+      [
+        "Casio fx-CG50",
+        "Media-alta (menú clásico Casio)",
+        "4 pilas AAA",
+        "Aprobada IB, EvAU (según CCAA), SAT",
+        "105–135 € / USD"
+      ],
+      [
+        "Texas Instruments TI-Nspire CX II-T",
+        "Media (curva de aprendizaje mayor)",
+        "Batería recargable integrada",
+        "Aprobada IB (versión sin CAS), SAT, ACT",
+        "140–175 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "NumWorks Graphing Calculator",
+      "badge": "Más Intuitiva y Moderna",
+      "bestFor": "Estudiantes de Bachillerato, IB y programación Python que aprenden de forma autónoma",
+      "gradeLevel": "Bachillerato y Universidad inicial",
+      "priceRange": "95–120 € / USD",
+      "keySpecs": [
+        "Pantalla a color IPS de 2,8 pulgadas (320 × 240 px) con alto brillo",
+        "Batería recargable de 1450 mAh (hasta 20 horas de uso continuo)",
+        "Aplicaciones integradas: Cálculo, Funciones, Python, Estadística, Probabilidad, Ecuaciones",
+        "Modo Examen homologado (IB, Países Bajos, Reino Unido, Francia)"
+      ],
+      "pros": [
+        "Curva de aprendizaje casi nula: cualquier estudiante la domina sin leer manuales",
+        "El mejor editor de Python en una calculadora gráfica escolar",
+        "Batería recargable duradera y actualizaciones gratuitas desde el navegador web"
+      ],
+      "cons": [
+        "Menos extendida entre profesores de España y Latinoamérica que Casio o TI",
+        "No incluye gráficos 3D nativos ni cálculo simbólico CAS completo"
+      ],
+      "analysis": "Diseñada en Francia por ingenieros que buscaban acabar con las interfaces confusas de los años noventa, la NumWorks cambia por completo la experiencia en clase de Matemáticas. En lugar de decenas de submenús ocultos tras teclas crípticas, presenta nueve aplicaciones visuales claras: Funciones, Ecuaciones, Estadística, Probabilidad (con gráficos visuales de distribución normal y binomial), Sucesiones, Regresión y Python. Su teclado tiene un tacto preciso y el diseño extraplano cabe sin abultar en cualquier estuche escolar. Además, incluye un emulador gratuito idéntico en su web oficial para practicar desde casa o proyectar en clase, y permite actualizar el firmware desde Chrome en menos de un minuto.",
+      "queryES": "numworks calculadora grafica",
+      "queryUS": "numworks graphing calculator"
+    },
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Estándar Favorito en Colegios IB",
+      "bestFor": "Colegios donde el profesor explica paso a paso con Casio en pizarra",
+      "gradeLevel": "Bachillerato y Bachillerato Internacional (IB)",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "Pantalla a color de alta resolución con gráficos 3D reales",
+        "Alimentación mediante 4 pilas AAA (autonomía de ~140 horas)",
+        "Intérprete MicroPython integrado y Modo Examen oficial",
+        "Cálculo de matrices, vectores, integrales numéricas y distribuciones"
+      ],
+      "pros": [
+        "La más documentada en libros de texto y tutoriales de Bachillerato en español",
+        "Funciona con pilas AAA: si se agota antes de un examen, se cambian en 30 segundos",
+        "Soporta representación gráfica en 3D (esferas, planos, cilindros)"
+      ],
+      "cons": [
+        "Interfaz menos moderna y navegación por teclas de función F1–F6 algo anticuada",
+        "Requiere comprar pilas recargables o alcalinas periódicamente"
+      ],
+      "analysis": "La Casio fx-CG50 sigue siendo la apuesta más segura si el departamento de Matemáticas de tu colegio trabaja específicamente con ella. Su gran ventaja frente a la NumWorks no es técnica —de hecho, su menú es más lento de aprender al principio—, sino práctica: casi todos los manuales de editoriales españolas y guías del IB muestran las capturas de pantalla exactas de Casio. Además, el uso de 4 pilas AAA elimina la ansiedad de olvidar cargar la batería la noche previa a una prueba oficial, y añade gráficos en 3D que pueden resultar útiles en Geometría del espacio.",
+      "queryES": "casio fx-cg50 calculadora grafica",
+      "queryUS": "casio fx-cg50 graphing calculator"
+    },
+    {
+      "name": "Texas Instruments TI-Nspire CX II-T",
+      "badge": "Máxima Potencia de Cálculo y Hojas Dinámicas",
+      "bestFor": "Estudiantes avanzados de IB Mathematics AA HL o ingeniería",
+      "gradeLevel": "Bachillerato Internacional (IB) y Universidad",
+      "priceRange": "140–175 € / USD",
+      "keySpecs": [
+        "Pantalla a color de 3,2 pulgadas con touchpad tipo ratón integrado",
+        "Sistema de documentos dinámicos (enlaza gráficos, tablas y geometría)",
+        "Batería recargable integrada de larga duración",
+        "Aprobada para IB (modelo CX II-T sin CAS) y pruebas SAT/ACT"
+      ],
+      "pros": [
+        "Potencia sobresaliente en geometría dinámica y análisis estadístico",
+        "Permite guardar carpetas de problemas organizadas por temas",
+        "Muy valorada en colegios británicos y americanos"
+      ],
+      "cons": [
+        "Precio notablemente más elevado que NumWorks y Casio",
+        "Curva de aprendizaje compleja para estudiantes que solo necesitan lo básico"
+      ],
+      "analysis": "La TI-Nspire CX II-T juega en la liga más alta de las calculadoras gráficas permitidas en exámenes sin cálculo simbólico. Su filosofía se parece más a un pequeño ordenador con hojas de cálculo enlazadas dinámicamente a gráficas: si modificas un parámetro en una tabla, la curva cambia al instante. Sin embargo, para un estudiante medio de Bachillerato supone pagar entre 40 y 60 euros más respecto a la NumWorks y dedicar varias semanas a memorizar atajos con el touchpad. Solo compensa si el colegio la exige de forma explícita.",
+      "queryES": "texas instruments ti-nspire cx ii-t",
+      "queryUS": "texas instruments ti-nspire cx ii"
+    }
+  ],
+  "sections": [
+    {
+      "id": "interfaz-intuitiva-y-probabilidad-visual",
+      "heading": "Por qué los estudiantes aprenden a usar la NumWorks en diez minutos",
+      "level": 2,
+      "paragraphs": [
+        "Quien haya probado una calculadora gráfica tradicional sabe lo frustrante que resulta buscar una función de regresión lineal o una distribución binomial enterrada bajo tres niveles de menús. NumWorks resuelve esto con una interfaz limpia inspirada en los teléfonos móviles actuales: iconos grandes, colores suaves y ayudas contextuales en español.",
+        "Su aplicación de Probabilidad es especialmente pedagógica: al calcular una distribución normal, binomial o de Poisson, dibuja en pantalla el área sombreada exacta bajo la curva mientras introduces los parámetros. Esto ayuda al alumno a detectar al instante si se equivocó al elegir cola izquierda, derecha o intervalo central."
+      ],
+      "bullets": [
+        "Representación instantánea de asíntotas, máximos, mínimos, ceros e integrales definidas sobre la curva.",
+        "Aplicación específica de Elementos (tabla periódica interactiva con masas atómicas y propiedades) muy útil en Química."
+      ]
+    },
+    {
+      "id": "python-integrado-y-actualizaciones-web",
+      "heading": "Python integrado y ecosistema abierto desde el navegador",
+      "level": 2,
+      "paragraphs": [
+        "El bachillerato actual en España (LOMLOE) y muchos currículos internacionales integran programación básica en Matemáticas y Tecnología. La NumWorks incluye un intérprete de Python rápido con autocompletado de comandos, coloreado de sintaxis y librerías matemáticas listas para usar (math, random, matplotlib, turtle).",
+        "Además, al conectarla por cable USB a cualquier ordenador con Chrome o Edge, puedes escribir scripts largos con el teclado del PC en la web de NumWorks y transferirlos a la calculadora en dos segundos."
+      ],
+      "callout": {
+        "label": "Importante sobre versiones de software y Modo Examen",
+        "text": "Antes de un examen oficial (IB, Selectividad donde se admita o SAT), verifica con tu profesor qué versión de firmware permite el centro. El Modo Examen de NumWorks enciende un LED rojo/naranja parpadeante y muestra una banda superior de seguridad verificable por el tribunal."
+      }
+    },
+    {
+      "id": "aceptacion-en-ib-y-evau-espana",
+      "heading": "¿Está aceptada en Bachillerato Internacional (IB) y EvAU/PAU?",
+      "level": 2,
+      "paragraphs": [
+        "En el Bachillerato Internacional (IBO), la NumWorks figura en la lista oficial de calculadoras gráficas aprobadas siempre que se active su Modo Examen reglamentario antes de entrar al aula. También está autorizada en exámenes estadounidenses como SAT, ACT y AP.",
+        "En España (EvAU / PAU), la normativa varía según la comunidad autónoma: en regiones donde se prohíben calculadoras programables o gráficas (como Madrid, Andalucía o Valencia en la mayoría de modalidades), ninguna calculadora gráfica está permitida y necesitarás una científica no programable como la Casio fx-991SP CW. Consulta siempre el listado de tu universidad de distrito antes de comprar."
+      ]
+    },
+    {
+      "id": "numworks-vs-casio-fx-cg50-veredicto",
+      "heading": "NumWorks frente a Casio fx-CG50: cuál conviene comprar",
+      "level": 2,
+      "paragraphs": [
+        "La elección entre ambas se resume en una pregunta sencilla: ¿qué usa el profesor en clase? Si el docente proyecta instrucciones paso a paso para la Casio fx-CG50 y exige ese modelo en el listado escolar, compra la Casio para evitarle al alumno traducir menús en mitad de una explicación rápida.",
+        "Si el colegio permite cualquier calculadora gráfica aprobada por el IB o el estudiante aprende con soltura por su cuenta, la NumWorks resulta más agradable de usar, más ligera, más rápida en Python y más económica a largo plazo al prescindir de pilas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué verificar antes de elegir calculadora gráfica",
+    "paragraphs": [
+      "Nunca compres una calculadora gráfica de 100 euros sin confirmar por escrito en el departamento de Matemáticas del colegio que está autorizada en los exámenes finales del curso. En muchos centros de Secundaria básica solo permiten calculadoras científicas estándar y prohíben las gráficas hasta 1.º de Bachillerato.",
+      "Si ya confirmaste que necesitas una gráfica para IB o Bachillerato, revisa que el vendedor de Amazon envíe la versión hardware más reciente (N0120 con puerto USB-C y mayor memoria flash) y guarda la funda rígida deslizante que viene incluida para proteger la pantalla dentro del estuche."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La calculadora NumWorks tiene cálculo simbólico (CAS)?",
+      "answer": "No de forma oficial en el sistema estándar, precisamente para poder estar homologada en exámenes internacionales como el IB, SAT y ACT donde los sistemas CAS están prohibidos. Sí realiza simplificación exacta de fracciones, radicales y derivadas/integrales numéricas."
+    },
+    {
+      "question": "¿Cuánto dura la batería de la NumWorks en un curso escolar?",
+      "answer": "Con una carga completa ofrece alrededor de 20 horas de uso continuo con la pantalla encendida (varias semanas de clases habituales) y varios meses en reposo. Se recarga con un cable USB estándar."
+    },
+    {
+      "question": "¿Sirve la NumWorks para la EvAU / Selectividad en España?",
+      "answer": "En la mayoría de comunidades autónomas españolas no se permiten calculadoras gráficas, programables ni con pantalla de texto en la EvAU. Solo algunas comunidades admiten modelos no CAS específicos; verifica las bases de tu comunidad y ten una Casio fx-991SP CW o fx-82SP CW de respaldo si es necesario."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

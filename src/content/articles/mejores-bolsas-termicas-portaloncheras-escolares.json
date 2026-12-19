@@ -1,0 +1,255 @@
+{
+  "id": 212,
+  "slug": "mejores-bolsas-termicas-portaloncheras-escolares",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Mejores Bolsas Térmicas y Portaloncheras Escolares con Hielo",
+  "metaDescription": "Selección de bolsas isotérmicas lavables (Bentgo Lunch Bag, PackIt congelable, Carhartt, Totto) donde caben sin apretar las cajas bento grandes.",
+  "primaryKeyword": "bolsas termicas loncheras escolares",
+  "secondaryKeywords": [
+    "bolsas termicas loncheras escolares espana",
+    "bolsas termicas loncheras escolares latinoamerica",
+    "comparativa bolsas termicas loncheras amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en analizar y comparar Bentgo Kids Lunch Bag, PackIt Freezable Lunch Bag, Totto Lonchera Térmica en Amazon.",
+  "amazonBrandsModels": [
+    "Bentgo Kids Lunch Bag",
+    "PackIt Freezable Lunch Bag",
+    "Totto Lonchera Térmica"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria",
+    "budgetTier": "Gama económica y media (18–38 € / USD)",
+    "compatibility": "Cajas bento (Bentgo, Yumbox, OmieBox) y termos infantiles",
+    "durability": "2 a 4 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-27",
+  "publishedAt": "2027-02-27",
+  "updatedAt": "2027-02-27",
+  "readTime": "10 min de lectura",
+  "wordCount": 1937,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores bolsas térmicas escolares son la PackIt Freezable Lunch Bag cuando buscas refrigeración real sin acumuladores sueltos (sus paredes tienen gel congelable integrado), la Bentgo Kids Lunch Bag por su doble compartimento pensado para cajas bento grandes, y la Totto Lonchera Térmica o Carhartt Deluxe para mayor resistencia en Primaria y Secundaria. Todas admiten cajas bento estándar sin deformar las cremalleras.",
+  "comparisonTable": {
+    "caption": "Comparativa de bolsas térmicas y portaloncheras escolares en Amazon",
+    "headers": [
+      "Bolsa térmica",
+      "Sistema de frío",
+      "¿Cabe OmieBox / Bentgo?",
+      "Limpieza interior",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "PackIt Freezable Lunch Bag",
+        "Gel congelable en las paredes",
+        "Sí (modelo Classic / Bento)",
+        "Paño húmedo (no sumergir)",
+        "24–32 € / USD"
+      ],
+      [
+        "Bentgo Kids Lunch Bag",
+        "Bolsillo interior para placa hielo",
+        "Sí, ajuste exacto Bentgo/Yumbox",
+        "Forro PEVA fácil de limpiar",
+        "22–29 € / USD"
+      ],
+      [
+        "Totto Lonchera Térmica",
+        "Aislamiento espuma + placa aparte",
+        "Sí (modelos medianos y grandes)",
+        "Forro PVC lavable con bayeta",
+        "18–26 € / USD"
+      ],
+      [
+        "Carhartt Deluxe Dual Lunch Bag",
+        "Doble compartimento aislado",
+        "Sí, hasta bento grande + termo",
+        "Forro sellado anti-fugas",
+        "28–38 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "PackIt Freezable Lunch Bag (Classic / Hampton)",
+      "badge": "Mejor Refrigeración Sin Placas",
+      "bestFor": "Climas cálidos, yogures, lácteos o fruta cortada que pasan horas sin nevera",
+      "gradeLevel": "Infantil, Primaria y Secundaria",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Paredes rellenas de gel no tóxico EcoFreeze: se mete entera al congelador",
+        "Mantiene alimentos fríos hasta 8–10 horas sin bloques de hielo sueltos",
+        "Se pliega en plano para ocupar poco espacio en el congelador",
+        "Cierre superior de cremallera y asa con hebilla para colgar de la mochila"
+      ],
+      "pros": [
+        "Enfría de forma uniforme desde los cuatro lados, no solo desde un punto",
+        "El niño no pierde ni olvida acumuladores de hielo en el colegio",
+        "Libera espacio interior al no llevar placa rígida dentro"
+      ],
+      "cons": [
+        "Pesa algo más vacía por el gel integrado (unos 500–600 g)",
+        "No se puede meter en la lavadora ni en el lavavajillas"
+      ],
+      "analysis": "En España durante mayo, junio y septiembre, o todo el año en gran parte de Latinoamérica, dejar un yogur o queso fresco dentro de una mochila a 30 °C durante cuatro horas es un riesgo alimentario. La PackIt Freezable Lunch Bag resuelve este problema de forma ingeniosa: toda la bolsa se pliega y duerme en el congelador por la noche. Por la mañana, sus paredes congeladas actúan como una pequeña nevera portátil de 360 grados sin necesidad de meter placas de hielo azules que ocupan sitio y los niños suelen olvidar en el comedor. El modelo Classic/Bento admite sin apreturas una caja Yumbox o Bentgo Kids en horizontal, dejando margen arriba para una pieza de fruta. Es la mejor elección cuando la prioridad absoluta es conservar la cadena de frío.",
+      "queryES": "PackIt bolsa termica congelable lunch bag",
+      "queryUS": "PackIt Freezable Lunch Bag"
+    },
+    {
+      "name": "Bentgo Kids Lunch Bag",
+      "badge": "Mejor para Cajas Bento",
+      "bestFor": "Familias que usan cajas Bentgo, Yumbox o OmieBox y buscan orden vertical",
+      "gradeLevel": "Infantil y Primaria",
+      "priceRange": "22–29 € / USD",
+      "keySpecs": [
+        "Doble aislamiento térmico con forro PEVA libre de BPA",
+        "Bolsillo exterior de malla para botella de agua y compartimento frontal con cremallera",
+        "Múltiples opciones de transporte: asa acolchada, correa hombro y enganches para mochila",
+        "Espacio interior diseñado a medida para cajas bento planas + placa de hielo"
+      ],
+      "pros": [
+        "La caja bento entra plana sin inclinarse, evitando que se mezclen líquidos",
+        "Muy ligera y fácil de abrir para manos pequeñas gracias a sus tiradores dobles",
+        "Estampados infantiles duraderos que no se borran tras lavados superficiales"
+      ],
+      "cons": [
+        "Requiere comprar placa de hielo fina aparte si hace mucho calor",
+        "La OmieBox entra justa si se mete también un termo adicional dentro"
+      ],
+      "analysis": "Muchas bolsas térmicas baratas tienen forma estrecha de cubo y obligan a meter las cajas bento de canto, lo que arruina el orden de los compartimentos en cuanto el niño camina. La Bentgo Kids Lunch Bag está diseñada expresamente con base ancha rectangular para que tanto la Bentgo Kids como la Yumbox Original viajen totalmente planas. Incluye un bolsillo interior de malla elástica justo en la tapa para sujetar una placa de hielo ultrafina sin que aplaste el sándwich, además de un portabotellas lateral de rejilla y una correa ajustable para llevarla cruzada si no cabe dentro de la mochila. Su tejido exterior repele manchas de salsa y se limpia fácilmente con un paño húmedo.",
+      "queryES": "Bentgo Kids bolsa termica lonchera",
+      "queryUS": "Bentgo Kids Lunch Bag insulated"
+    },
+    {
+      "name": "Totto Lonchera Térmica Escolar",
+      "badge": "Mejor Calidad-Precio y Limpieza",
+      "bestFor": "Uso intensivo diario en Primaria con excelente resistencia de cremalleras",
+      "gradeLevel": "Infantil y Primaria",
+      "priceRange": "18–26 € / USD",
+      "keySpecs": [
+        "Tejido exterior de poliéster de alta resistencia a rozaduras",
+        "Forro interior térmico de PVC fácil de limpiar y con costuras selladas",
+        "Banda trasera pasadora para acoplar al carro de mochila con ruedas",
+        "Correa bandolera regulable y asa superior acolchada"
+      ],
+      "pros": [
+        "Cremalleras gruesas muy fáciles de abrir por niños desde los 4 años",
+        "El pasador trasero para el asa del trolley evita llevar peso en la mano",
+        "Precio muy accesible con diseños combinables con mochilas escolares"
+      ],
+      "cons": [
+        "Aislamiento térmico estándar (unas 3–4 horas sin placa de frío)",
+        "Algunos modelos más estrechos no admiten la OmieBox tumbada (revisar medidas)"
+      ],
+      "analysis": "Muy popular tanto en España como en toda Latinoamérica, la lonchera térmica de Totto destaca por su robustez mecánica frente al maltrato diario del patio. Sus cremalleras resisten tirones bruscos mejor que la media de bolsas infantiles y su interior en PVC liso permite limpiar un derrame de yogur o zumo en treinta segundos bajo el grifo sin que quede olor. Un punto diferencial para quienes usan mochila con ruedas es la cinta trasera que permite deslizarla por el tubo telescópico del carrito. Aunque su aislamiento es más básico que el de la PackIt, combinada con un acumulador de frío plano mantiene la merienda fresca toda la mañana a un precio muy contenido.",
+      "queryES": "Totto lonchera termica escolar",
+      "queryUS": "Totto insulated lunch bag kids"
+    },
+    {
+      "name": "Carhartt Deluxe Dual Compartment Lunch Bag",
+      "badge": "Más Resistente para Secundaria",
+      "bestFor": "Adolescentes y alumnos que llevan comida caliente + fruta fría por separado",
+      "gradeLevel": "Primaria alta, Secundaria y Bachillerato",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Tejido Heavy Duty Poliéster 600D con tratamiento Rain Defender hidrófugo",
+        "Dos compartimentos isotérmicos independientes (superior abovedado + inferior plano)",
+        "Costuras triples y base reforzada resistente a suelos húmedos",
+        "Asa superior robusta y correa acolchada para el hombro"
+      ],
+      "pros": [
+        "Permite separar el termo de comida caliente arriba y el yogur frío abajo",
+        "Tejido prácticamente indestructible que aguanta años de Secundaria",
+        "Estética neutra que gusta a chicos mayores que rechazan dibujos infantiles"
+      ],
+      "cons": [
+        "Demasiado voluminosa para meterla dentro de una mochila escolar estándar",
+        "Algo rígida para niños de Educación Infantil"
+      ],
+      "analysis": "Cuando los estudiantes pasan a Secundaria o comen en el colegio llevando su propia comida desde casa, las bolsas infantiles se quedan pequeñas y frágiles. La Carhartt Deluxe Dual es un tanque térmico: está fabricada con el mismo poliéster grueso repelente al agua de la ropa de trabajo de la marca, por lo que no se desgarra ni apoyándola en el asfalto del patio. Su arquitectura de doble piso es sumamente práctica: en la base plana cabe un táper grande o una caja bento con placa de hielo, mientras que el compartimento superior abovedado aloja un termo de comida caliente, fruta entera y cubiertos sin aplastar nada. Es la compañera ideal para adolescentes que llevan su comida por separado.",
+      "queryES": "Carhartt Deluxe bolsa termica comida",
+      "queryUS": "Carhartt Deluxe Dual Compartment Lunch Cooler Bag"
+    }
+  ],
+  "sections": [
+    {
+      "id": "medidas-reales-cajas-bento-grandes",
+      "heading": "Comprueba siempre las medidas: por qué muchas bolsas no cierran con cajas bento",
+      "level": 2,
+      "paragraphs": [
+        "Las cajas bento escolares más populares (Bentgo Kids, Yumbox Panino, OmieBox) tienen una base ancha de entre 21 x 16 cm y 23 x 19 cm. Si compras una portalonchera estrecha de 14 cm de fondo, te verás obligado a meter la caja en vertical, lo que hace que el contenido húmedo se desplace hacia las esquinas y manche la tapa.",
+        "Antes de decidirte en Amazon, mide tu caja bento actual y suma al menos 2 centímetros de margen en largo y ancho para que el niño pueda meterla y sacarla sin forzar los dientes de la cremallera."
+      ],
+      "bullets": [
+        "Bentgo Kids / Yumbox Original: necesitan base mínima de 23 x 18 cm.",
+        "OmieBox (con termo integrado): es más cuadrada y alta (unos 21,5 x 21,5 x 7,5 cm); exige bolsas amplias.",
+        "Si metes una botella de agua dentro de la misma bolsa térmica, añade otros 8 cm de altura o busca bolsillo lateral exterior."
+      ]
+    },
+    {
+      "id": "hielo-suelto-vs-paredes-congelables",
+      "heading": "Placas de hielo ultrafinas frente a bolsas congelables integradas",
+      "level": 2,
+      "paragraphs": [
+        "En días de calor, una bolsa térmica sin fuente de frío dentro solo retrasa el calentamiento unos 45–60 minutos; al cabo de tres horas en clase, la temperatura interior iguala la del aula. Por eso es imprescindible añadir frío activo si envías lácteos, fiambre, huevo cocido o fruta cortada.",
+        "Tienes dos caminos: usar una bolsa congelable como la PackIt (comodísima porque no hay piezas sueltas que perder) o añadir acumuladores ultrafinos de gel (como los Bentgo Ice Packs de apenas 1 cm de grosor) que se deslizan bajo el bento o en el bolsillo de malla de la tapa."
+      ],
+      "callout": {
+        "label": "Evita la condensación en la mochila",
+        "text": "Cuando una bolsa muy fría entra en un aula cálida, puede generar humedad exterior. Si la llevas dentro de la mochila junto a libros de papel, mete primero la bolsa térmica en un compartimento delantero independiente o usa modelos con doble espuma aislante gruesa."
+      }
+    },
+    {
+      "id": "higiene-forro-peva-y-eliminacion-olores",
+      "heading": "Cómo limpiar el forro térmico para evitar moho y olores",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de bolsas térmicas escolares actuales utilizan forro interior de PEVA (libre de PVC y ftalatos) o PVC termosellado. Aunque algunas etiquetas permiten lavado a máquina en ciclo frío, los lavados frecuentes en lavadora acaban agrietando la lámina reflectante interior y deformando la espuma aislante.",
+        "La rutina de higiene más duradera consiste en pasar una bayeta con agua tibia y unas gotas de jabón neutro cada tarde al llegar del colegio, poniendo especial atención en las esquinas inferiores donde caen migas. Deja la cremallera completamente abierta toda la noche para que ventile y nunca aparezca moho."
+      ]
+    },
+    {
+      "id": "llevar-dentro-de-mochila-o-fuera",
+      "heading": "¿Dentro de la mochila o colgada por fuera?",
+      "level": 2,
+      "paragraphs": [
+        "En Educación Infantil, donde los niños apenas llevan libros, colgar o llevar la bolsa térmica de la mano o en bandolera cruzada es cómodo y evita que se aplaste el bocadillo. Sin embargo, en Primaria con mochilas de espalda ya cargadas, colgar una lonchera por fuera con un mosquetón hace que vaya golpeando la espalda o las piernas del niño al correr.",
+        "Si el estudiante va caminando al colegio, es mucho más ergonómico elegir una bolsa plana (como la Bentgo o una Totto mediana) que quepa dentro del compartimento delantero o principal de la mochila, o bien usar el pasador trasero sobre el asa de un carro con ruedas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida para elegir la bolsa térmica escolar ideal",
+    "paragraphs": [
+      "Para Infantil y primeros cursos de Primaria con alergia al desperdicio y necesidad de frío seguro, la PackIt Freezable es la compra más práctica porque ahorra placas de hielo. Si buscas que tu caja bento plana encaje al milímetro y tener hueco lateral para la botella, ve a por la Bentgo Kids Lunch Bag.",
+      "En presupuesto contenido con carrito escolar, la Totto Lonchera Térmica cumple con creces; y para alumnos mayores de Secundaria que llevan almuerzo completo caliente y frío, la Carhartt Deluxe Dual ofrece una durabilidad difícil de igualar."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cabe la caja OmieBox dentro de la Bentgo Kids Lunch Bag?",
+      "answer": "Entra bastante justa debido a la forma cuadrada de la OmieBox (21,5 x 21,5 cm). Si usas OmieBox a diario y quieres meter además una botella pequeña o fruta extra, te resultará más cómoda la PackIt Freezable Hampton o la Carhartt Deluxe."
+    },
+    {
+      "question": "¿Cuánto tiempo mantiene el frío la PackIt Freezable Lunch Bag?",
+      "answer": "Congelada durante toda la noche (al menos 10–12 horas en el congelador), mantiene los alimentos refrigerados entre 6 y 10 horas dependiendo de la temperatura ambiente y de si se abre varias veces durante la mañana."
+    },
+    {
+      "question": "¿Se puede llevar comida caliente y fría juntas en la misma bolsa térmica?",
+      "answer": "No es recomendable poner un termo caliente pegado a una placa de hielo dentro de un solo compartimento pequeño, porque ambos pierden eficiencia térmica. Si envías comida caliente y yogur frío, usa una bolsa de doble compartimento (como Carhartt Dual) o guarda el termo caliente fuera."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

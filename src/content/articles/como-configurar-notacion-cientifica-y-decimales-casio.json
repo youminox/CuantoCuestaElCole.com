@@ -1,0 +1,151 @@
+{
+  "id": 239,
+  "slug": "como-configurar-notacion-cientifica-y-decimales-casio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Configurar Notación Científica, Fracciones y Decimales en Casio",
+  "metaDescription": "Domina los modos Norm 1, Norm 2, Fix, Sci y el paso directo de fracción exacta a decimal en física y química de secundaria.",
+  "primaryKeyword": "notacion cientifica decimales casio",
+  "secondaryKeywords": [
+    "notacion cientifica decimales casio espana",
+    "notacion cientifica decimales casio latinoamerica",
+    "guia notacion cientifica decimales padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre notacion cientifica decimales casio en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-82SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria (ESO) y Bachillerato",
+    "budgetTier": "Guía de uso gratuita",
+    "compatibility": "Casio ClassWiz (fx-82SP CW, fx-991SP CW, SPX II)",
+    "durability": "Válido en Matemáticas, Física y Química"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-11",
+  "publishedAt": "2027-03-11",
+  "updatedAt": "2027-03-11",
+  "readTime": "5 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar decimales y notación científica en una calculadora Casio (como la fx-82SP CW o SPX II), entra en CONFIG / SETTINGS > Formato de número: elige «Norm 2» para evitar que números pequeños como 0,004 salgan en potencia de 10; usa «Fix» (0–9) para fijar decimales exactos y «Sci» (1–10) para forzar notación científica en Física y Química. Para pasar de fracción a decimal al instante usa S<=>D (o la tecla FORMAT en los modelos CW).",
+  "sections": [
+    {
+      "id": "norm-1-vs-norm-2-problema-clasico",
+      "heading": "El misterio de Norm 1 vs Norm 2: por qué 1/200 sale como 5×10⁻³",
+      "level": 2,
+      "paragraphs": [
+        "Una de las dudas más frecuentes en casa al hacer deberes de Matemáticas o Química es ver que la calculadora Casio recién sacada de la caja devuelve `5×10⁻³` al dividir `1 ÷ 200` en lugar de mostrar `0,005`. No está averiada: viene de fábrica en el modo `Norm 1`, que pasa automáticamente a notación científica cualquier número inferior a `0,01` (es decir, `10⁻²`).",
+        "Cambiando una sola opción a `Norm 2`, la calculadora mostrará decimales normales hasta `0,000000001` (`10⁻⁹`) antes de saltar a potencias de 10, lo que resulta mucho más cómodo para trabajar en Secundaria."
+      ],
+      "bullets": [
+        "En Casio ClassWiz nuevas (fx-82SP CW / fx-991SP CW): pulsa `SETTINGS` > `Configuración Calc` > `Formato número` > `Norm` > `Norm 2`.",
+        "En Casio clásicas (fx-82SPX II / fx-82ES Plus): pulsa `SHIFT` + `MENU` (SETUP) > `3: Formato número` > `3: Norm` > `2`.",
+        "Recuerda que puedes resetear la calculadora si se desconfigura por completo con `SETTINGS > Reset` (o `SHIFT + 9` en modelos previos)."
+      ]
+    },
+    {
+      "id": "fix-y-sci-para-fisica-y-quimica",
+      "heading": "Cuándo usar Fix (decimales fijos) y Sci (notación científica)",
+      "level": 2,
+      "paragraphs": [
+        "En Física y Química de 3.º, 4.º de ESO y Bachillerato es habitual trabajar con masas atómicas, constante de Avogadro o velocidades de la luz, donde los profesores piden redondear a dos o tres cifras significativas o expresar todo en notación científica. En lugar de contar ceros a mano y equivocarse al redondear, puedes fijar el formato de salida.",
+        "El modo `Fix` redondea todos los resultados al número de decimales que elijas (por ejemplo `Fix 2` muestra `3,14159` como `3,14`, ideal para problemas de dinero o porcentajes), mientras que `Sci` muestra siempre un dígito entero y las cifras significativas indicadas multiplicadas por `10^n`."
+      ],
+      "table": {
+        "caption": "Modos de formato numérico en Casio y ejemplo con el número 0,004567",
+        "headers": [
+          "Modo elegido",
+          "Cómo se muestra 0,004567",
+          "Uso escolar recomendado"
+        ],
+        "rows": [
+          [
+            "Norm 1 (fábrica)",
+            "4,567 × 10⁻³",
+            "Uso general si prefieres ver potencias desde 0,01"
+          ],
+          [
+            "Norm 2 (recomendado)",
+            "0,004567",
+            "Matemáticas diarias de ESO sin potencias incómodas"
+          ],
+          [
+            "Fix 2",
+            "0,00 (y 3,456 → 3,46)",
+            "Contabilidad, porcentajes o resultados a 2 decimales"
+          ],
+          [
+            "Sci 3",
+            "4,57 × 10⁻³",
+            "Física y Química (3 cifras significativas)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-escribir-notacion-cientifica-tecla-x10x",
+      "heading": "Cómo teclear potencias de 10 correctamente sin errores de paréntesis",
+      "level": 2,
+      "paragraphs": [
+        "Un error clásico de examen que cuesta puntos en Física ocurre al dividir entre un número en notación científica, por ejemplo `6,02 × 10²³`. Si el estudiante teclea `÷ 6.02 × 10 ^ 23`, la calculadora divide por `6,02` y luego multiplica el resultado por `10²³`, dando un disparate por 46 órdenes de magnitud.",
+        "Para evitarlo, utiliza siempre la tecla dedicada `×10ˣ` (ubicada abajo junto al punto decimal, o `EXP` en modelos antiguos). Al usar `×10ˣ`, la Casio agrupa automáticamente la mantisa y el exponente como un único bloque indivisible, sin necesitar paréntesis extra."
+      ],
+      "callout": {
+        "label": "Atajo de oro en Física",
+        "text": "Para escribir 3 × 10⁻⁸ en tu Casio, pulsa: `3` → `×10ˣ` → `(-)` → `8`. Nunca uses la tecla de potencia `xⁿ` ni la resta normal en lugar del signo negativo `(-)`."
+      }
+    },
+    {
+      "id": "paso-directo-fraccion-a-decimal",
+      "heading": "De fracción o raíz exacta a decimal: tecla S<=>D vs FORMAT",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras científicas con pantalla natural priorizan resultados exactos (`3/4` o `2√3`) en lugar de decimales aproximados. En las Casio SPX II y ES Plus basta pulsar la tecla `S<=>D` para alternar al instante entre fracción y decimal (y `SHIFT + S<=>D` para pasar de fracción impropia a número mixto).",
+        "En la nueva generación Casio ClassWiz CW (como la fx-82SP CW), la tecla `S<=>D` desapareció del teclado físico: ahora se pulsa `FORMAT` (o `SHIFT + EXE` para obtener directamente una aproximación decimal rápida) y se elige Decimal o Fracción en pantalla."
+      ],
+      "bullets": [
+        "Modo Entrada/Salida «MatI/MatO»: muestra fracciones y raíces exactas.",
+        "Modo «MatI/DecO»: permite escribir fracciones arriba y abajo pero entrega siempre el resultado directo en decimales.",
+        "Para ver decimales periódicos puros con arco encima, selecciona Decimal Periódico en el menú `FORMAT` de las CW."
+      ]
+    },
+    {
+      "id": "error-comun-de-grados-y-radianes",
+      "heading": "Comprobación extra antes de un examen: D (grados) vs R (radianes)",
+      "level": 2,
+      "paragraphs": [
+        "Además del formato decimal, echa un vistazo siempre a la pequeña letra en la barra superior de la pantalla antes de empezar un examen de trigonometría o física. Para ángulos en grados sexagesimales (seno de 30° = 0,5) debe aparecer una `D` (Deg); si ves una `R` (Rad) o `G` (Gra), todos los cálculos de senos y cosenos darán valores erróneos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué mi calculadora Casio muestra `3√2` en lugar de `4,2426`?",
+      "answer": "Porque está configurada en salida matemática exacta (MatI/MatO). Pulsa `S<=>D` (en modelos clásicos) o `SHIFT + EXE` / `FORMAT` (en modelos CW) para ver el valor decimal aproximado al instante."
+    },
+    {
+      "question": "¿Cómo vuelvo a quitar el modo Fix o Sci si todos los números salen redondeados?",
+      "answer": "Entra en Configuración (`SHIFT + MENU` o `SETTINGS` en CW) > Formato de número > selecciona `Norm` y elige `Norm 2`. Así la calculadora recupera la presentación estándar."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la tecla `ENG` y el modo `Sci`?",
+      "answer": "El modo `Sci` ajusta el exponente para dejar siempre un dígito antes de la coma (`4,5 × 10⁴`). La tecla `ENG` (notación de ingeniería) desplaza el exponente de 3 en 3 (`45 × 10³`), muy útil en Tecnología para pasar rápido a mili, kilo o mega."
+    },
+    {
+      "question": "¿Se borran estos ajustes cuando apago la calculadora?",
+      "answer": "No, las Casio guardan la configuración de Norm 2, Deg y formato de entrada/salida aunque se apaguen. Solo vuelven al estado de fábrica si se agota por completo la pila o ejecutas un Reset."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

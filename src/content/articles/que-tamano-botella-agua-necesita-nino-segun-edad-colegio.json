@@ -1,0 +1,148 @@
+{
+  "id": 105,
+  "slug": "que-tamano-botella-agua-necesita-nino-segun-edad-colegio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Qué Tamaño de Botella de Agua Necesita un Niño en el Colegio",
+  "metaDescription": "Recomendaciones de hidratación escolar (350 ml en infantil, 500 ml en primaria, 600–750 ml en secundaria) sin sobrecargar la mochila.",
+  "primaryKeyword": "tamano botella agua ninos colegio",
+  "secondaryKeywords": [
+    "tamano botella agua ninos colegio espana",
+    "tamano botella agua ninos colegio latinoamerica",
+    "guia tamano botella agua padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre tamano botella agua ninos colegio en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Thermos Funtainer Botella"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria",
+    "budgetTier": "Guía de compra y ergonomía",
+    "compatibility": "Mochilas y loncheras escolares",
+    "durability": "Uso diario todo el curso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 1028,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño ideal de botella de agua escolar depende de la edad y del acceso a fuentes de recarga: 350 ml para Educación Infantil (3–5 años), 500 ml para Primaria (6–11 años) y entre 600 ml y 750 ml para Secundaria o días con Educación Física. Elegir más capacidad de la necesaria añade peso innecesario a la espalda infantil.",
+  "sections": [
+    {
+      "id": "capacidad-recomendada-por-etapa-escolar",
+      "heading": "Capacidad exacta recomendada según la edad y etapa escolar",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias compran directamente una botella grande de 750 ml o 1 litro pensando que así el niño no pasará sed. El problema aparece en la báscula: un litro de agua pesa exactamente un kilo, al que hay que sumar entre 250 y 350 gramos del envase de acero inoxidable. En un niño de seis años que pesa 20 kilos, cargar una botella sobredimensionada consume buena parte del límite seguro de peso escolar.",
+        "La clave está en ajustar el volumen a la capacidad de manejo de sus manos y a la posibilidad de rellenar en las fuentes del patio o los dispensadores del aula. Si el colegio permite recargar agua durante el recreo, una botella mediana es siempre más saludable para su postura."
+      ],
+      "table": {
+        "caption": "Guía de capacidad, peso lleno y boquilla recomendada por edad",
+        "headers": [
+          "Etapa / Edad",
+          "Capacidad ideal",
+          "Peso aprox. llena (acero)",
+          "Boquilla recomendada"
+        ],
+        "rows": [
+          [
+            "Infantil / Preescolar (3–5 años)",
+            "350 ml",
+            "520–580 g",
+            "Pajita / popote abatible antiderrame"
+          ],
+          [
+            "Primaria baja (6–8 años)",
+            "450–500 ml",
+            "680–760 g",
+            "Pajita abatible o boquilla de flujo suave"
+          ],
+          [
+            "Primaria alta (9–11 años)",
+            "500–600 ml",
+            "760–880 g",
+            "Boquilla deportiva o tapón de rosca estrecho"
+          ],
+          [
+            "Secundaria / Bachillerato (12+ años)",
+            "600–750 ml",
+            "880–1.050 g",
+            "Tapón ancho o boquilla chug de caudal rápido"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "impacto-peso-mochila-y-lonchera",
+      "heading": "Cómo afecta el tamaño de la botella al peso de la mochila y la lonchera",
+      "level": 2,
+      "paragraphs": [
+        "Los pediatras recomiendan que la mochila escolar cargada no supere el 10 % al 15 % del peso corporal del estudiante. Cuando una botella de acero térmico de 750 ml se coloca en un bolsillo lateral exterior, además de sumar más de un kilo, desequilibra la mochila hacia un lado si el niño no lleva nada equivalente en el bolsillo opuesto.",
+        "En Infantil y primeros años de Primaria, muchos colegios en España y Latinoamérica piden llevar la botella dentro de la lonchera o fiambrera de mano. En ese caso, una botella de 350 ml o 400 ml cabe en posición vertical u horizontal sin aplastar el sándwich ni la fruta."
+      ],
+      "bullets": [
+        "En días de calor extremo o excursiones, es preferible llevar una botella de 500 ml rellenable que una de 1 litro rígida.",
+        "Comprueba el diámetro de la base: la mayoría de bolsillos laterales escolares aceptan diámetros de hasta 7,5 cm.",
+        "Si el colegio no dispone de fuentes de agua potable por normativa sanitaria, añade una segunda botella pequeña de reserva en lugar de una gigante difícil de sujetar."
+      ]
+    },
+    {
+      "id": "acero-inoxidable-tritan-o-aluminio",
+      "heading": "Acero inoxidable, Tritán o aluminio: diferencias de peso y temperatura",
+      "level": 2,
+      "paragraphs": [
+        "El material influye tanto como los mililitros. Una botella de acero inoxidable de doble pared (tipo Thermos Funtainer o similares) mantiene el agua fresca durante 12 horas en patios soleados de verano o ciudades cálidas como Sevilla, Monterrey o Lima, pero pesa alrededor de 230–280 gramos vacía.",
+        "En cambio, una botella de plástico Tritán libre de BPA de 500 ml pesa apenas 110 gramos vacía. Es la opción más ligera para niños pequeños con mochilas ya cargadas de libros, aunque el agua se templará a las dos horas si no se añade hielo o una funda isotérmica. Conviene evitar botellas de aluminio fino sin recubrimiento interno certificado, ya que se abollen con el primer golpe en el patio."
+      ],
+      "callout": {
+        "label": "Regla práctica para Educación Física",
+        "text": "Los días que el horario incluya Educación Física o actividades deportivas extraescolares, sube un escalón de capacidad (por ejemplo, pasa de 350 ml a 500 ml en Primaria baja) o recuerda a tu hijo rellenar antes de salir al polideportivo."
+      }
+    },
+    {
+      "id": "tipos-de-cierre-y-limpieza-diaria",
+      "heading": "Tipos de boquilla, estanqueidad y facilidad de limpieza",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve elegir el tamaño perfecto si el tapón gotea sobre los cuadernos o el niño no puede abrirlo sin ayuda de la maestra. Para menores de siete años, los sistemas con botón pulsador y pajita de silicona integrada evitan que se mojen la ropa al beber caminando, pero exigen desmontar y cepillar la pajita a diario para evitar moho.",
+        "A partir de los nueve años, las boquillas tipo 'chug' o tapones de rosca con asa fija son más higiénicas, rápidas de lavar en el lavavajillas y carecen de piezas pequeñas que puedan perderse en el comedor escolar."
+      ]
+    },
+    {
+      "id": "senales-de-que-el-tamano-actual-no-funciona",
+      "heading": "Señales de que debes cambiar el tamaño de la botella",
+      "level": 2,
+      "paragraphs": [
+        "Observar cómo vuelve la botella a casa al final de la jornada te da la respuesta exacta en una semana. Si regresa prácticamente llena todos los días, quizá sea demasiado pesada para sacarla del bolsillo, le cueste abrir la rosca o prefiera beber directamente en la fuente.",
+        "Por el contrario, si vuelve completamente seca antes de la hora de la salida y tu hijo llega pidiendo agua nada más subir al coche o al autobús escolar, toca subir a la siguiente talla o revisar con el tutor si tienen permitido rellenar entre clases."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánta agua debe beber un niño durante una jornada escolar de 6 horas?",
+      "answer": "Como referencia general, un niño de Primaria necesita entre 400 ml y 600 ml durante el horario lectivo, aumentando hasta 750 ml o más si hace calor intenso o tiene clase de Educación Física."
+    },
+    {
+      "question": "¿Cabe una botella de 500 ml en cualquier mochila de Infantil?",
+      "answer": "No siempre. Muchas mochilas de guardería o Infantil (3–5 años) tienen bolsillos laterales estrechos pensados para formatos de 300 a 350 ml. Conviene medir el bolsillo antes de comprar."
+    },
+    {
+      "question": "¿Es mejor una botella con pajita o de rosca para Primaria?",
+      "answer": "Hasta 2.º o 3.º de Primaria la pajita abatible reduce derrames accidentales sobre libros; a partir de 4.º de Primaria el tapón de rosca o boquilla deportiva es más rápido de limpiar y más resistente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

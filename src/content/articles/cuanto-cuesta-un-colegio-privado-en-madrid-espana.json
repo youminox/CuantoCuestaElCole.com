@@ -1,0 +1,152 @@
+{
+  "id": 54,
+  "slug": "cuanto-cuesta-un-colegio-privado-en-madrid-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Cuánto Cuesta un Colegio Privado en Madrid: Tarifas Reales",
+  "metaDescription": "Guía completa de precios de colegios privados, británicos e internacionales en Madrid, Pozuelo y La Moraleja incluyendo escolaridad, comedor y ruta.",
+  "primaryKeyword": "cuanto cuesta un colegio privado en madrid",
+  "secondaryKeywords": [
+    "cuanto cuesta un colegio privado en madrid espana",
+    "cuanto cuesta un colegio privado en madrid latinoamerica",
+    "guia cuanto cuesta colegio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre cuanto cuesta un colegio privado en madrid en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Runnymede",
+    "San Patricio",
+    "ASM"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria, Secundaria y Bachillerato en Madrid",
+    "budgetTier": "Desde 550 € hasta más de 2.400 € mensuales",
+    "compatibility": "Privados españoles, bilingües, británicos, americanos e IB",
+    "durability": "Presupuesto anual de 10 mensualidades + matrícula"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un colegio privado en Madrid cuesta entre 550 € y 950 € al mes en centros privados españoles o bilingües de gama media, entre 950 € y 1.500 € mensuales en colegios británicos o bilingües consolidados de Pozuelo, Aravaca y La Moraleja, y entre 1.600 € y más de 2.400 € al mes en colegios internacionales americanos o de Bachillerato Internacional (IB). El comedor y la ruta suelen sumar entre 300 € y 450 € adicionales.",
+  "sections": [
+    {
+      "id": "rangos-precios-colegios-privados-madrid",
+      "heading": "Rangos reales de escolaridad en Madrid según modelo educativo y zona",
+      "level": 2,
+      "paragraphs": [
+        "La Comunidad de Madrid concentra la mayor oferta de colegios privados puros e internacionales de España, con diferencias de precio muy marcadas según el currículo (sistema español, británico, francés, alemán o estadounidense), la ubicación del campus y los servicios incluidos en la cuota mensual.",
+        "La mayoría de los centros privados madrileños facturan diez mensualidades al año (de septiembre a junio), aunque algunos colegios internacionales dividen la tarifa anual en pagos trimestrales o en doce cuotas. Además, a medida que el estudiante avanza desde Educación Infantil hacia Primaria, ESO y Bachillerato, la cuota base suele incrementarse entre un 15 % y un 35 %."
+      ],
+      "table": {
+        "caption": "Tarifas orientativas mensuales de colegios privados en Madrid (solo escolaridad vs costo total)",
+        "headers": [
+          "Tipo de colegio en Madrid",
+          "Escolaridad mensual (10 meses)",
+          "Matrícula / Reserva anual",
+          "Ejemplos referenciales y zonas"
+        ],
+        "rows": [
+          [
+            "Privado nacional / bilingüe accesible",
+            "550 € – 850 €",
+            "350 € – 750 €",
+            "Centros privados en Madrid capital, Las Rozas, Boadilla o Majadahonda"
+          ],
+          [
+            "Privado bilingüe consolidado (IB / doble titulación)",
+            "850 € – 1.350 €",
+            "700 € – 1.400 €",
+            "San Patricio, Brains, Estudiantes Las Tablas, SEK Ciudalcampo"
+          ],
+          [
+            "Colegio británico de prestigio",
+            "1.100 € – 1.850 €",
+            "1.200 € – 2.500 €",
+            "Runnymede College, King's College, Hastings School (La Moraleja, Soto de Viñuelas, Chamartín)"
+          ],
+          [
+            "Internacional americano / élite global",
+            "1.600 € – 2.450 €+",
+            "1.800 € – 4.000 €+",
+            "American School of Madrid (ASM), International College Spain (Pozuelo, La Moraleja)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencia-entre-concertado-y-privado-en-madrid",
+      "heading": "Por qué no hay que confundir el concierto educativo con un privado puro",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias que llegan a Madrid desde Latinoamérica o desde otras comunidades autónomas buscan «colegios privados» y encuentran centros por 150 € o 250 € al mes. En realidad, esos centros son colegios concertados sostenidos con fondos públicos, donde la enseñanza reglada es gratuita y lo que se abona corresponde a servicios complementarios, actividades extraescolares, comedor o aportaciones voluntarias a fundaciones.",
+        "En un colegio privado puro no existe financiación pública en las etapas obligatorias, lo que explica el salto de precio desde los 550 € hacia arriba. A cambio, los centros privados ofrecen mayor flexibilidad en el currículo internacional, grupos más reducidos, profesorado nativo contratado directamente y calendarios propios."
+      ],
+      "callout": {
+        "label": "Deducción fiscal en la Comunidad de Madrid",
+        "text": "Ten en cuenta que la Comunidad de Madrid contempla deducciones en el tramo autonómico del IRPF por gastos de escolaridad (en centros privados no concertados), enseñanza de idiomas y vestuario escolar dentro de ciertos límites de renta familiar. Guarda siempre las facturas oficiales emitidas por el colegio."
+      }
+    },
+    {
+      "id": "comedor-ruta-escolar-y-gastos-ocultos",
+      "heading": "Comedor, ruta escolar, matrícula y otros cargos que inflan la factura",
+      "level": 2,
+      "paragraphs": [
+        "Al solicitar presupuesto en un colegio privado de Madrid, el precio publicado como «escolaridad» rara vez refleja lo que saldrá de la cuenta bancaria cada mes. En zonas residenciales del noroeste como Pozuelo de Alarcón, Majadahonda, Aravaca o La Moraleja, la mayoría de los alumnos utilizan tanto el servicio de comedor como la ruta escolar privada.",
+        "Sumar todos los conceptos obligatorios y habituales permite comparar dos centros en igualdad de condiciones antes de pagar la reserva de plaza."
+      ],
+      "bullets": [
+        "Comedor escolar con cocina propia: entre 150 € y 220 € al mes por alumno en jornada partida.",
+        "Ruta escolar (ida y vuelta): entre 140 € y 240 € mensuales según la distancia de la parada dentro de Madrid o urbanizaciones periféricas.",
+        "Matrícula o reserva de plaza anual: entre 400 € y 1.800 € al año, aunque algunos colegios internacionales cobran además una cuota única de inscripción (capital fee) de entre 1.500 € y 5.000 € el primer año.",
+        "Uniforme oficial y equipación deportiva: entre 250 € y 500 € en la compra inicial completa.",
+        "Tecnología, libros y exámenes externos: entre 350 € y 900 € al año entre licencias digitales, iPad o Chromebook en Secundaria y tasas de Cambridge o Bachillerato Internacional."
+      ]
+    },
+    {
+      "id": "coste-por-zonas-pozuelo-moraleja-chamberi",
+      "heading": "Cómo varían las tarifas entre Madrid centro, Pozuelo y La Moraleja",
+      "level": 2,
+      "paragraphs": [
+        "La geografía madrileña marca de forma directa la estructura de precios. En distritos céntricos como Chamartín, Salamanca, Chamberí o El Viso abundan colegios bilingües y británicos de campus urbano o semiurbano con tarifas situadas entre 800 € y 1.500 € mensuales, muy valorados por familias que desean evitar trayectos largos en autobús.",
+        "Por su parte, el eje Pozuelo–Aravaca y el eje norte Alcobendas–La Moraleja–Ciudalcampo alojan los grandes campus con campos de fútbol de hierba, piscinas cubiertas, teatros y laboratorios avanzados. Allí se concentran centros como Runnymede College, San Patricio o el American School of Madrid (ASM), donde el presupuesto anual total con comedor y transporte puede situarse entre 15.000 € y 28.000 € por hijo al año."
+      ]
+    },
+    {
+      "id": "como-planificar-presupuesto-privado-madrid",
+      "heading": "Consejos prácticos antes de elegir colegio privado en Madrid",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprometerte con un centro, solicita la tabla de tarifas completa desde Infantil hasta 2.º de Bachillerato, ya que un colegio que cuesta 750 € en Infantil puede superar los 1.250 € en Bachillerato sin contar los incrementos anuales vinculados al IPC.",
+        "Pregunta también por los descuentos por hermanos (habitualmente del 5 % al 15 % a partir del segundo o tercer hijo) y por si el precio de los libros, excursiones y plataforma digital va incluido en la cuota o se factura aparte en septiembre y octubre."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto cuesta al año en total un colegio privado medio en Madrid con comedor y ruta?",
+      "answer": "Si la escolaridad ronda los 800 € al mes durante 10 meses (8.000 €), y sumamos unos 180 € de comedor (1.800 €), 160 € de ruta (1.600 €), 600 € de matrícula y 500 € de libros y uniforme, el desembolso anual real se sitúa alrededor de los 12.500 € por hijo."
+    },
+    {
+      "question": "¿Los colegios internacionales en Madrid cobran cuota de ingreso no reembolsable?",
+      "answer": "Sí, varios colegios británicos, americanos e internacionales cobran una tasa de matriculación inicial (enrolment o capital fee) de pago único que oscila entre 1.500 € y más de 4.000 €, independiente de la mensualidad."
+    },
+    {
+      "question": "¿Es más caro un colegio británico o uno con Bachillerato Internacional (IB) en Madrid?",
+      "answer": "Depende del centro, pero los colegios con currículo extranjero puro (británico o estadounidense) suelen tener los aranceles más altos porque contratan profesorado internacional y pagan acreditaciones externas. Un privado español con IB en los últimos dos cursos suele tener una tarifa intermedia-alta."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "id": 62,
+  "slug": "iluminacion-correcta-escritorio-estudio-luxes-kelvin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utiles-escolares-y-zona-de-estudio",
+  "title": "Iluminación Correcta para Estudiar en Casa: Luxes, Kelvin y Posición",
+  "metaDescription": "Cuántos luxes necesita un estudiante (500 lx), por qué 4000K–4500K favorece la concentración y en qué lado poner la lámpara si es diestro o zurdo.",
+  "primaryKeyword": "iluminacion correcta escritorio estudio",
+  "secondaryKeywords": [
+    "iluminacion correcta escritorio estudio espana",
+    "iluminacion correcta escritorio estudio latinoamerica",
+    "guia iluminacion correcta escritorio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre iluminacion correcta escritorio estudio en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Xiaomi Mi LED Desk Lamp 1S"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria, Bachillerato y Universidad",
+    "budgetTier": "Desde lámparas LED de 30 € hasta modelos ópticos avanzados",
+    "compatibility": "Escritorios juveniles y estudio nocturno/vespertino",
+    "durability": "Protección visual durante toda la etapa académica"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1115,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La iluminación correcta para un escritorio de estudio requiere al menos 500 luxes sobre la mesa (750 lx para dibujo o lectura de letra pequeña), una temperatura de color neutra de 4.000 K a 4.500 K para mantener la concentración sin fatiga, un índice de reproducción cromática CRI ≥ 90 sin parpadeo y colocar el flexo al lado contrario de la mano con la que escribe el estudiante.",
+  "sections": [
+    {
+      "id": "parametros-tecnicos-luxes-kelvin-cri",
+      "heading": "Luxes, Kelvin y CRI: los cuatro números que debes mirar al iluminar el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Muchas habitaciones infantiles tienen únicamente una lámpara de techo central con bombilla cálida de 2.700 K y 800 lúmenes. Al sentarse en el escritorio pegado a la pared, el propio cuerpo del niño proyecta sombra sobre el cuaderno y el nivel real de luz sobre el papel cae por debajo de los 150 luxes, obligando a acercar demasiado la cabeza al libro.",
+        "La normativa europea de ergonomía lumínica en puestos de lectura y estudio (UNE-EN 12464-1) establece referencias claras que cualquier familia puede comprobar en la caja de una lámpara LED moderna como la Xiaomi Mi LED Desk Lamp 1S o modelos similares."
+      ],
+      "table": {
+        "caption": "Parámetros técnicos recomendados para la iluminación de estudio en casa",
+        "headers": [
+          "Parámetro lumínico",
+          "Valor recomendado para estudio",
+          "Por qué importa para la vista del niño"
+        ],
+        "rows": [
+          [
+            "Iluminancia sobre el papel (Lux)",
+            "500 luxes mínimo (750 lx en dibujo técnico)",
+            "Evita forzar la acomodación ocular y el acercamiento al cuaderno"
+          ],
+          [
+            "Temperatura de color (Kelvin)",
+            "4.000 K – 4.500 K (blanco neutro)",
+            "Mantiene alerta y concentración sin la frialdad azulada de 6.500 K"
+          ],
+          [
+            "Índice CRI (Reproducción cromática)",
+            "CRI ≥ 90 (ideal ≥ 95)",
+            "Muestra colores reales en mapas, subrayados y láminas de arte"
+          ],
+          [
+            "Parpadeo (Flicker-free)",
+            "Certificado sin parpadeo (0 % flicker)",
+            "Previene dolores de cabeza, picor de ojos y cansancio prematuro"
+          ],
+          [
+            "Luz ambiental complementaria",
+            "200 – 300 luxes en el resto de la habitación",
+            "Reduce el contraste violento entre el foco del escritorio y la oscuridad"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "donde-colocar-la-lampara-diestro-vs-zurdo",
+      "heading": "Posición exacta de la lámpara según si el estudiante es diestro o zurdo",
+      "level": 2,
+      "paragraphs": [
+        "Incluso el mejor flexo LED del mercado genera fatiga si se coloca en el lado equivocado de la mesa. Cuando la luz llega desde el mismo costado que la mano dominante, el brazo y el bolígrafo proyectan una sombra constante justo encima de la línea que el niño está escribiendo o leyendo.",
+        "La regla de colocación es sencilla y conviene enseñarla desde Primaria para que el alumno la mantenga siempre:"
+      ],
+      "bullets": [
+        "Estudiantes diestros: coloca la lámpara en la esquina superior izquierda del escritorio, de modo que la luz cruce en diagonal sin sombra de la mano derecha.",
+        "Estudiantes zurdos: coloca la lámpara en la esquina superior derecha del escritorio para iluminar el trazo sin sombra de la mano izquierda.",
+        "Altura del cabezal: sitúa la fuente de luz a unos 35–45 cm por encima del tablero, siempre por debajo de la línea de los ojos o con difusor opaco para evitar deslumbramiento directo.",
+        "Con ordenador o tablet: orienta la lámpara hacia el teclado y los apuntes en papel, nunca apuntando directamente hacia el cristal de la pantalla."
+      ]
+    },
+    {
+      "id": "luz-natural-y-efecto-tunel-en-la-habitacion",
+      "heading": "Cómo aprovechar la luz natural y evitar el «efecto cueva» por la tarde",
+      "level": 2,
+      "paragraphs": [
+        "Durante las horas de día, la luz natural sigue siendo la mejor fuente posible, pero la orientación del escritorio respecto a la ventana es determinante. Nunca conviene poner la mesa mirando de frente a una ventana muy soleada (porque el contraste deslumbra) ni completamente de espaldas a ella (porque la cabeza hace sombra sobre el cuaderno y crea reflejos en el portátil).",
+        "La posición óptima consiste en colocar el escritorio perpendicular a la ventana (idealmente con la ventana a la izquierda si es diestro, o a la derecha si es zurdo). Por la tarde, al caer el sol, nunca debe estudiarse solo con el flexo encendido y la habitación a oscuras: ese «efecto túnel» obliga a la pupila a dilatarse y contraerse continuamente cada vez que el niño levanta la vista del papel."
+      ],
+      "callout": {
+        "label": "Prueba rápida de sombras y reflejos",
+        "text": "Siéntate en la silla del estudiante con su lámpara encendida, coge un bolígrafo sobre un folio blanco y observa si tu mano tapa la punta al escribir o si el papel brillante de un libro refleja el foco LED directamente hacia tus ojos."
+      }
+    },
+    {
+      "id": "temperatura-color-segun-hora-del-dia",
+      "heading": "Ajustar los Kelvin según la hora: por qué evitar 6.500 K antes de dormir",
+      "level": 2,
+      "paragraphs": [
+        "Muchas lámparas regulables permiten elegir entre luz cálida (3.000 K), neutra (4.000–4.500 K) y fría (6.000–6.500 K). Aunque la luz muy blanca o azulada de 6.000 K da sensación inicial de máxima claridad, resulta agresiva para la vista en sesiones largas y, si se usa después de las 19:30 o 20:00 horas, frena la producción natural de melatonina.",
+        "Lo ideal para deberes vespertinos entre las 16:30 y las 19:30 es trabajar a 4.000 K–4.500 K. Si un estudiante de Secundaria o Bachillerato necesita repasar lectura ligera después de cenar, bajar a 3.000 K–3.500 K resulta mucho más amable para descansar bien."
+      ]
+    },
+    {
+      "id": "como-elegir-una-buena-lampara-escritorio-escolar",
+      "heading": "Qué exigir a una lámpara LED de escritorio para que dure varios cursos",
+      "level": 2,
+      "paragraphs": [
+        "Para cubrir un escritorio infantil o juvenil de 100 a 120 cm de ancho sin zonas oscuras en las esquinas, busca lámparas con brazo articulado o cabezal alargado (barra LED horizontal o disco ancho) que repartan la luz de forma uniforme en un área amplia.",
+        "Evita los flexos decorativos de pinza barata con bombilla vista que deslumbran al mirar de lado. Un buen difusor antirreflejos, regulación de intensidad continua y certificación sin parpadeo garantizan una iluminación saludable durante toda Primaria y Secundaria."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos vatios o lúmenes debe tener una lámpara LED de escritorio para estudiar?",
+      "answer": "Más que en vatios, fíjate en los lúmenes: para conseguir unos 500 luxes reales sobre la mesa a 40 cm de distancia, una lámpara LED de estudio debe ofrecer entre 500 y 900 lúmenes efectivos con buen difusor."
+    },
+    {
+      "question": "¿Es malo estudiar únicamente con la luz del techo de la habitación?",
+      "answer": "Sí, suele ser insuficiente. La luz del techo raramente supera los 150–250 luxes sobre el escritorio y además queda detrás de la cabeza del niño cuando se inclina hacia la mesa, creando una sombra directa sobre el libro."
+    },
+    {
+      "question": "¿Cómo puedo saber si una lámpara LED tiene parpadeo invisible?",
+      "answer": "Apunta con la cámara de tu teléfono móvil en modo vídeo o cámara lenta hacia el LED encendido. Si aparecen rayas o bandas oscuras desplazándose por la pantalla del móvil, la lámpara tiene parpadeo de baja calidad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-led-escritorio-estudiar-ninos",
+    "mejores-lapices-de-colores-escolares-calidad-precio",
+    "mejores-sillas-ergonomicas-juveniles-escritorio-estudio",
+    "mejores-cuadernos-escolares-papel-grueso-no-traspasa"
+  ]
+}

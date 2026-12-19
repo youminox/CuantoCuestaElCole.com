@@ -1,0 +1,161 @@
+{
+  "id": 63,
+  "slug": "altura-ideal-escritorio-y-silla-segun-estatura-nino",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utiles-escolares-y-zona-de-estudio",
+  "title": "Altura Ideal de Silla y Escritorio Infantil Según la Estatura (Tabla)",
+  "metaDescription": "Tabla ergonómica en centímetros desde 110 cm hasta 180 cm de estatura para apoyar pies planos, rodillas a 90° y evitar escoliosis postural.",
+  "primaryKeyword": "altura ideal escritorio silla ninos",
+  "secondaryKeywords": [
+    "altura ideal escritorio silla ninos espana",
+    "altura ideal escritorio silla ninos latinoamerica",
+    "guia altura ideal escritorio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre altura ideal escritorio silla ninos en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "FlexiSpot SD1 Escritorio Infantil"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Desde 110 cm (5–6 años) hasta 180 cm (Bachillerato)",
+    "budgetTier": "Guía ergonómica aplicable a mobiliario fijo o regulable",
+    "compatibility": "Sillas regulables con reposapiés y escritorios elevables",
+    "durability": "Ajuste progresivo según crecimiento infantil"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1138,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La altura ideal del escritorio y la silla infantil busca la regla de los tres ángulos de 90°: pies apoyados planos en el suelo (o en un reposapiés), rodillas flexionadas a 90° y codos a 90° sobre la superficie de la mesa con los hombros relajados. Para un niño de 120 cm corresponde una silla a 31–33 cm y mesa a 53–55 cm; en estaturas de 150 cm, silla a 40–42 cm y mesa a 64–67 cm.",
+  "sections": [
+    {
+      "id": "tabla-ergonomica-altura-silla-escritorio-estatura",
+      "heading": "Tabla ergonómica en centímetros según la estatura del estudiante",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de escritorios juveniles estándar vendidos en tiendas de muebles miden entre 74 y 76 centímetros de altura fija, una medida pensada para un adulto de 1,75 metros. Cuando un niño de 6 a 10 años se sienta en una mesa de 75 cm con una silla normal, sus pies quedan colgando en el aire y tiene que subir los hombros hacia las orejas para alcanzar el cuaderno.",
+        "La norma europea EN 1729 establece las proporciones exactas de mobiliario escolar según la estatura real del alumno en centímetros, no por su edad, ya que dos niños de 9 años pueden diferir en más de 15 cm de altura."
+      ],
+      "table": {
+        "caption": "Altura recomendada de asiento y tablero de escritorio según estatura (norma EN 1729 adaptada)",
+        "headers": [
+          "Estatura del estudiante",
+          "Edad orientativa",
+          "Altura del asiento (cm)",
+          "Altura del escritorio (cm)",
+          "Fondo mínimo de asiento"
+        ],
+        "rows": [
+          [
+            "110 – 120 cm",
+            "5 a 6 años",
+            "30 – 32 cm",
+            "52 – 55 cm",
+            "28 – 31 cm"
+          ],
+          [
+            "121 – 135 cm",
+            "7 a 9 años",
+            "34 – 36 cm",
+            "58 – 60 cm",
+            "32 – 35 cm"
+          ],
+          [
+            "136 – 150 cm",
+            "9 a 11 años",
+            "38 – 41 cm",
+            "63 – 66 cm",
+            "36 – 39 cm"
+          ],
+          [
+            "151 – 165 cm",
+            "12 a 14 años",
+            "42 – 45 cm",
+            "68 – 71 cm",
+            "40 – 43 cm"
+          ],
+          [
+            "166 – 180 cm",
+            "15 a 18 años",
+            "46 – 49 cm",
+            "73 – 76 cm",
+            "44 – 47 cm"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-de-los-tres-angulos-90-grados",
+      "heading": "Cómo comprobar la postura correcta con la regla de los tres ángulos de 90°",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la cinta métrica, existe una comprobación visual inmediata que funciona en cualquier hogar. Sienta al estudiante con la espalda apoyada hasta el fondo del respaldo y pide que deje caer los brazos relajados a los lados del cuerpo.",
+        "Desde esa posición neutral, si flexiona los codos a 90° hacia delante, sus antebrazos deben quedar exactamente a la altura de la superficie del escritorio (o como mucho 1–2 cm por debajo), sin encoger los hombros ni curvar la zona dorsal para escribir."
+      ],
+      "bullets": [
+        "Tobillos a 90°: las plantas de ambos pies deben apoyar por completo en el suelo o sobre un reposapiés firme, nunca colgando.",
+        "Rodillas a 90°: los muslos deben quedar paralelos al suelo y sin que el borde delantero del asiento presione la parte posterior de la rodilla (debe caber un puño o 3–4 dedos entre el borde de la silla y la corva).",
+        "Codos a 90°: los antebrazos descansan cómodos sobre la mesa manteniendo las muñecas rectas al escribir o teclear.",
+        "Mirada sin flexión cervical excesiva: al usar ordenador o tablet, el borde superior de la pantalla debe quedar a la altura de los ojos elevándola con un soporte."
+      ]
+    },
+    {
+      "id": "solucion-practica-si-tienes-escritorio-fijo-75-cm",
+      "heading": "Qué hacer si ya tienes un escritorio adulto fijo de 74–76 cm en casa",
+      "level": 2,
+      "paragraphs": [
+        "No todas las familias pueden cambiar de mesa cada dos años ni adquirir un escritorio regulable en altura desde el principio como el FlexiSpot SD1 Escritorio Infantil. Si en el dormitorio ya hay un escritorio estándar de 75 cm, puedes adaptarlo ergonómicamente para un niño de Primaria invirtiendo solo en una silla regulable con pistón de gas y un reposapiés estable.",
+        "El método es sencillo: sube primero la silla hasta que los codos del niño queden a la altura correcta respecto a la mesa de 75 cm (a veces hará falta subir el asiento a 48–52 cm). Como en esa posición sus pies no llegarán al suelo, coloca debajo un reposapiés sólido de altura regulable (o un cajón rígido antideslizante) hasta que sus rodillas recuperen el ángulo recto."
+      ],
+      "callout": {
+        "label": "Cuidado con las sillas giratorias con ruedas en niños inquietos",
+        "text": "En niños menores de 9 o 10 años, las sillas de oficina giratorias con ruedas libres suelen provocar balanceo continuo y mala postura. Busca modelos con ruedas autofrenantes bajo carga, base fija o bloqueo de giro para Primaria."
+      }
+    },
+    {
+      "id": "cuando-compensa-comprar-escritorio-evolutivo-regulable",
+      "heading": "Cuándo merece la pena invertir en un escritorio y silla evolutivos",
+      "level": 2,
+      "paragraphs": [
+        "Un conjunto evolutivo con regulación milimétrica de altura —y en algunos casos inclinación del tablero entre 10° y 20° para lectura y dibujo— resulta especialmente rentable cuando se compra al inicio de Primaria (6 años) pensando en cubrir hasta los 15 o 16 años.",
+        "La inclinación ligera del tablero (unos 15° para leer y 10° para escribir) evita que el niño doble el cuello 45° hacia abajo durante una hora seguida, aliviando la tensión cervical. Eso sí, asegúrate de que el mecanismo de ajuste sea fácil de accionar y tenga una estructura estable sin vibraciones."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-al-elegir-silla-juvenil",
+      "heading": "Errores típicos al comprar silla de estudio juvenil por estética",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres eligen sillas tipo «gaming» llamativas o sillas de comedor rígidas porque encajan con la decoración de la habitación. Las sillas gaming económicas suelen ser demasiado anchas y profundas para el torso de un niño de 8 a 12 años: como el asiento mide 50 cm de fondo, el estudiante no llega a apoyar la espalda en el respaldo y acaba sentándose en el borde delantero encorvado.",
+        "Una buena silla ergonómica juvenil debe permitir regular tanto la altura del asiento como la profundidad del respaldo, ofrecer soporte lumbar real a la altura de la cintura y contar con tapicería transpirable."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cada cuánto tiempo hay que reajustar la altura de la silla y del escritorio infantil?",
+      "answer": "Conviene revisarla cada seis meses o tras el verano, ya que entre los 6 y los 14 años los estudiantes crecen entre 5 y 8 cm al año y un desajuste de apenas 3 cm ya modifica la postura de los hombros y las rodillas."
+    },
+    {
+      "question": "¿Es malo que el niño estudie en la mesa del comedor?",
+      "answer": "Puede hacerse puntualmente en los primeros cursos si está acompañado, pero las sillas de comedor tienen asientos fijos a unos 45 cm y mesas a 75 cm que dejan al niño con los hombros elevados y los pies colgando. Si estudia allí a diario, conviene añadir un cojín firme o silla evolutiva y un reposapiés."
+    },
+    {
+      "question": "¿Los escritorios infantiles deben tener reposabrazos en la silla?",
+      "answer": "En Primaria suelen estorbar más que ayudar porque impiden acercar la silla debajo del tablero de la mesa. Si la silla tiene reposabrazos, lo ideal es que sean abatibles o regulables para que nunca choquen contra el borde del escritorio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-led-escritorio-estudiar-ninos",
+    "mejores-lapices-de-colores-escolares-calidad-precio",
+    "mejores-sillas-ergonomicas-juveniles-escritorio-estudio",
+    "mejores-cuadernos-escolares-papel-grueso-no-traspasa"
+  ]
+}

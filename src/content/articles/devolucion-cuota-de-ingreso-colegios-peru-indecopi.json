@@ -1,0 +1,146 @@
+{
+  "id": 108,
+  "slug": "devolucion-cuota-de-ingreso-colegios-peru-indecopi",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Devolución de Cuota de Ingreso en Colegios de Perú: Fórmula Legal",
+  "metaDescription": "Cómo funciona el cálculo proporcional oficial de devolución de cuota de ingreso ante retiro o traslado en colegios privados del Perú según Indecopi y MINEDU.",
+  "primaryKeyword": "devolucion cuota de ingreso colegios peru",
+  "secondaryKeywords": [
+    "devolucion cuota de ingreso colegios peru espana",
+    "devolucion cuota de ingreso colegios peru latinoamerica",
+    "guia devolucion cuota ingreso padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre devolucion cuota de ingreso colegios peru en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Identicole MINEDU"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Inicial, Primaria y Secundaria (Perú)",
+    "budgetTier": "Presupuesto familiar y derechos",
+    "compatibility": "Ley N.º 26549 y Decreto de Urgencia 002-2020",
+    "durability": "Normativa vigente MINEDU / Indecopi"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-09",
+  "publishedAt": "2027-01-09",
+  "updatedAt": "2027-01-09",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Perú, si retiras o trasladas a tu hijo de un colegio privado antes de culminar sus estudios, la institución está obligada por ley a devolver de forma proporcional la cuota de ingreso pagada. El monto se calcula según la fórmula oficial establecida por el Reglamento de Instituciones Educativas Privadas (D.S. N.º 005-2021-MINEDU), descontando los años cursados y eventuales deudas pendientes.",
+  "sections": [
+    {
+      "id": "marco-legal-vigente-minedu-indecopi",
+      "heading": "Qué dice la ley peruana sobre la devolución de la cuota de ingreso",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, muchos colegios privados en Lima y regiones consideraban la cuota de ingreso como un pago definitivo no reembolsable sin importar cuántos meses o años permaneciera el estudiante. Ese escenario cambió con el Decreto de Urgencia N.º 002-2020 y su reglamento aprobado mediante el Decreto Supremo N.º 005-2021-MINEDU.",
+        "Actualmente, la cuota de ingreso otorga al estudiante el derecho a una vacante desde su ingreso hasta la conclusión de toda la etapa escolar ofrecida por el colegio. Si el alumno se retira o solicita traslado voluntario antes de graduarse —o si es retirado por motivos contemplados en el reglamento—, el colegio debe reembolsar la parte proporcional correspondiente a los años lectivos que no utilizará."
+      ],
+      "bullets": [
+        "Aplica a todos los colegios privados de Educación Básica Regular supervisados por el MINEDU y la UGEL.",
+        "El colegio debe informar por escrito, antes de la matrícula, el monto exacto de la cuota de ingreso y la metodología de devolución.",
+        "No pueden cobrar penalidades arbitrarias por traslado que anulen el derecho legal al reembolso."
+      ]
+    },
+    {
+      "id": "formula-oficial-calculo-proporcional",
+      "heading": "Cómo se calcula el monto a devolver con un ejemplo práctico",
+      "level": 2,
+      "paragraphs": [
+        "La fórmula reglamentaria toma en cuenta el monto total de la cuota de ingreso abonada, la cantidad total de años o niveles educativos que ofrece el colegio desde el grado en que ingresó el alumno hasta 5.º de Secundaria, y el tiempo efectivamente cursado (incluyendo el año en curso si se retira después de iniciado o según fracciones mensuales establecidas en la fórmula oficial).",
+        "De forma simplificada, el cálculo base divide la cuota pagada entre el total de años de permanencia proyectados desde el ingreso hasta el egreso escolar, multiplicado por los años no cursados. Además, la normativa contempla una fórmula detallada con tasa de actualización o depreciación si corresponde según el reglamento vigente, y permite al colegio compensar únicamente pensiones impagas debidamente acreditadas."
+      ],
+      "table": {
+        "caption": "Ejemplo ilustrativo de devolución proporcional (cuota de ingreso de S/ 12.000)",
+        "headers": [
+          "Escenario del alumno",
+          "Años totales desde ingreso a 5.º Sec.",
+          "Años cursados",
+          "Años restantes",
+          "Reembolso base estimado"
+        ],
+        "rows": [
+          [
+            "Ingresa en 1.º Primaria y se traslada al terminar 3.º Primaria",
+            "11 años (6 Prim. + 5 Sec.)",
+            "3 años",
+            "8 años",
+            "Aprox. S/ 8.727 (72,7 %)"
+          ],
+          [
+            "Ingresa en Inicial 4 años y se retira al terminar Inicial 5 años",
+            "13 años (2 Ini. + 6 Prim. + 5 Sec.)",
+            "2 años",
+            "11 años",
+            "Aprox. S/ 10.153 (84,6 %)"
+          ],
+          [
+            "Ingresa en 1.º Secundaria y se retira al terminar 4.º Secundaria",
+            "5 años (1.º a 5.º Sec.)",
+            "4 años",
+            "1 año",
+            "Aprox. S/ 2.400 (20 %)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "plazos-y-documentos-para-solicitar-reembolso",
+      "heading": "Plazos de pago y documentos que debes presentar al colegio",
+      "level": 2,
+      "paragraphs": [
+        "Para iniciar el trámite sin demoras administrativas, presenta una solicitud formal por mesa de partes (física o virtual) dirigida a la dirección y administración del colegio, comunicando el retiro o traslado y solicitando la liquidación proporcional de la cuota de ingreso.",
+        "Adjunta copia del comprobante de pago original de la cuota de ingreso (boleta, factura o constancia de transferencia) y el número de cuenta bancaria del padre, madre o apoderado que efectuó el abono. El reglamento establece que el colegio debe acordar el cronograma de devolución y no puede superar los plazos máximos legales tras la desvinculación formal, salvo acuerdo expreso distinto firmado por las partes."
+      ],
+      "callout": {
+        "label": "Verifica en Identicole MINEDU",
+        "text": "Antes de matricular a tu hijo en un colegio privado en Perú, consulta el portal oficial Identicole del MINEDU para comparar pensiones históricas, matrícula y cuota de ingreso declaradas oficialmente por cada institución."
+      }
+    },
+    {
+      "id": "que-pasa-si-el-colegio-se-niega-a-devolver",
+      "heading": "Qué hacer si el colegio se niega o demora la devolución",
+      "level": 2,
+      "paragraphs": [
+        "Si la administración responde que 'la cuota de ingreso no es reembolsable según su reglamento interno', recuerda que ninguna norma interna de un colegio privado puede estar por encima de un Decreto Supremo ni de la Ley de Centros Educativos Privados.",
+        "El primer paso es dejar constancia formal en el Libro de Reclamaciones físico o virtual del colegio (obligatorio por ley). Si en un plazo de 15 días hábiles no recibes respuesta favorable o pago efectivo, puedes presentar una denuncia o reclamo ante Indecopi (a través de Reclama Virtual) y notificar paralelamente a la UGEL correspondiente por incumplimiento de las condiciones de prestación del servicio educativo."
+      ]
+    },
+    {
+      "id": "diferencias-entre-cuota-de-ingreso-matricula-y-pension",
+      "heading": "No confundir cuota de ingreso con matrícula ni pensión mensual",
+      "level": 2,
+      "paragraphs": [
+        "Es importante distinguir los tres únicos cobros autorizados por la legislación peruana en colegios privados: la cuota de ingreso (se paga una sola vez por alumno nuevo), la matrícula anual (no puede exceder el valor de una pensión mensual) y la pensión de enseñanza (se cobra por mes efectivamente cursado).",
+        "Mientras que la matrícula cubre los gastos administrativos del año escolar específico en curso y no se devuelve una vez iniciado el servicio anual, la cuota de ingreso tiene vocación plurianual y por ello genera derecho de devolución proporcional ante un retiro anticipado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Aplica la devolución si pagué la cuota de ingreso antes de 2020?",
+      "answer": "La aplicación temporal depende de la fecha del contrato educativo y los criterios emitidos por Indecopi en cada caso. En contratos firmados o renovados bajo el marco del D.U. 002-2020 y D.S. 005-2021-MINEDU el derecho es directo; para cuotas antiguas conviene revisar el contrato original y consultar gratuitamente a Indecopi."
+    },
+    {
+      "question": "¿El colegio puede descontar deudas de pensiones de la cuota de ingreso a devolver?",
+      "answer": "Sí. La normativa permite que el colegio compense deudas líquidas y exigibles por pensiones o servicios educativos impagos debidamente sustentados antes de transferir el saldo restante a la familia."
+    },
+    {
+      "question": "¿Qué pasa si el alumno fue expulsado o no pasó de año?",
+      "answer": "El derecho al cálculo proporcional aplica ante cualquier terminación del vínculo educativo antes de culminar el último grado ofrecido por el colegio, incluyendo traslado voluntario o no renovación de matrícula."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

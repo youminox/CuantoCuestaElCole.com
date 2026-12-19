@@ -1,0 +1,154 @@
+{
+  "id": 128,
+  "slug": "que-gramaje-de-papel-usar-para-laminas-y-trabajos-colegio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "Qué Gramaje de Papel Usar para Trabajos, Portadas y Láminas Escolares",
+  "metaDescription": "Diferencias entre 80 g estándar, 100 g doble cara sin transparencia, 160 g cartulina y papel fotográfico mate para proyectos.",
+  "primaryKeyword": "gramaje papel trabajos escolares",
+  "secondaryKeywords": [
+    "gramaje papel trabajos escolares espana",
+    "gramaje papel trabajos escolares latinoamerica",
+    "guia gramaje papel trabajos padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre gramaje papel trabajos escolares en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Epson EcoTank ET-2850"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato (proyectos y láminas)",
+    "budgetTier": "Paquetes de 4 a 15 € según grosor y acabado",
+    "compatibility": "Impresoras de tanque de tinta (Epson EcoTank), láser e inyección",
+    "durability": "Evita atascos de impresora y hojas arrugadas en entregas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-18",
+  "publishedAt": "2027-01-18",
+  "updatedAt": "2027-01-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1073,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para imprimir trabajos escolares diarios, el papel estándar de 80 g/m² basta si imprimes a una cara, pero para entregas a doble cara sin transparencias conviene usar 100 g/m². Las portadas firmes y diplomas requieren 120–160 g/m² (cartulina fina), las láminas de dibujo técnico o acuarela escolar necesitan 130–200 g/m², y las maquetas o fotografías de proyectos lucen mejor en papel fotográfico mate de 180–220 g/m².",
+  "sections": [
+    {
+      "id": "que-significa-el-gramaje-en-papel",
+      "heading": "Qué significa el gramaje (g/m²) y por qué cambia el resultado de un trabajo",
+      "level": 2,
+      "paragraphs": [
+        "El gramaje mide el peso en gramos de una hoja de papel de un metro cuadrado de superficie. Aunque muchas familias compran un único paquete de folios de 80 g/m² para todo el curso, el grosor y la opacidad del papel marcan la diferencia entre un trabajo que se transparenta y se ondula con la tinta y una entrega limpia de aspecto profesional.",
+        "En impresoras domésticas de inyección o tanque de tinta (como la Epson EcoTank ET-2850), la tinta líquida humedece las fibras de celulosa. Si el gramaje es demasiado bajo para un trabajo con gráficos de colores o mapas completos, la hoja se abomba al secarse y deja ver la impresión del reverso."
+      ],
+      "table": {
+        "caption": "Guía rápida de gramajes escolares según el tipo de tarea o proyecto",
+        "headers": [
+          "Gramaje (g/m²)",
+          "Nombre comercial habitual",
+          "Uso escolar ideal",
+          "Compatible con impresora doméstica"
+        ],
+        "rows": [
+          [
+            "75–80 g/m²",
+            "Folio / Bond estándar",
+            "Borradores, ejercicios sueltos y apuntes a una cara",
+            "Sí, en todas (bandeja normal)"
+          ],
+          [
+            "90–100 g/m²",
+            "Papel premium / alta opacidad",
+            "Trabajos a doble cara, monografías y gráficos",
+            "Sí, sin riesgo de atasco"
+          ],
+          [
+            "120–160 g/m²",
+            "Cartulina fina / papel Bristol",
+            "Portadas, dípticos, fichas recortables y tarjetas",
+            "Sí (usar alimentación trasera o recta)"
+          ],
+          [
+            "180–220 g/m²",
+            "Cartulina gruesa / fotográfico mate",
+            "Láminas de exposición, fotos de maquetas y portadas rígidas",
+            "Revisar límite máximo del fabricante (suele ser 250–300 g)"
+          ],
+          [
+            "250–300 g/m²",
+            "Cartulina escolar / acuarela",
+            "Láminas de plástica con témpera o acuarela manual",
+            "Solo impresoras con bandeja trasera recta"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "papel-80g-vs-100g-trabajos-escritos",
+      "heading": "80 g frente a 100 g: cuándo merece la pena subir de grosor",
+      "level": 2,
+      "paragraphs": [
+        "El paquete clásico de 500 hojas de 80 g/m² (A4 o tamaño Carta en Latinoamérica) sigue siendo el más económico para imprimir lecturas, guías de ejercicios y borradores. Sin embargo, cuando el profesor de Secundaria o Bachillerato pide un dossier de 15 páginas impreso a doble cara con fotografías o tablas, el papel de 80 g suele traslucir el texto de la cara contraria.",
+        "Tener en casa un paquete separado de 100 g/m² (como Navigator Presentation o HP ColorChoice) resuelve ese problema al instante: ofrece mayor blancura (CIE 160+), tacto satinado suave y cero ondulación con impresoras de tinta."
+      ],
+      "bullets": [
+        "Si subrayas apuntes con rotuladores fluorescentes, el papel de 90–100 g evita que la tinta traspase al reverso.",
+        "Para impresiones en blanco y negro rápidas, el de 80 g sigue siendo el más rentable.",
+        "En impresoras láser, el exceso de calor puede curvar ligeramente hojas muy finas de 70–75 g; mejor partir de 80 g."
+      ]
+    },
+    {
+      "id": "laminas-dibujo-tecnico-y-plastica",
+      "heading": "Qué papel elegir para láminas de Dibujo Técnico y Plástica",
+      "level": 2,
+      "paragraphs": [
+        "En Dibujo Técnico de Secundaria y Bachillerato, usar folios normales es un error seguro: la punta metálica del compás perfora el papel con facilidad y la goma de borrar arruga la hoja tras dos correcciones. Para láminas con escuadra, cartabón y estilógrafo se necesita papel liso satinado de entre 130 y 160 g/m² (como las clásicas láminas Basik o Canson en formato A4 o A3).",
+        "Para Educación Plástica con rotuladores de alcohol, témperas o acuarela escolar, busca bloques de papel ligeramente texturizado de 180 a 250 g/m² para que el agua no rompa la superficie al frotar con el pincel."
+      ],
+      "callout": {
+        "label": "Cuidado con los atascos en impresoras de casa",
+        "text": "Antes de meter cartulina de 160–220 g/m² en tu impresora, comprueba que tenga bandeja de alimentación trasera vertical. Si tu impresora solo carga papel desde un cajón inferior en forma de 'U', la cartulina gruesa puede atascarse en el rodillo de giro."
+      }
+    },
+    {
+      "id": "papel-fotografico-mate-vs-brillante",
+      "heading": "Papel fotográfico mate o brillante para murales y portadas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando toca entregar un lapbook, un mural científico o una portada visualmente exigente, el papel fotográfico de inyección ofrece colores mucho más vivos porque lleva un recubrimiento microporoso que fija la tinta en la superficie en lugar de absorberla.",
+        "Para el colegio, el acabado mate (180–200 g/m²) suele ser más práctico que el brillante: no refleja los focos del aula cuando se expone en el corcho, no marca huellas dactilares al pasarlo entre compañeros y permite escribir encima con bolígrafo o rotulador permanente sin correrse."
+      ]
+    },
+    {
+      "id": "configuracion-impresora-y-almacenamiento",
+      "heading": "Cómo configurar el controlador antes de imprimir papeles gruesos",
+      "level": 2,
+      "paragraphs": [
+        "De nada sirve comprar buen papel si envías el trabajo con el ajuste predeterminado de 'Papel normal'. En la ventana de impresión de Windows, Mac o tablet, cambia el 'Tipo de papel' a 'Papel grueso / Mate' o 'Papel fotográfico mate' según corresponda. Esto ralentiza ligeramente el paso del papel y dosifica la cantidad exacta de tinta para que seque sin manchas.",
+        "Guarda los paquetes abiertos dentro de su envoltorio o en una caja cerrada en lugar seco: el papel húmedo provoca dobles alimentaciones y atascos en el momento más inoportuno, la noche antes de la entrega."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo imprimir cartulina escolar de 180 gramos en una Epson EcoTank o HP normal?",
+      "answer": "La mayoría de modelos Epson EcoTank con carga trasera (como la ET-2850) admiten sin problema hasta 250–300 g/m² seleccionando 'Papel grueso' en ajustes. En impresoras con cajón inferior exclusivo sin entrada trasera, el límite seguro suele estar en 160 g/m²."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre papel A4 y papel Carta (Letter) en trabajos escolares?",
+      "answer": "El formato A4 (210 × 297 mm) es el estándar en España y gran parte de Sudamérica, mientras que el tamaño Carta (215,9 × 279,4 mm) predomina en México, Colombia y Perú. Verifica el tamaño del documento en Word o Google Docs antes de imprimir para que no se corten los márgenes."
+    },
+    {
+      "question": "¿Qué gramaje necesito para imprimir tarjetas de estudio (flashcards) que no se doblen?",
+      "answer": "Para fichas de repaso o tarjetas de vocabulario duraderas, el punto óptimo está entre 160 y 200 g/m² (cartulina blanca lisa), ya que conserva rigidez en la mochila sin atascar la impresora."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

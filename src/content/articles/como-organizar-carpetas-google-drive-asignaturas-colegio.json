@@ -1,0 +1,152 @@
+{
+  "id": 223,
+  "slug": "como-organizar-carpetas-google-drive-asignaturas-colegio",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Cómo Organizar Carpetas en Google Drive por Curso y Asignatura",
+  "metaDescription": "Sistema probado de nomenclatura de archivos y copias de seguridad automáticas para que ningún estudiante pierda un trabajo la noche antes.",
+  "primaryKeyword": "organizar carpetas google drive colegio",
+  "secondaryKeywords": [
+    "organizar carpetas google drive colegio espana",
+    "organizar carpetas google drive colegio latinoamerica",
+    "guia organizar carpetas google padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre organizar carpetas google drive colegio en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Lenovo IdeaPad Slim 3 Chromebook"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Gratuito (Google Workspace / Cuenta personal)",
+    "compatibility": "Chromebooks, Windows, macOS, iPadOS y Android",
+    "durability": "Válido durante toda la etapa escolar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-04",
+  "publishedAt": "2027-03-04",
+  "updatedAt": "2027-03-04",
+  "readTime": "6 min de lectura",
+  "wordCount": 1189,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más fiable de organizar Google Drive para el colegio es crear una carpeta raíz por curso escolar (por ejemplo, `2026-2027_3ESO`), dentro incluir subcarpetas numeradas por asignatura (`01_Matematicas`, `02_Lengua`) y nombrar cada documento con fecha inversa `AAAA-MM-DD_Tema_Nombre`. Activar el acceso sin conexión en el Chromebook o portátil evita perder entregas si falla el Wi-Fi.",
+  "sections": [
+    {
+      "id": "por-que-se-pierden-los-trabajos",
+      "heading": "Por qué desaparecen los archivos escolares en la nube",
+      "level": 2,
+      "paragraphs": [
+        "El clásico drama de las diez de la noche —«mamá, se borró mi presentación de Ciencias»— casi nunca se debe a un fallo de los servidores de Google. Ocurre porque el estudiante guarda cincuenta archivos llamados `Documento sin título (14)` en la raíz de Mi unidad, trabaja con dos cuentas distintas a la vez (la del colegio y la personal de Gmail) o sube fotos desde el móvil sin moverlas a ninguna carpeta.",
+        "Cuando el centro educativo utiliza Google Classroom, el sistema crea automáticamente una carpeta llamada `Classroom` con subcarpetas por clase. El error está en mezclar apuntes propios, descargas de PDF y borradores dentro de esa carpeta autogenerada, o en eliminar archivos de Classroom al terminar el trimestre pensando que ya no se necesitarán para los exámenes finales."
+      ],
+      "bullets": [
+        "Separa cuentas: usa perfiles distintos en Chrome para la cuenta institucional del colegio y la cuenta familiar.",
+        "Prohíbe el «Documento sin título»: la primera acción al abrir Google Docs o Slides debe ser poner nombre.",
+        "No edites desde la carpeta «Recientes» sin saber dónde está guardado el archivo."
+      ]
+    },
+    {
+      "id": "estructura-maestra-de-carpetas",
+      "heading": "Estructura maestra de carpetas por curso y asignatura",
+      "level": 2,
+      "paragraphs": [
+        "Un árbol de carpetas limpio no debería superar los tres niveles de profundidad; si hay demasiados subniveles, el estudiante acaba soltando los archivos fuera por pereza. Al comienzo de cada curso, dedica quince minutos con tu hijo a montar la estructura completa y asignarle colores distintos a cada materia para localizarlas de un vistazo.",
+        "Dentro de cada asignatura basta con tres subcarpetas estándar: apuntes y resúmenes, trabajos entregables y recursos del profesor (PDFs, rúbricas o guías de estudio). Al finalizar el curso, la carpeta entera del año se mueve a una carpeta llamada `00_Archivo_Anos_Anteriores`, liberando la vista principal para el grado siguiente sin borrar nada."
+      ],
+      "table": {
+        "caption": "Esquema recomendado de carpetas y nomenclatura escolar",
+        "headers": [
+          "Nivel",
+          "Ejemplo de nombre",
+          "Qué se guarda dentro"
+        ],
+        "rows": [
+          [
+            "Nivel 1 (Curso)",
+            "2026-2027_2ESO (o Grado 8)",
+            "Todas las materias activas del año lectivo"
+          ],
+          [
+            "Nivel 2 (Materia)",
+            "01_Matematicas, 02_Biologia, 03_Ingles",
+            "Colores distintos por asignatura; orden numérico fijo"
+          ],
+          [
+            "Nivel 3 (Tipo)",
+            "Apuntes / Trabajos / Guias_PDF",
+            "Separa lo que redacta el alumno de los PDFs descargados"
+          ],
+          [
+            "Archivo individual",
+            "2027-03-15_CelulaVegetal_Lab.gdoc",
+            "Fecha AAAA-MM-DD + tema + tipo, sin tildes ni espacios raros"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nomenclatura-y-control-de-versiones",
+      "heading": "Reglas de nombres para encontrar cualquier deber en 3 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Ordenar archivos alfabéticamente falla cuando los nombres empiezan por «Trabajo de...» o «Tarea...». Si el estudiante adopta el formato `AAAA-MM-DD_Asignatura_Tema`, Google Drive ordena cronológicamente todos los documentos dentro de la carpeta sin esfuerzo. Para proyectos largos que duran varias semanas (como monografías del Bachillerato Internacional o trabajos de investigación), basta con usar el mismo documento maestro y consultar el historial de versiones de Google Docs en lugar de duplicar archivos llamados `Final_v2_DEFINITIVO`.",
+        "En equipos escolares como un Lenovo IdeaPad Slim 3 Chromebook o cualquier portátil con Chrome, enseñar el atajo `Ctrl + S` no es necesario en Docs, pero sí conviene mostrarles dónde está `Archivo > Historial de versiones > Poner nombre a esta versión` antes de hacer cambios drásticos."
+      ],
+      "callout": {
+        "label": "Consejo práctico",
+        "text": "Crea un acceso directo a la carpeta del curso actual haciendo clic derecho > Añadir acceso directo a Drive, o márcala como «Destacada» para tenerla siempre a un clic en la barra lateral izquierda."
+      }
+    },
+    {
+      "id": "acceso-sin-conexion-y-copias",
+      "heading": "Activar el modo sin conexión y copias de seguridad automáticas",
+      "level": 2,
+      "paragraphs": [
+        "Quedarse sin internet en el autobús escolar o sufrir una caída del router doméstico la tarde previa a una exposición no debería paralizar el estudio. En Chrome (tanto en Chromebook como en Windows o Mac), entra en la configuración de Google Drive y activa la casilla «Sin conexión» para que los documentos, hojas de cálculo y presentaciones recientes se guarden localmente y se sincronicen automáticamente al volver la red.",
+        "Además, si el colegio cierra la cuenta institucional cuando el alumno se gradúa o cambia de centro —algo muy habitual en colegios privados y concertados—, el estudiante perdería años de apuntes y portafolios. Una vez al año, en vacaciones, utiliza Google Takeout o la función «Transferir tu contenido» para copiar la carpeta del curso completo a una cuenta personal supervisada o a un disco externo."
+      ],
+      "bullets": [
+        "Comprueba que la extensión «Documentos de Google sin conexión» esté instalada en el navegador Chrome.",
+        "En asignaturas con archivos pesados (vídeos de edición o diseños 3D), sube el archivo final y borra los borradores descartados para no agotar los 15 GB gratuitos.",
+        "Revisa la papelera cada fin de mes: Drive elimina definitivamente los archivos tras 30 días en la papelera."
+      ]
+    },
+    {
+      "id": "mantenimiento-semanal-en-5-minutos",
+      "heading": "El ritual de los viernes: 5 minutos de limpieza digital",
+      "level": 2,
+      "paragraphs": [
+        "Ningún sistema de carpetas aguanta un trimestre entero si no se mantiene. La rutina más sencilla consiste en dedicar cinco minutos cada viernes por la tarde —justo al vaciar la mochila para el fin de semana— a revisar la carpeta «Descargas» del portátil y la raíz de «Mi unidad» en Drive.",
+        "Todo PDF útil que haya quedado suelto se arrastra a su carpeta de asignatura, los instaladores o imágenes temporales se borran, y se confirma que las tareas entregadas en Classroom aparecen como «Entregadas» y no como «Borrador». Este hábito reduce drásticamente el estrés de última hora y enseña autonomía digital real."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos GB de espacio necesita un estudiante en Google Drive?",
+      "answer": "Para documentos de texto, presentaciones y PDFs de Secundaria, los 15 GB gratuitos de una cuenta estándar alcanzan para varios años. Si la cuenta es institucional (Google Workspace for Education), el colegio asigna la cuota; solo conviene vigilar el espacio si el alumno sube vídeos en 4K o copias de fotos del móvil."
+    },
+    {
+      "question": "¿Conviene usar la cuenta del colegio o una personal para guardar apuntes?",
+      "answer": "Las entregas oficiales y tareas de Google Classroom deben hacerse siempre con la cuenta institucional del colegio para respetar permisos y privacidad. Sin embargo, al finalizar cada curso escolar es muy recomendable exportar una copia de los mejores trabajos a una cuenta personal familiar por si el centro desactiva la cuenta al graduarse."
+    },
+    {
+      "question": "¿Cómo evito que mi hijo borre por accidente un archivo compartido de grupo?",
+      "answer": "Si varios compañeros editan un mismo archivo, el creador debe mantenerlo en una carpeta de trabajo en grupo y usar «Archivo > Historial de versiones» para restaurar cualquier borrado accidental. Quitar el rol de «Editor» cuando solo se necesita lectura también previene eliminaciones."
+    },
+    {
+      "question": "¿Funciona este sistema de carpetas en iPad o tablet Android?",
+      "answer": "Sí. La app oficial de Google Drive en iPadOS y Android respeta exactamente la misma jerarquía de carpetas, colores y accesos destacados. Solo recuerda activar «Permitir el uso sin conexión» tocando los tres puntos de los documentos clave antes de salir de casa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

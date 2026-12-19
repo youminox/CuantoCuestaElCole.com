@@ -1,0 +1,253 @@
+{
+  "id": 104,
+  "slug": "texas-instruments-ti-84-plus-ce-t-python-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "TI-84 Plus CE-T Python Edition: Análisis para IB y SAT",
+  "metaDescription": "Evaluamos la clásica TI-84 Plus CE-T a color con batería recargable y Python integrado para colegios americanos, exámenes SAT/AP y Diploma IB.",
+  "primaryKeyword": "ti-84 plus ce-t python",
+  "secondaryKeywords": [
+    "ti-84 plus ce-t python espana",
+    "ti-84 plus ce-t python latinoamerica",
+    "comparativa ti-84 plus ce-t amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar TI-84 Plus CE-T Python, Casio fx-CG50, TI-Nspire CX II-T en Amazon.",
+  "amazonBrandsModels": [
+    "TI-84 Plus CE-T Python",
+    "Casio fx-CG50",
+    "TI-Nspire CX II-T"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (IB), AP, SAT y Preparatoria",
+    "budgetTier": "Gama media-alta",
+    "compatibility": "Amazon.es y Amazon.com / Aprobada IB, SAT, ACT y AP",
+    "durability": "5 a 7 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-07",
+  "publishedAt": "2027-01-07",
+  "updatedAt": "2027-01-07",
+  "readTime": "9 min de lectura",
+  "wordCount": 1797,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Texas Instruments TI-84 Plus CE-T Python Edition es la calculadora gráfica más segura y universal para estudiantes de colegios americanos, Bachillerato Internacional (IB) y exámenes SAT o AP. Su pantalla a color retroiluminada, batería recargable por USB y aceptación sin restricciones en exámenes oficiales la convierten en una apuesta sin fallos cuando el profesor enseña con el estándar TI.",
+  "comparisonTable": {
+    "caption": "Comparativa de calculadoras gráficas aceptadas en Bachillerato Internacional (IB) y SAT",
+    "headers": [
+      "Modelo",
+      "Pantalla y batería",
+      "Lenguaje Python",
+      "Aprobación IB / SAT",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "TI-84 Plus CE-T Python Edition",
+        "2,8\" color retroiluminada / Recargable",
+        "Sí (integrado)",
+        "Sí en IB (Modo Examen), SAT, ACT y AP",
+        "125–155 € / USD"
+      ],
+      [
+        "Casio fx-CG50",
+        "3,1\" color alta resolución / 4 pilas AAA",
+        "Sí (MicroPython)",
+        "Sí en IB (Modo Examen), SAT, ACT y AP",
+        "105–135 € / USD"
+      ],
+      [
+        "TI-Nspire CX II-T (sin CAS)",
+        "3,2\" color / Recargable",
+        "Sí (nativo avanzado)",
+        "Sí en IB (Modo Examen), SAT, ACT y AP",
+        "155–185 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Texas Instruments TI-84 Plus CE-T Python Edition",
+      "badge": "Estándar SAT y Colegios Americanos",
+      "bestFor": "Alumnos de colegios estadounidenses, internacionales IB y preparatoria que siguen guías de clase basadas en TI-84",
+      "gradeLevel": "Bachillerato / High School / IB",
+      "priceRange": "125–155 € / USD",
+      "keySpecs": [
+        "Pantalla en color de alta resolución (320 x 240 píxeles) retroiluminada",
+        "Batería recargable TI integrada con cable USB incluido (hasta un mes por carga)",
+        "Programación en Python nativa además de TI-Basic",
+        "Modo Examen oficial mediante LED indicador frontal y cable/software TI Connect CE"
+      ],
+      "pros": [
+        "El 90 % de libros de texto estadounidenses, IB y tutoriales en vídeo usan sus menús exactos",
+        "Muy fina, ligera y con batería recargable sin gasto en pilas AAA",
+        "Aceptada en SAT, ACT, AP y Bachillerato Internacional sin motor CAS"
+      ],
+      "cons": [
+        "Más lenta graficando funciones complejas o 3D que la Casio fx-CG50",
+        "Precio superior al de Casio ofreciendo menor resolución de pantalla"
+      ],
+      "analysis": "La TI-84 Plus CE-T Python Edition no es la calculadora más rápida del mercado, pero sí la más compatible con el aula real en colegios americanos e internacionales. Su enorme ventaja práctica reside en la estandarización: casi todos los manuales de Oxford IB, Pearson, exámenes de práctica del SAT y vídeos explicativos muestran exactamente las teclas 'Y=', '2nd + TRACE' o 'STAT' de la familia TI-84. Para un estudiante bajo presión en un examen, no tener que traducir menús de otra marca ahorra tiempo y nervios. Esta edición 'Python' añade un procesador secundario que acelera la ejecución de scripts y permite practicar programación en clase de informática o matemáticas aplicadas. Su diseño delgado con batería recargable y cubierta deslizante rígida aguanta sin problemas cinco o seis años entre el instituto y los primeros cursos universitarios.",
+      "queryES": "texas instruments ti 84 plus ce t python",
+      "queryUS": "texas instruments ti-84 plus ce python"
+    },
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Mejor Calidad-Precio y Gráficos 3D",
+      "bestFor": "Estudiantes de IB y Bachillerato europeo que buscan gráficos más rápidos por menos dinero",
+      "gradeLevel": "Secundaria alta y Bachillerato / IB",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "Pantalla a color de 3,1 pulgadas (384 x 216 px) con más de 65.000 colores",
+        "Graficado 3D nativo de esferas, cilindros y planos",
+        "Menú visual por iconos muy intuitivo y función Picture Plot",
+        "Funciona con 4 pilas AAA (alrededor de 140 horas de uso)"
+      ],
+      "pros": [
+        "Suele costar entre 20 y 35 €/USD menos que la TI-84 Plus CE-T",
+        "Velocidad de cálculo y trazado de curvas notablemente más rápida",
+        "Menús visuales más fáciles de aprender si el colegio no impone Texas Instruments"
+      ],
+      "cons": [
+        "Usa pilas AAA en lugar de batería interna recargable",
+        "Menor presencia en guías de colegios con currículum estadounidense"
+      ],
+      "analysis": "La Casio fx-CG50 es la gran rival de la TI-84 y, desde el punto de vista técnico, ofrece más hardware por menos dinero. Su pantalla es más nítida, grafica funciones implícitas y figuras en 3D con una fluidez muy superior y su menú por iconos resulta más amigable para quien nunca ha usado una calculadora gráfica. Además, cumple escrupulosamente con las exigencias del Bachillerato Internacional (IB) gracias a su Modo Examen verificable en segundos. ¿Cuándo elegir la Casio frente a la TI-84? Siempre que el profesor de matemáticas no utilice exclusivamente emuladores de Texas Instruments en la pizarra digital. Si el colegio da libertad de marca, la fx-CG50 ahorra presupuesto y ofrece gráficos más claros.",
+      "queryES": "casio fx cg50 calculadora grafica",
+      "queryUS": "casio fx-cg50 graphing calculator"
+    },
+    {
+      "name": "Texas Instruments TI-Nspire CX II-T (sin CAS)",
+      "badge": "Más Avanzada en Entorno TI",
+      "bestFor": "Alumnos de IB Math AA Higher Level y futuras carreras STEM que buscan entorno tipo ordenador",
+      "gradeLevel": "Bachillerato / IB HL / Universidad",
+      "priceRange": "155–185 € / USD",
+      "keySpecs": [
+        "Pantalla a color de 3,2 pulgadas con navegación mediante touchpad",
+        "Sistema de documentos dinámicos que vincula hojas de cálculo, gráficos y geometría",
+        "Batería recargable de larga duración y programación Python avanzada",
+        "Versión sin CAS (roja/blanca o azul según región) aprobada en exámenes IB"
+      ],
+      "pros": [
+        "Permite guardar problemas completos por pestañas como si fueran archivos de ordenador",
+        "Mucho más potente en geometría dinámica y hojas de cálculo que la TI-84",
+        "Excelente transición hacia carreras de ingeniería y ciencias"
+      ],
+      "cons": [
+        "Curva de aprendizaje inicial más empinada por la gestión de documentos y touchpad",
+        "Atención al comprar: la versión 'CAS' está prohibida en el IB y el ACT"
+      ],
+      "analysis": "Dentro de la propia casa Texas Instruments, la TI-Nspire CX II-T representa un salto generacional frente a la clásica TI-84 Plus CE-T. En lugar de trabajar sobre pantallas aisladas, organiza cada ejercicio en documentos con pestañas vinculadas: si cambias un parámetro en la tabla de datos, el gráfico se actualiza en tiempo real. Esto resulta brillante para la Evaluación Interna (IA) del Bachillerato Internacional o proyectos de física y estadística. Sin embargo, exige dedicar varias tardes a dominar sus menús y el cursor táctil, y su precio es sensiblemente mayor. Para la mayoría de estudiantes de colegio americano o IB Standard Level, la TI-84 Plus CE-T sigue siendo más directa y rápida de manejar en exámenes cronometrados.",
+      "queryES": "ti nspire cx ii t sin cas",
+      "queryUS": "ti-nspire cx ii graphing calculator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-ce-vs-ce-t-python",
+      "heading": "Diferencia entre TI-84 Plus CE y TI-84 Plus CE-T Python Edition",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar este modelo en Amazon.es y Amazon.com verás dos nomenclaturas muy parecidas: 'TI-84 Plus CE' (habitual en Estados Unidos y Latinoamérica) y 'TI-84 Plus CE-T' (la versión europea). Funcionalmente son casi idénticas, pero la variante 'CE-T' añade un LED indicador en la parte superior que parpadea cuando está activo el Modo Examen, requisito imprescindible en exámenes europeos e internacionales.",
+        "La coletilla 'Python Edition' indica la generación actual que incorpora soporte nativo para programar en Python mediante un coprocesador dedicado. Si encuentras una oferta de la versión antigua sin Python, conviene verificar el precio: si la diferencia es pequeña, compra siempre la Python Edition porque incluye mejoras internas de memoria y mayor compatibilidad con futuras actualizaciones."
+      ],
+      "bullets": [
+        "Pantalla retroiluminada a color que permite distinguir hasta 10 funciones simultáneas con colores distintos.",
+        "Incluye cable de carga USB y cable de conexión calculadora-calculadora para compartir programas.",
+        "Carcasa protectora rígida deslizante que cubre por completo la pantalla y las teclas."
+      ]
+    },
+    {
+      "id": "aprobacion-oficial-ib-sat-act-ap",
+      "heading": "Validez oficial en Bachillerato Internacional (IB), SAT, ACT y exámenes AP",
+      "level": 2,
+      "paragraphs": [
+        "El miedo principal de cualquier padre antes de gastar más de 130 €/USD en una calculadora es que el supervisor del examen la retire en la puerta del aula. Con la TI-84 Plus CE-T Python Edition ese riesgo es cero si se activa el protocolo correspondiente: carece de sistema algebraico computacional (CAS), por lo que está autorizada en el SAT, ACT, exámenes AP de College Board y en el Programa del Diploma del Bachillerato Internacional (IB).",
+        "En el caso concreto del IB, los colegios exigen poner la calculadora en 'Press-to-Test' o Modo Examen justo antes de entrar a la prueba de Matemáticas (Paper 2 y Paper 3). Este modo bloquea temporalmente aplicaciones de terceros y notas guardadas en memoria hasta que se vuelve a conectar a un ordenador o a otra calculadora tras finalizar el examen."
+      ],
+      "callout": {
+        "label": "Advertencia para España (Selectividad / PAU)",
+        "text": "En pruebas de acceso a la universidad en España (PAU/EBAU), la mayoría de comunidades autónomas prohíben calculadoras gráficas o programables. La TI-84 Plus CE-T está orientada a colegios internacionales (IB, sistema británico o americano), SAT y universidad."
+      }
+    },
+    {
+      "id": "bateria-recargable-y-cuidado-en-clase",
+      "heading": "Batería recargable y mantenimiento para que dure todo el bachillerato",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de la Casio fx-CG50 que utiliza cuatro pilas AAA, la TI-84 Plus CE-T integra una batería recargable de ion-litio que se carga con cable USB-B mini (incluido) en unas cuatro horas y aguanta entre dos y cuatro semanas de uso escolar normal.",
+        "Un consejo importante si la calculadora va a pasar los meses de verano guardada sin usarse: no la dejes completamente descargada en el cajón, ya que las baterías de litio sufren si bajan al 0 % durante meses. Cárgala al 70–80 % antes de las vacaciones y vuelve a revisarla dos semanas antes de empezar el curso o un examen oficial."
+      ]
+    },
+    {
+      "id": "como-saber-si-tu-colegio-prefiere-ti-o-casio",
+      "heading": "Cómo saber si conviene comprar la TI-84 Plus CE-T o la Casio fx-CG50",
+      "level": 2,
+      "paragraphs": [
+        "Antes de decidir por especificaciones técnicas, pregunta al departamento de matemáticas del colegio qué calculadora proyecta el profesor en clase. Si el centro sigue el currículo americano, prepara el SAT o utiliza guías de Texas Instruments, la TI-84 Plus CE-T evitará que el alumno pierda el ritmo siguiendo los pasos en la pizarra.",
+        "Si por el contrario el colegio permite elegir libremente entre modelos aprobados por el IB o el profesor usa Casio, la fx-CG50 ofrece pantalla más nítida y menor coste inicial."
+      ],
+      "table": {
+        "caption": "Comparativa de uso práctico en el aula entre TI-84 CE-T y Casio fx-CG50",
+        "headers": [
+          "Criterio escolar",
+          "TI-84 Plus CE-T Python",
+          "Casio fx-CG50"
+        ],
+        "rows": [
+          [
+            "Tutoriales y libros americanos/IB",
+            "Cobertura casi total",
+            "Buena, pero menor presencia en libros US"
+          ],
+          [
+            "Velocidad al graficar 3D",
+            "Básica / limitada",
+            "Rápida y con gráficos 3D nativos"
+          ],
+          [
+            "Alimentación eléctrica",
+            "Batería interna recargable USB",
+            "4 pilas AAA reemplazables"
+          ],
+          [
+            "Valor de reventa tras graduarse",
+            "Muy alto en colegios internacionales",
+            "Medio-alto"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Al comprar la TI-84 Plus CE-T Python Edition en Amazon, asegúrate de que el vendedor indique claramente que es la versión Python Edition nueva y verifica si compras en España o América: la versión 'CE-T' incluye el LED de Modo Examen y menús configurables en español e inglés, mientras que la versión estadounidense 'CE' funciona igual en SAT y AP pero puede carecer de ciertos menús europeos.",
+      "Conserva el cable USB original en el estuche o escritorio, ya que utiliza un conector Mini-USB tradicional (no USB-C) para cargar y transferir archivos desde el programa gratuito TI Connect CE."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La TI-84 Plus CE-T Python Edition está permitida en el Bachillerato Internacional (IB)?",
+      "answer": "Sí, está oficialmente aprobada por el IB siempre que se active el Modo Examen antes de entrar a las pruebas que permiten calculadora gráfica (como Paper 2 y Paper 3 de Matemáticas AA y AI)."
+    },
+    {
+      "question": "¿Incluye idioma español en los menús?",
+      "answer": "Sí, la TI-84 Plus CE-T permite cambiar el idioma de los menús a español, inglés, francés o alemán directamente desde los ajustes del sistema o mediante una aplicación gratuita oficial de Texas Instruments."
+    },
+    {
+      "question": "¿Cuánto dura la batería con una sola carga?",
+      "answer": "Con un uso diario típico de 45 a 60 minutos en clase y deberes, la batería dura entre dos y cuatro semanas completas, dependiendo del nivel de brillo seleccionado en la pantalla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

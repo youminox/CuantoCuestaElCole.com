@@ -1,0 +1,142 @@
+{
+  "id": 138,
+  "slug": "como-usar-apple-classroom-y-google-classroom-en-tablet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Google Classroom y Apple Schoolwork en Tablet: Guía para Padres",
+  "metaDescription": "Cómo revisar tareas pendientes, entregas calificadas y calendarios de exámenes desde la tablet escolar sin perderse avisos.",
+  "primaryKeyword": "google classroom tablet guia padres",
+  "secondaryKeywords": [
+    "google classroom tablet guia padres espana",
+    "google classroom tablet guia padres latinoamerica",
+    "guia google classroom tablet padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre google classroom tablet guia padres en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Apple iPad 10ª Generación"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria (3.º–6.º), Secundaria (ESO) y Bachillerato",
+    "budgetTier": "Gratuito (integrado en las cuentas escolares del centro)",
+    "compatibility": "iPad (iPadOS), Samsung Galaxy Tab (Android) y navegadores web",
+    "durability": "Seguimiento semanal durante toda la etapa escolar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "6 min de lectura",
+  "wordCount": 1067,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para controlar las tareas en tablet sin invadir el dispositivo del estudiante, activa los resúmenes semanales de Google Classroom en tu propio correo electrónico y revisa juntos la pestaña 'Tareas pendientes' cada viernes. Si el colegio usa iPad con Apple Schoolwork (Tareas de Clase), recuerda que no tiene un portal web separado para padres: el seguimiento se hace directamente desde la app del iPad del alumno o mediante los informes de progreso que envíe el docente.",
+  "sections": [
+    {
+      "id": "diferencia-google-classroom-apple-schoolwork-classroom",
+      "heading": "Google Classroom vs Apple Schoolwork y Apple Classroom: qué hace cada una",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias confunden las plataformas de Apple y Google porque sus nombres suenan casi idual. En un colegio que trabaja con tablets (como un Apple iPad 10ª Generación o una tablet Android), pueden convivir hasta tres herramientas distintas con funciones muy diferentes.",
+        "Google Classroom es el aula virtual universal donde los profesores publican tareas, fechas límite, archivos y notas; funciona igual en iPad, Android y ordenador. Apple Classroom (Aula), en cambio, es una herramienta presencial para que el profesor vea qué están haciendo los alumnos en clase, bloquee apps o abra una web en todos los iPads del aula a la vez. Finalmente, Apple Schoolwork (Tareas de Clase) es el equivalente de Apple para repartir fichas y actividades digitales en iPad."
+      ],
+      "table": {
+        "caption": "Comparativa de plataformas escolares en tablet y cómo participan los padres",
+        "headers": [
+          "Plataforma",
+          "Dispositivos compatibles",
+          "Para qué sirve",
+          "Acceso para padres"
+        ],
+        "rows": [
+          [
+            "Google Classroom",
+            "iPad, Android, Chromebook, PC",
+            "Entregar deberes, recibir notas y avisos",
+            "Resumen diario/semanal por email o revisión en app"
+          ],
+          [
+            "Apple Schoolwork (Tareas)",
+            "Solo iPad con ID escolar gestionado",
+            "Asignar fichas en PDF, Pages o apps educativas",
+            "Sin portal web propio; revisar directo en el iPad"
+          ],
+          [
+            "Apple Classroom (Aula)",
+            "Solo iPad (y Mac) en el aula física",
+            "Control del profesor dentro de clase (no en casa)",
+            "No aplica (solo uso docente presencial)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-revisar-google-classroom-en-tablet-sin-líos",
+      "heading": "Cómo revisar tareas pendientes y entregas en Google Classroom en 2 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual de los padres al abrir Google Classroom en la tablet del niño es mirar únicamente el 'Tablón' principal de cada asignatura. El Tablón se llena de comentarios, enlaces y mensajes antiguos, haciendo muy fácil pasar por alto un trabajo pendiente o una entrega marcada como 'Sin entregar'.",
+        "Para ir directo a lo importante, toca el menú de las tres rayas horizontales arriba a la izquierda y pulsa en 'Tareas pendientes'. Ahí verás tres pestañas claras: 'Asignadas' (lo que toca hacer esta semana o más adelante), 'Sin entregar' (deberes atrasados cuyo plazo venció) y 'Completadas' (donde puedes verificar si realmente adjuntó el archivo o solo pulsó 'Marcar como completada' en blanco)."
+      ],
+      "bullets": [
+        "Pide al tutor del colegio que te dé de alta en los 'Resúmenes para tutores' de Google Classroom usando tu email personal.",
+        "Puedes elegir recibir el resumen diario (útil en 5.º–6.º de Primaria) o semanal cada viernes por la tarde.",
+        "Si en la tablet hay varias cuentas de Gmail abiertas (la personal del padre y la escolar del hijo), Classroom mostrará un error de acceso hasta que selecciones el avatar de la cuenta del colegio arriba a la derecha."
+      ]
+    },
+    {
+      "id": "como-evitar-el-falso-entregado-en-tablet",
+      "heading": "El truco escolar más común: 'Tarea entregada' sin archivo adjunto",
+      "level": 2,
+      "paragraphs": [
+        "En tablet, especialmente cuando se escanean ejercicios en papel con la cámara del iPad o se trabaja en Google Docs, ocurre con frecuencia un fallo técnico o un despiste juvenil: el alumno pulsa el botón azul 'Marcar como tarea completada' sin haber esperado a que se suba la foto o el PDF.",
+        "En la vista del estudiante aparece como 'Entregada', pero el profesor recibe una carpeta vacía. Acostumbra a tu hijo a comprobar dentro de la tarea entregada que el archivo adjunto aparece listado debajo de 'Tu trabajo' con su miniatura visible antes de cerrar la tablet."
+      ],
+      "callout": {
+        "label": "Cómo escanear deberes en papel directamente desde Google Classroom en tablet",
+        "text": "Dentro de la tarea, pulsa 'Añadir trabajo' > 'Escáner' (en Android) o 'Hacer foto' / 'Escanear documentos' desde la app Archivos en iPad. Es mucho más nítido y ligero enviar un único PDF multipágina que cinco fotos sueltas desenfocadas."
+      }
+    },
+    {
+      "id": "seguimiento-en-apple-schoolwork-en-ipad",
+      "heading": "Cómo funciona Apple Schoolwork (Tareas de Clase) en colegios con iPad",
+      "level": 2,
+      "paragraphs": [
+        "Si el colegio utiliza el ecosistema gestionado de Apple (Apple School Manager) con la app Tareas de Clase (Schoolwork), los padres no reciben correos automáticos de resumen como en Google Classroom. Toda la actividad vive dentro del iPad del estudiante bajo su ID de Apple gestionado por el centro.",
+        "Para hacer seguimiento semanal sin generar conflictos, pacta una revisión breve de 5 minutos los miércoles y domingos en la sección 'Pendiente' de la app Tareas de Clase, donde aparecen ordenadas cronológicamente las entregas de Matemáticas, Lengua o Ciencias y los comentarios corregidos por el profesor."
+      ]
+    },
+    {
+      "id": "notificaciones-y-calendario-sin-saturar",
+      "heading": "Configurar notificaciones inteligentes en la tablet para no perder exámenes",
+      "level": 2,
+      "paragraphs": [
+        "Desactivar todas las notificaciones de Classroom por molestia provoca olvidos de última hora; dejarlas todas activas a las 22:00 rompe la rutina de descanso. La solución intermedia en iPadOS y Android es habilitar el 'Resumen programado' o el modo 'No molestar' nocturno a partir de las 20:30.",
+        "Además, vincula la app Google Calendar en la tablet con la cuenta escolar: cada fecha de entrega publicada en Google Classroom crea automáticamente un evento en el calendario con el día y la hora límite exacta."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo instalar Google Classroom en mi propio móvil para ver las tareas de mi hijo?",
+      "answer": "No es recomendable iniciar sesión con la cuenta escolar del niño en tu teléfono personal si el colegio aplica políticas estrictas de seguridad MDM, ya que puede pedir instalar perfiles de administración de empresa en tu móvil. Es mucho mejor recibir el resumen automático para tutores en tu email personal."
+    },
+    {
+      "question": "¿Por qué Google Classroom me dice 'No tienes permiso para ver este archivo' en el iPad?",
+      "answer": "Ocurre casi siempre porque la tablet tiene iniciada sesión en Safari o en Google Drive con una cuenta personal de Gmail en lugar de la cuenta institucional del colegio (@colegio.edu). Cambia el usuario en la esquina superior derecha de Drive/Classroom."
+    },
+    {
+      "question": "¿El profesor puede ver lo que hace mi hijo en casa con Apple Classroom?",
+      "answer": "No. Apple Classroom solo funciona mediante Bluetooth y red local dentro del aula física del colegio durante el horario lectivo. En cuanto el alumno sale del centro, el profesor no tiene visibilidad de la pantalla del iPad."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": 95,
+  "slug": "microsoft-office-gratis-para-estudiantes-colegio-como-activar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Microsoft Office 365 Gratis para Estudiantes: Cómo Activarlo",
+  "metaDescription": "Cómo aprovechar las licencias educativas gratuitas de Word, Excel y PowerPoint con el correo institucional del colegio y alternativas gratuitas.",
+  "primaryKeyword": "microsoft office gratis estudiantes colegio",
+  "secondaryKeywords": [
+    "microsoft office gratis estudiantes colegio espana",
+    "microsoft office gratis estudiantes colegio latinoamerica",
+    "guia microsoft office gratis padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre microsoft office gratis estudiantes colegio en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Asus Vivobook Go 15"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria, Bachillerato y Universidad",
+    "budgetTier": "Ahorro de 69–99 € / USD al año en licencias",
+    "compatibility": "Windows, macOS, iPad, Android y Chromebooks (web)",
+    "durability": "Válida mientras el estudiante esté matriculado"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-03",
+  "publishedAt": "2027-01-03",
+  "updatedAt": "2027-01-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1101,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los estudiantes de colegios e institutos con convenio Microsoft Education pueden activar gratis Word, Excel, PowerPoint, OneNote y Teams introduciendo su correo electrónico escolar en el portal oficial de Microsoft 365 Educación. Si el centro utiliza Google Workspace y no tiene convenio Microsoft, existen la versión gratuita de Office en la web y alternativas 100 % gratuitas como LibreOffice.",
+  "sections": [
+    {
+      "id": "como-funciona-microsoft-365-educacion",
+      "heading": "Qué incluye realmente Microsoft 365 Educación (y qué diferencias hay según plan)",
+      "level": 2,
+      "paragraphs": [
+        "Al comprar un portátil nuevo para el colegio (como un Asus Vivobook Go 15, Lenovo IdeaPad o MacBook Air), una de las primeras sorpresas de las familias es descubrir que Microsoft Word y PowerPoint solo vienen preinstalados como prueba de 30 días o piden suscripción anual de Microsoft 365 Personal (entre 69 y 99 euros o dólares al año).",
+        "Antes de pagar esa licencia, conviene comprobar si el colegio del estudiante ofrece acceso gratuito a través del programa Microsoft 365 Educación. Dependiendo del acuerdo de cada centro o consejería educativa, existen dos niveles: el plan A1 (gratuito para centros, que permite usar Word, Excel, PowerPoint y OneNote directamente en el navegador web más 1 TB en OneDrive) y los planes A3 o A5 (que además permiten descargar e instalar las aplicaciones completas de escritorio en hasta cinco ordenadores o tablets)."
+      ],
+      "bullets": [
+        "Word, Excel, PowerPoint y OneNote sin marcas de agua ni límites de páginas.",
+        "Almacenamiento en la nube de OneDrive escolar para no perder trabajos si se estropea el portátil.",
+        "Microsoft Teams y herramientas de lectura inmersiva integradas para apoyar la comprensión lectora."
+      ]
+    },
+    {
+      "id": "pasos-para-activarlo-con-el-correo-del-colegio",
+      "heading": "Cómo verificar y activar la licencia paso a paso en 3 minutos",
+      "level": 2,
+      "paragraphs": [
+        "El proceso de verificación es automático y no requiere tarjeta de crédito ni códigos impresos. Solo necesitas tener a mano la dirección de correo institucional asignada al alumno por el colegio o instituto (por ejemplo, alumno@colegio.edu o usuario@educa.madrid.org)."
+      ],
+      "bullets": [
+        "1. Entra en la página oficial de Microsoft 365 Educación (microsoft.com/es-es/education/products/office o microsoft.com/en-us/education/products/office).",
+        "2. Introduce el correo electrónico completo del estudiante en el campo de registro y pulsa en Empezar.",
+        "3. Selecciona 'Soy estudiante' y confirma el código de verificación que llegará al buzón escolar (o inicia sesión directamente con la contraseña del colegio si el dominio ya está federado).",
+        "4. Una vez dentro del portal portal.office.com, comprueba en la esquina superior derecha si aparece el botón 'Instalar aplicaciones'. Si aparece, puedes descargar la suite completa en Windows o Mac; si no, podrás trabajar gratis en la versión web."
+      ],
+      "callout": {
+        "label": "Nota sobre cuentas de alumno",
+        "text": "Cuando el estudiante termine el colegio o cambie de centro, esa cuenta institucional suele desactivarse tras unos meses. Acostúmbralo a guardar una copia de sus proyectos importantes en un disco local o cuenta personal."
+      }
+    },
+    {
+      "id": "que-hacer-si-el-colegio-usa-google-workspace",
+      "heading": "Qué hacer si el colegio no da licencia de escritorio o usa Google Classroom",
+      "level": 2,
+      "paragraphs": [
+        "Muchos colegios privados y públicos de España y Latinoamérica trabajan exclusivamente con Google Workspace (Gmail, Docs, Hojas de cálculo y Presentaciones). Al introducir un correo de un centro Google en la web de Microsoft, el sistema indicará que el dominio no es elegible para descarga gratuita de escritorio.",
+        "En ese escenario no hace falta pagar una suscripción de Office inmediatamente. Por un lado, cualquier usuario con una cuenta gratuita personal de Microsoft (@outlook.com o @hotmail.com) puede utilizar Office Online en el navegador sin coste y abrir archivos .docx o .pptx. Por otro lado, para trabajar sin conexión a internet en casa o en el autobús escolar, existen suites gratuitas de escritorio muy maduras."
+      ],
+      "table": {
+        "caption": "Opciones legales y gratuitas para redactar trabajos escolares sin pagar suscripción",
+        "headers": [
+          "Opción",
+          "¿Funciona sin internet?",
+          "Compatibilidad con .docx / .pptx",
+          "Recomendada para"
+        ],
+        "rows": [
+          [
+            "Microsoft 365 Educación (Plan A3/A5)",
+            "Sí (apps instaladas)",
+            "100 % nativa",
+            "Colegios con convenio Microsoft completo"
+          ],
+          [
+            "Microsoft 365 Web (con cuenta Outlook gratis)",
+            "No (requiere navegador)",
+            "100 % nativa",
+            "Tareas puntuales en casa con Wi-Fi"
+          ],
+          [
+            "Google Docs / Slides / Sheets",
+            "Sí (activando modo offline)",
+            "Alta (exporta a .docx y PDF)",
+            "Centros con Google Classroom y Chromebooks"
+          ],
+          [
+            "LibreOffice (Windows / Mac / Linux)",
+            "Sí (100 % local)",
+            "Muy buena (ojo a macros complejas)",
+            "Trabajo offline sin pagar licencias nunca"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-de-activadores-piratas-y-claves-dudosas",
+      "heading": "Por qué evitar activadores pirata y claves sospechosas en portátiles nuevos",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar 'Office gratis' en internet aparecen tutoriales que recomiendan descargar scripts activadores (como KMSpico) o comprar supuestas licencias de 2 euros en webs desconocidas. Instalar activadores no oficiales en el ordenador escolar de un estudiante es el camino más rápido para infectar el equipo con malware robacontraseñas o bloquear Windows Defender.",
+        "Si realmente necesitas instalar Microsoft Office en local porque el alumno cursa Bachillerato con trabajos complejos en Excel y el colegio no cubre la licencia A3, resulta mucho más seguro esperar a las rebajas escolares de Microsoft 365 Familia (donde una suscripción compartida entre seis personas sale a unos 12–15 euros al año por usuario) o usar LibreOffice / Google Docs."
+      ]
+    },
+    {
+      "id": "configuracion-recomendada-en-portatil-escolar",
+      "heading": "Consejo final al entregar trabajos: exportar siempre a PDF",
+      "level": 2,
+      "paragraphs": [
+        "Independientemente de si tu hijo redacta sus trabajos en Word, Google Docs o LibreOffice Writer, enséñale una regla de oro desde 5.º de Primaria: entregar siempre los informes finales en formato PDF salvo que el profesor pida explícitamente el archivo editable.",
+        "Exportar a PDF garantiza que los márgenes, las fuentes tipográficas, los encabezados y las imágenes no se descuadren al abrir el archivo en el ordenador del aula, evitando notas bajas por un formato movido entre distintos programas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el correo de un colegio de Primaria o Secundaria, o solo el de la universidad?",
+      "answer": "Sirve perfectamente el correo de colegios de Primaria, Secundaria y Bachillerato siempre que la institución educativa o la administración pública haya dado de alta su dominio en Microsoft Education. Miles de centros concertados, privados y redes públicas regionales ya lo tienen activo."
+    },
+    {
+      "question": "¿Puedo instalar Office gratis en un Chromebook con la cuenta del colegio?",
+      "answer": "En un Chromebook no se instalan las versiones pesadas de escritorio de Windows/Mac ni las apps Android de Office en la mayoría de modelos modernos, pero la versión web completa de Microsoft 365 (word.office.com) funciona directamente en el navegador Chrome con la cuenta educativa."
+    },
+    {
+      "question": "¿Qué pasa si mi hijo tiene iPad o tablet Android del colegio?",
+      "answer": "Las apps móviles de Word, Excel y PowerPoint para pantallas de hasta 10,1 pulgadas son gratuitas para edición básica incluso sin licencia escolar. En tablets más grandes de 10,9 u 11 pulgadas (como iPad 10 o Galaxy Tab A9+), iniciar sesión con la cuenta educativa Microsoft desbloquea la edición completa."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "id": 35,
+  "slug": "que-calculadoras-estan-permitidas-en-ebau-pau-por-comunidad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Qué Calculadoras Están Permitidas en la EBAU/PAU por Comunidad",
+  "metaDescription": "Normativa actualizada en Madrid, Cataluña, Andalucía, Valencia y resto de España sobre calculadoras científicas, gráficas y funciones prohibidas.",
+  "primaryKeyword": "calculadoras permitidas ebau por comunidad",
+  "secondaryKeywords": [
+    "calculadoras permitidas ebau por comunidad espana",
+    "calculadoras permitidas ebau por comunidad latinoamerica",
+    "guia calculadoras permitidas ebau padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre calculadoras permitidas ebau por comunidad en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-991SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "2º de Bachillerato y preparación de EBAU / PAU / EvAU",
+    "budgetTier": "25 € – 38 € (científica estándar homologada)",
+    "compatibility": "17 Comunidades Autónomas de España",
+    "durability": "Válida desde 1º ESO hasta universidad"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1056,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En la EBAU/PAU de España no existe una normativa única estatal: cada comunidad autónoma fija sus reglas. Como norma general, todas permiten calculadoras científicas no programables sin pantalla gráfica (como la Casio fx-82SP CW), mientras que algunas como Madrid o Valencia restringen incluso el cálculo de matrices y ecuaciones que sí incluye la Casio fx-991SP CW.",
+  "sections": [
+    {
+      "id": "por-que-cambia-normativa-segun-comunidad",
+      "heading": "Por qué cada comunidad autónoma tiene sus propias reglas de calculadora",
+      "level": 2,
+      "paragraphs": [
+        "En España, las pruebas de acceso a la universidad (llamadas PAU, EBAU o EvAU según la región) dependen de las comisiones organizadoras de cada comunidad autónoma y sus universidades públicas. Esto genera diferencias importantes en asignaturas como Matemáticas II, Matemáticas Aplicadas a las Ciencias Sociales, Física y Química.",
+        "Mientras que en regiones como Cataluña o el País Vasco las científicas avanzadas capaces de resolver sistemas de ecuaciones y determinantes de matrices (como la popular Casio fx-991SP CW) suelen aceptarse sin problemas, en la Comunidad Valenciana y en determinadas convocatorias de Madrid se prohíbe expresamente cualquier calculadora que calcule determinantes o resuelva ecuaciones automáticamente."
+      ],
+      "bullets": [
+        "Prohibición universal en todas las comunidades: calculadoras programables, con acceso a internet, almacenamiento de texto o capacidad gráfica.",
+        "Punto de fricción principal: el cálculo simbólico o numérico de matrices, integrales definidas y ecuaciones.",
+        "Consecuencia práctica: llevar un modelo no autorizado implica la retirada inmediata durante el examen."
+      ]
+    },
+    {
+      "id": "tabla-normativa-ebau-por-comunidad",
+      "heading": "Guía por comunidades autónomas: qué se permite en Madrid, Cataluña, Andalucía y Valencia",
+      "level": 2,
+      "paragraphs": [
+        "La siguiente tabla resume los criterios habituales publicados por las comisiones coordinadoras de las principales comunidades autónomas. Conviene revisar la circular oficial de mayo de cada año en la web de la consejería correspondiente, ya que pueden introducirse matices por asignatura."
+      ],
+      "table": {
+        "caption": "Criterios orientativos sobre calculadoras en EBAU/PAU por comunidad autónoma",
+        "headers": [
+          "Comunidad Autónoma",
+          "¿Permite gráficas?",
+          "¿Permite matrices y ecuaciones (fx-991SP CW)?",
+          "Modelo más seguro recomendado"
+        ],
+        "rows": [
+          [
+            "Comunidad de Madrid",
+            "No",
+            "Restringido (prohibido resolver matrices/ecuaciones en Matemáticas)",
+            "Casio fx-82SP CW / fx-85SP CW"
+          ],
+          [
+            "Cataluña (PAU)",
+            "No",
+            "Sí, siempre que no sea programable ni almacene texto",
+            "Casio fx-991SP CW"
+          ],
+          [
+            "Andalucía",
+            "No",
+            "Sí en la mayoría de sedes si no es programable ni gráfica",
+            "Casio fx-991SP CW o fx-82SP CW"
+          ],
+          [
+            "Comunidad Valenciana",
+            "No (salvo excepciones muy acotadas)",
+            "No (lista cerrada de modelos básicos autorizados)",
+            "Casio fx-82SP X II / fx-82SP CW"
+          ],
+          [
+            "Galicia y Castilla y León",
+            "No",
+            "Permitidas científicas no programables sin representación gráfica",
+            "Casio fx-82SP CW / fx-570SP CW"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "funciones-que-hacen-que-te-retiren-la-calculadora",
+      "heading": "Las 4 funciones que provocan la retirada inmediata de una calculadora en el examen",
+      "level": 2,
+      "paragraphs": [
+        "Los vocales de las sedes universitarias de la EBAU realizan inspecciones visuales al inicio de la prueba y, si detectan un modelo sospechoso, comprueban el número de serie o el código de modelo impreso en el frontal. No importa si el estudiante promete no usar cierta tecla: basta con que el dispositivo tenga la capacidad."
+      ],
+      "bullets": [
+        "Pantalla gráfica matricial capaz de dibujar funciones cartesianas, polares o paramétricas.",
+        "Capacidad de programación (lenguaje BASIC, Python o almacenamiento de rutinas personalizadas).",
+        "Transmisión inalámbrica por infrarrojos, Bluetooth o Wi-Fi y puertos de comunicación con tarjetas SD.",
+        "En comunidades con lista restrictiva (como Valencia o Madrid), resolución automática de sistemas lineales, matrices 3x3 o derivadas/integrales definidas numéricas."
+      ],
+      "callout": {
+        "label": "Consejo para padres de 2º de Bachillerato",
+        "text": "Si tu hijo usa una Casio fx-991SP CW durante el curso para comprobar deberes en casa, pero se examina en Madrid o Valencia, compra también una Casio fx-82SP CW (unos 18–22 €) en abril. Así practicará un mes antes con la máquina exacta que llevará al tribunal."
+      }
+    },
+    {
+      "id": "diferencia-casio-fx-82sp-cw-vs-fx-991sp-cw",
+      "heading": "Casio fx-82SP CW frente a Casio fx-991SP CW: cuál elegir para evitar problemas",
+      "level": 2,
+      "paragraphs": [
+        "Ambos modelos pertenecen a la nueva serie ClassWiz de Casio diseñada para el currículo español (con menú en español, castellano, catalán, gallego y euskera). Comparten pantalla LCD de alta resolución con cuatro tonos de gris y teclado redondeado muy cómodo, pero sus capacidades internas marcan la frontera legal en varias comunidades.",
+        "La fx-82SP CW (o la fx-85SP CW con panel solar) está pensada para ESO y comunidades estrictas en EBAU: hace trigonometría, logaritmos, estadística bidimensional y tablas de valores, pero omite matrices, vectores, integrales y resolución de ecuaciones. La fx-991SP CW incorpora todo lo anterior más matrices hasta 4x4, sistemas de ecuaciones y constantes científicas."
+      ],
+      "bullets": [
+        "Elige fx-82SP CW si buscas tranquilidad absoluta en cualquier comunidad española.",
+        "Elige fx-991SP CW si te examinas en Cataluña, País Vasco o estudias Bachillerato Tecnológico/Ingeniería con permiso explícito del centro."
+      ]
+    },
+    {
+      "id": "como-verificar-lista-oficial-antes-de-junio",
+      "heading": "Cómo comprobar la lista oficial de tu universidad antes de junio",
+      "level": 2,
+      "paragraphs": [
+        "Las comisiones universitarias publican entre marzo y mayo un documento PDF específico para la convocatoria ordinaria y extraordinaria de cada año. Nunca te fíes únicamente de foros antiguos, porque algunas regiones han actualizado sus listas tras la llegada de la nueva gama ClassWiz CW.",
+        "En la página de acceso a la universidad de tu comunidad (por ejemplo, Ciutat de les Arts o Conselleria en Valencia, Canal Universitats en Cataluña o Distrito Único Andaluz), busca el apartado 'Criterios de corrección y material permitido' dentro de la ficha de Matemáticas II y Física."
+      ],
+      "bullets": [
+        "Confirma la referencia exacta del modelo impresa en la parte superior de la calculadora.",
+        "Pregunta al jefe de departamento de Matemáticas del instituto: suelen recibir la circular oficial antes que las familias.",
+        "Quita cualquier pegatina o chuleta de fórmulas del interior de la tapa deslizante antes de salir de casa."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve la Casio fx-CG50 en la EBAU si le activo el Modo Examen?",
+      "answer": "No. A diferencia del Bachillerato Internacional (IB), las pruebas de acceso a la universidad en España prohíben las calculadoras gráficas programables independientemente de si tienen o no Modo Examen. Si la llevas a la EBAU/PAU te la retirarán."
+    },
+    {
+      "question": "¿En qué se diferencian la Casio fx-991SP X II y la nueva fx-991SP CW?",
+      "answer": "La fx-991SP CW es la evolución más reciente de la gama ClassWiz: mantiene exactamente las mismas capacidades matemáticas (matrices, ecuaciones, integrales numéricas), pero renueva la interfaz por iconos, mejora la pantalla con escala de grises y añade código QR para ver gráficas en el móvil en casa."
+    },
+    {
+      "question": "¿Puedo llevar una calculadora científica que funcione con panel solar y pila?",
+      "answer": "Sí, de hecho es lo más recomendable. Modelos como la Casio fx-991SP CW o la fx-85SP CW combinan alimentación solar y pila de botón de respaldo, evitando que la pantalla se apague en aulas con iluminación moderada."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

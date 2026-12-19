@@ -1,0 +1,151 @@
+{
+  "id": 175,
+  "slug": "errores-frecuentes-radianes-vs-grados-en-examenes-matematicas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Radianes vs Grados en la Calculadora: El Error que Cuesta el Examen",
+  "metaDescription": "Cómo configurar correctamente DEG y RAD en Casio y Texas Instruments y comprobar el indicador superior antes de resolver trigonometría.",
+  "primaryKeyword": "radianes vs grados calculadora examen",
+  "secondaryKeywords": [
+    "radianes vs grados calculadora examen espana",
+    "radianes vs grados calculadora examen latinoamerica",
+    "guia radianes grados calculadora padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre radianes vs grados calculadora examen en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-991SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria (4.º ESO), Bachillerato y Selectividad",
+    "budgetTier": "Guía de examen sin coste",
+    "compatibility": "Casio ClassWiz / fx-82 / fx-991, Sharp WriteView y Texas Instruments",
+    "durability": "Hábito clave en Matemáticas y Física"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-09",
+  "publishedAt": "2027-02-09",
+  "updatedAt": "2027-02-09",
+  "readTime": "5 min de lectura",
+  "wordCount": 997,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Tener la calculadora configurada en radianes (RAD) cuando el examen pide grados sexagesimales (DEG) —o al revés— es el error técnico más frecuente y costoso en trigonometría, física y cálculo. Antes de empezar cualquier prueba, el alumno debe mirar el indicador superior de la pantalla (D o R), saber cambiarlo en menos de diez segundos y hacer la prueba rápida de verificación: teclear sin(30) debe devolver 0,5 en grados.",
+  "sections": [
+    {
+      "id": "por-que-radianes-vs-grados-arruina-problemas",
+      "heading": "Por qué este pequeño símbolo invalida todo un problema de Física o Matemáticas",
+      "level": 2,
+      "paragraphs": [
+        "En 4.º de ESO y 1.º de Bachillerato los estudiantes trabajan habitualmente ángulos en grados sexagesimales (30°, 45°, 90°). Sin embargo, en cuanto llegan al bloque de análisis matemático, derivadas de funciones trigonométricas o movimiento armónico simple en Física, el currículo exige trabajar en radianes (π/6, π/2, 2π).",
+        "El problema surge porque muchas calculadoras científicas conservan el último modo utilizado aunque se apaguen. Si el estudiante practicó derivadas en radianes el día anterior y entra al examen de Física con planos inclinados de 30°, calculará sin(30) en radianes (-0,988) en lugar de en grados (0,5), arrastrando un error numérico grave por todo el ejercicio."
+      ],
+      "bullets": [
+        "DEG (D): grados sexagesimales (una vuelta completa = 360°).",
+        "RAD (R): radianes (una vuelta completa = 2π ≈ 6,283 rad).",
+        "GRA (G): gradianes o grados centesimales (400 en una vuelta); casi nunca se usan en colegio y conviene evitarlos siempre."
+      ]
+    },
+    {
+      "id": "prueba-de-los-3-segundos-antes-de-empezar",
+      "heading": "La prueba de los 3 segundos antes de escribir el nombre en el examen",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de buscar una letra diminuta en la esquina superior de la pantalla LCD —que a veces cuesta distinguir con nervios—, existe un truco infalible que todo estudiante debe convertir en rutina automática al recibir la hoja del examen: calcular el seno de 30.",
+        "Si al pulsar sin(30) = el resultado es exactamente 0,5 (o 1/2), la calculadora está en grados (DEG). Si devuelve -0,98803..., está en radianes (RAD). Si devuelve 0,45399..., está en gradianes (GRA). Esta comprobación tarda tres segundos y garantiza al 100 % que las unidades angulares son correctas."
+      ],
+      "callout": {
+        "label": "Regla para Selectividad, IB y exámenes mixtos",
+        "text": "En exámenes donde conviven ejercicios de análisis (en radianes) y geometría o física (en grados), anota con lápiz en el margen de cada problema 'MODO: RAD' o 'MODO: DEG' antes de pulsar una sola tecla."
+      }
+    },
+    {
+      "id": "como-cambiar-deg-rad-por-marca-de-calculadora",
+      "heading": "Cómo cambiar de DEG a RAD en Casio, Sharp y Texas Instruments",
+      "level": 2,
+      "paragraphs": [
+        "Cada fabricante ubica el cambio de unidad angular en un menú distinto, y en las nuevas Casio ClassWiz CW la secuencia cambió respecto a los modelos clásicos. Conviene practicar estas rutas en casa:"
+      ],
+      "table": {
+        "caption": "Secuencia exacta para cambiar entre Grados (DEG) y Radianes (RAD)",
+        "headers": [
+          "Marca y modelo",
+          "Indicador en pantalla",
+          "Secuencia de teclas para cambiar"
+        ],
+        "rows": [
+          [
+            "Casio fx-991SP CW / fx-82SP CW",
+            "D o R arriba a la derecha",
+            "SETTINGS > Calc Settings > Angle Unit > Degree / Radian"
+          ],
+          [
+            "Casio ClassWiz anterior (fx-991SP X / fx-82)",
+            "D o R arriba",
+            "SHIFT + MENU (SETUP) > 2 (Unidad angular) > 1 (Grado) o 2 (Radián)"
+          ],
+          [
+            "Casio gráfica fx-CG50",
+            "Deg o Rad en barra superior",
+            "SHIFT + MENU (SET UP) > bajar a Angle > F1 (Deg) o F2 (Rad)"
+          ],
+          [
+            "Sharp WriteView EL-W506T",
+            "DEG o RAD en parte superior",
+            "Tecla DRG (cambia directo) o 2ndF + DRG según modo"
+          ],
+          [
+            "Texas Instruments TI-30X / TI-Nspire",
+            "DEG o RAD en barra superior",
+            "Tecla MODE (o Doc > Settings) > seleccionar DEGREE o RADIAN"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-usar-radianes-y-cuando-grados",
+      "heading": "Guía rápida: en qué temas se usa DEG y en cuáles RAD",
+      "level": 2,
+      "paragraphs": [
+        "Para no dudar en mitad de una prueba, recuerda que los grados sexagesimales (DEG) se emplean casi siempre en trigonometría de triángulos, topografía, vectores con ángulo dado en grados, fuerzas en planos inclinados, óptica (ley de Snell) y navegación.",
+        "Los radianes (RAD), en cambio, son obligatorios siempre que aparezcan funciones trigonométricas dentro de límites, derivadas, integrales, números complejos en forma exponencial/polar con π, o en fórmulas físicas donde intervenga velocidad angular ω en rad/s y ondas armónicas (y = A·sin(ωt + φ))."
+      ]
+    },
+    {
+      "id": "el-peligro-de-los-reinicios-en-examenes-ib",
+      "heading": "Cuidado con el reinicio de memoria antes de entrar al aula",
+      "level": 2,
+      "paragraphs": [
+        "En exámenes internacionales como el Bachillerato Internacional (IB), SAT o pruebas de acceso universitario, los vigilantes suelen exigir activar el Modo Examen o resetear la memoria de la calculadora gráfica antes de repartir los enunciados.",
+        "Un detalle que pilla por sorpresa a muchos alumnos es que algunas calculadoras (como la TI-Nspire o ciertas Casio al resetearse) vuelven por defecto a Radianes tras el borrado de fábrica, mientras que otras vuelven a Grados. Comprobar el modo después del reset del profesor es tan importante como llevar pilas de repuesto."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Por qué aparece una 'G' arriba en mi calculadora y da resultados raros?",
+      "answer": "La letra 'G' significa Gradianes (o grados centesimales), un sistema que divide la circunferencia en 400 partes en lugar de 360. No se utiliza en matemáticas ni física escolar, así que debes entrar en la configuración y cambiarla inmediatamente a 'D' (DEG) o 'R' (RAD)."
+    },
+    {
+      "question": "¿Cómo sé si el problema pide grados o radianes si no lo dice explícitamente?",
+      "answer": "Si el enunciado incluye el símbolo de grado (°) o minutos y segundos, debes usar DEG. Si los ángulos aparecen expresados en múltiplos o fracciones de π (como π/3, 3π/4) o si estás derivando e integrando funciones trigonométricas, debes usar RAD."
+    },
+    {
+      "question": "¿Las calculadoras Casio guardan el modo DEG/RAD cuando se apagan?",
+      "answer": "Sí, todas las calculadoras científicas y gráficas modernas mantienen la última unidad angular seleccionada al apagarse. Solo cambia si el usuario la modifica en ajustes o si se realiza un reinicio completo (Reset) de la memoria."
+    },
+    {
+      "question": "¿Qué pasa si pongo un ángulo en grados teniendo la calculadora en radianes al hacer un arco seno (sin⁻¹)?",
+      "answer": "Si calculas arcsin(0,5) esperando 30°, la calculadora en modo RAD te devolverá aproximadamente 0,5236 (que equivale a π/6 radianes). Si no te fijas, puedes pensar que el ángulo es medio grado y fallar todo el ejercicio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

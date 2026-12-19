@@ -1,0 +1,281 @@
+{
+  "id": 182,
+  "slug": "mejores-calculadoras-permitidas-selectividad-ebau-pau",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Mejores Calculadoras Permitidas en Selectividad / EBAU / PAU",
+  "metaDescription": "Selección segura de calculadoras científicas no programables y sin resolución simbólica aceptadas en las pruebas de acceso universitario en España.",
+  "primaryKeyword": "calculadoras permitidas selectividad ebau",
+  "secondaryKeywords": [
+    "calculadoras permitidas selectividad ebau espana",
+    "calculadoras permitidas selectividad ebau latinoamerica",
+    "comparativa calculadoras permitidas selectividad amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en analizar y comparar Casio fx-82SP CW, Casio fx-991SP CW, TI-30X Pro MathPrint en Amazon.",
+  "amazonBrandsModels": [
+    "Casio fx-82SP CW",
+    "Casio fx-991SP CW",
+    "TI-30X Pro MathPrint"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "4.º ESO, Bachillerato y EBAU / PAU",
+    "budgetTier": "Económico a Gama media",
+    "compatibility": "Amazon.es / Normativa EBAU España",
+    "durability": "4 a 6 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-13",
+  "publishedAt": "2027-02-13",
+  "updatedAt": "2027-02-13",
+  "readTime": "9 min de lectura",
+  "wordCount": 1761,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Casio fx-991SP CW es la mejor calculadora permitida en la mayoría de comunidades para la Selectividad (EBAU/PAU) porque resuelve matrices 4x4, sistemas de ecuaciones y distribuciones estadísticas sin ser programable ni gráfica. Si tu comunidad autónoma aplica la normativa más restrictiva (solo operaciones básicas sin cálculo matricial, como en ciertas convocatorias de Madrid o Cataluña), la apuesta 100% segura es la Casio fx-82SP CW.",
+  "comparisonTable": {
+    "caption": "Comparativa de calculadoras científicas para EBAU / Selectividad",
+    "headers": [
+      "Modelo",
+      "Matrices y Sistemas",
+      "Cálculo Simbólico (CAS)",
+      "Alimentación",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Casio fx-991SP CW",
+        "Sí (hasta 4x4 y 4 incógnitas)",
+        "No (solo numérico)",
+        "Solar + pila LR44",
+        "28–36 €"
+      ],
+      [
+        "Casio fx-82SP CW",
+        "No",
+        "No",
+        "1 pila AAA",
+        "17–22 €"
+      ],
+      [
+        "TI-30X Pro MathPrint",
+        "Sí (matrices y vectores)",
+        "No (solo numérico)",
+        "Solar + pila CR2032",
+        "25–34 €"
+      ],
+      [
+        "Casio fx-570SP CW",
+        "Sí (hasta 4x4 y 4 incógnitas)",
+        "No (solo numérico)",
+        "1 pila AAA",
+        "25–30 €"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio fx-991SP CW",
+      "badge": "Más Completa Permitida (Estándar)",
+      "bestFor": "Bachillerato Científico-Tecnológico y Ciencias Sociales donde admiten matrices",
+      "gradeLevel": "1.º y 2.º de Bachillerato",
+      "priceRange": "28–36 €",
+      "keySpecs": [
+        "Más de 560 funciones científicas en menú por iconos en castellano",
+        "Resolución numérica de sistemas de hasta 4 ecuaciones y matrices 4x4",
+        "Cálculo de integrales definidas, derivadas en un punto y distribuciones",
+        "Alimentación dual solar + pila botón de respaldo"
+      ],
+      "pros": [
+        "Permite comprobar determinantes, inversas y sistemas en segundos durante el examen",
+        "Pantalla de alta resolución con 4 niveles de gris muy nítida",
+        "No es programable, no grafica y no hace álgebra simbólica (CAS)"
+      ],
+      "cons": [
+        "Algunas comunidades con listas cerradas restringen modelos que calculan matrices",
+        "El menú de la serie CW requiere unos días de adaptación respecto a la antigua SPX II"
+      ],
+      "analysis": "La Casio fx-991SP CW sustituye a la veterana fx-991SPX II y se ha convertido en el referente indiscutible para comprobar ejercicios largos de Matemáticas II y Matemáticas Aplicadas a las Ciencias Sociales. Su punto fuerte en Selectividad no es sustituir el desarrollo escrito —los correctores siguen exigiendo ver los pasos—, sino detectar al instante un error de signo al calcular un determinante 3x3 o una matriz inversa. Además, incluye tablas de distribución normal y binomial que agilizan los problemas de probabilidad. Al carecer de memoria programable, pantalla gráfica, conexión inalámbrica y cálculo simbólico (no da resultados con incógnitas x), cumple el reglamento general de la inmensa mayoría de tribunales EBAU en España, aunque siempre conviene revisar la lista publicada cada primavera por tu distrito universitario.",
+      "queryES": "Casio fx-991SP CW calculadora cientifica",
+      "queryUS": "Casio fx-991CW scientific calculator"
+    },
+    {
+      "name": "Casio fx-82SP CW",
+      "badge": "100% Segura en Toda España",
+      "bestFor": "Estudiantes que quieren cero riesgos ante cualquier tribunal estricto",
+      "gradeLevel": "ESO, Bachillerato y EBAU",
+      "priceRange": "17–22 €",
+      "keySpecs": [
+        "Más de 290 funciones científicas básicas y estadística de 1 y 2 variables",
+        "Escritura natural de fracciones, raíces y potencias",
+        "Sin resolución de ecuaciones, sin matrices y sin derivadas",
+        "Funciona con 1 pila AAA de fácil sustitución"
+      ],
+      "pros": [
+        "Aceptada sin excepciones en todas las comunidades autónomas",
+        "Menús en español, catalán, euskera y gallego",
+        "Muy económica y resistente para llevar sin funda rígida en el estuche"
+      ],
+      "cons": [
+        "No permite comprobar matrices ni sistemas de ecuaciones automáticamente",
+        "No tiene panel solar de apoyo"
+      ],
+      "analysis": "Si en tu comunidad autónoma —como ocurre habitualmente en ciertos exámenes de Madrid, Cataluña o la Comunidad Valenciana según la asignatura— prohíben expresamente cualquier calculadora que calcule matrices, determinantes o derivadas numéricas, la Casio fx-82SP CW es la opción blindada. Jamás te la retirarán al entrar al aula de examen. Pese a ser el modelo de entrada de la nueva serie ClassWiz CW, ofrece una pantalla excelente con escritura matemática natural, cálculo estadístico completo (media, desviación típica, regresión lineal) y tabla de valores para esbozar funciones paso a paso. Es también la calculadora recomendada desde 1.º de ESO hasta 2.º de Bachillerato para quienes prefieren dominar una sola herramienta sencilla durante seis años.",
+      "queryES": "Casio fx-82SP CW calculadora",
+      "queryUS": "Casio fx-83GT CW scientific calculator"
+    },
+    {
+      "name": "TI-30X Pro MathPrint",
+      "badge": "Mejor Alternativa a Casio",
+      "bestFor": "Alumnos de Física, Química y Matemáticas que prefieren teclas directas",
+      "gradeLevel": "Bachillerato y primeros cursos de Ingeniería",
+      "priceRange": "25–34 €",
+      "keySpecs": [
+        "Pantalla MathPrint de 4 líneas con historial visible",
+        "Resolución de sistemas, matrices 3x3, vectores e integrales numéricas",
+        "Teclas dedicadas más rápidas sin navegar tantos submenús",
+        "Doble alimentación solar y batería"
+      ],
+      "pros": [
+        "Muestra varias operaciones previas en pantalla para revisar cálculos de Física",
+        "Conserva un acceso más directo a funciones frecuentes que la serie CW de Casio",
+        "Muy robusta para uso intensivo"
+      ],
+      "cons": [
+        "Menos habitual en aulas españolas, por lo que el profesor quizá no conozca sus atajos",
+        "Solo permite matrices hasta 3x3 frente a 4x4 de la 991SP CW"
+      ],
+      "analysis": "Aunque Casio domina los institutos españoles, la Texas Instruments TI-30X Pro MathPrint es una joya técnica que muchos estudiantes descubren demasiado tarde. Su gran baza frente a la nueva serie CW de Casio es la ergonomía de teclado: funciones como trigonometría, logaritmos o memoria se sienten más directas para quienes ya están acostumbrados a calculadoras tradicionales. Además, su pantalla de cuatro líneas permite subir con las flechas y editar una fórmula larga de Química o Física sin volver a teclearla entera. Al igual que la fx-991SP CW, no grafica ni realiza cálculo simbólico, por lo que entra dentro de la categoría científica avanzada permitida en la mayoría de distritos universitarios.",
+      "queryES": "Texas Instruments TI-30X Pro MathPrint",
+      "queryUS": "Texas Instruments TI-30X Pro MathPrint"
+    },
+    {
+      "name": "Casio fx-570SP CW",
+      "badge": "Misma Potencia Sin Panel Solar",
+      "bestFor": "Quienes buscan las funciones de la 991SP CW ahorrando unos euros",
+      "gradeLevel": "Bachillerato y Universidad",
+      "priceRange": "25–30 €",
+      "keySpecs": [
+        "Idéntico repertorio de 560+ funciones que la fx-991SP CW",
+        "Cálculo matricial 4x4, números complejos y hoja de cálculo básica",
+        "Alimentación exclusiva mediante 1 pila AAA",
+        "Carcasa rígida deslizable incluida"
+      ],
+      "pros": [
+        "Mismas capacidades matemáticas exactas que la 991SP CW",
+        "La pila AAA se encuentra en cualquier papelería o supermercado",
+        "Suele costar entre 4 y 7 € menos en Amazon"
+      ],
+      "cons": [
+        "Depende únicamente de la pila AAA (conviene cambiarla antes de junio)",
+        "Sujeta a las mismas restricciones autonómicas sobre matrices que la 991SP CW"
+      ],
+      "analysis": "La Casio fx-570SP CW comparte exactamente el mismo cerebro, menú e idioma que la fx-991SP CW. La única diferencia física es que sustituye la placa solar y la pila botón por una pila AAA convencional. Para un estudiante que prepara la Selectividad, esto tiene una lectura práctica clara: si cambias la pila por una alcalina nueva en mayo, tienes garantizados meses de autonomía sin preocuparte de si la luz del aula de examen es tenue. En precio suele situarse ligeramente por debajo de la 991, convirtiéndose en una alternativa muy inteligente cuando hay rotura de stock en mayo o junio.",
+      "queryES": "Casio fx-570SP CW calculadora",
+      "queryUS": "Casio fx-570CW scientific calculator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "reglas-ebau-pau-por-comunidad",
+      "heading": "Qué prohíben exactamente los tribunales de Selectividad / EBAU / PAU",
+      "level": 2,
+      "paragraphs": [
+        "La normativa de acceso a la universidad en España no es idéntica en todas las comunidades autónomas, pero comparte un tronco común innegociable: está prohibida cualquier calculadora programable, gráfica o con capacidad de transmitir datos (Bluetooth, Wi-Fi o infrarrojos). Tampoco se admiten modelos con cálculo simbólico (CAS) capaces de factorizar polinomios con letras o dar derivadas algebraicas.",
+        "La zona gris aparece con las calculadoras científicas avanzadas que resuelven matrices, sistemas de ecuaciones o integrales definidas de forma numérica, como la fx-991SP CW. Mientras comunidades como Andalucía, Galicia o Castilla y León suelen permitirlas en exámenes científicos, otras como Cataluña o ciertas materias de Madrid restringen la lista a modelos sin resolución de ecuaciones ni matrices."
+      ],
+      "table": {
+        "caption": "Criterios habituales de admisión según tipo de calculadora",
+        "headers": [
+          "Capacidad de la calculadora",
+          "EBAU Estándar",
+          "Tribunales Restrictivos",
+          "Ejemplo de modelo"
+        ],
+        "rows": [
+          [
+            "Científica básica (sin matrices/ecuaciones)",
+            "Permitida siempre",
+            "Permitida siempre",
+            "Casio fx-82SP CW"
+          ],
+          [
+            "Científica avanzada (matrices/integrales numéricas)",
+            "Permitida",
+            "Revisar lista anual",
+            "Casio fx-991SP CW / TI-30X Pro"
+          ],
+          [
+            "Gráfica o programable (sin CAS)",
+            "Prohibida",
+            "Prohibida",
+            "Casio fx-CG50 / TI-84 Plus"
+          ],
+          [
+            "Gráfica con CAS (cálculo simbólico)",
+            "Prohibida siempre",
+            "Prohibida siempre",
+            "TI-Nspire CX II-T CAS"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Regla de oro antes de mayo",
+        "text": "Consulta el PDF oficial de la comisión coordinadora de tu comunidad autónoma antes de comprar. Muchos institutos publican la lista exacta de modelos admitidos en abril."
+      }
+    },
+    {
+      "id": "serie-cw-vs-antigua-spx",
+      "heading": "Casio serie CW nueva frente a la antigua SPX II: qué ha cambiado",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas recomendaciones de años anteriores, verás citadas constantemente la Casio fx-82SPX II y la fx-991SPX II. Esos modelos han sido reemplazados por la nueva generación CW (ClassWiz). A nivel de normativa EBAU cumplen exactamente los mismos requisitos que sus predecesoras, pero su manejo ha cambiado.",
+        "La serie CW introduce teclas redondeadas, una pantalla con cuatro tonos de gris y una organización basada en menús desplegables mediante botones de dirección. Aunque resulta más intuitiva para quien empieza desde cero, conviene comprarla con varios meses de antelación para no perder segundos valiosos buscando el modo estadística o los grados sexagesimales el día del examen."
+      ],
+      "bullets": [
+        "No compres la calculadora la semana previa a la Selectividad: practica con ella al menos dos meses.",
+        "Comprueba en qué unidad angular está configurada (D para grados, R para radianes) antes de empezar.",
+        "Lleva una segunda calculadora básica de repuesto o una pila nueva en el estuche."
+      ]
+    },
+    {
+      "id": "funciones-utiles-examen",
+      "heading": "Funciones que realmente marcan diferencia en Matemáticas, Física y Química",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de sumar o sacar senos y cosenos, hay tres herramientas legales que ahorran nervios en un examen de 90 minutos. La primera es la tabla de funciones f(x), disponible incluso en la básica fx-82SP CW, que permite verificar puntos de corte y asíntotas al representar curvas.",
+        "La segunda es la memoria de constantes físicas y conversión de unidades en modelos como la fx-991SP CW o la TI-30X Pro, muy útil en Química y Física para trabajar con notación científica sin equivocarse al teclear potencias de diez."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Fíjate en las siglas finales del modelo al comprar en Amazon. En España, las versiones oficiales con menús en castellano y lenguas cooficiales terminan en 'SP CW' (como fx-82SP CW o fx-991SP CW). Las versiones internacionales terminan en 'EX', 'CW' a secas o 'ES Plus'; funcionan igual a nivel matemático, pero los menús vendrán en inglés.",
+      "Si estás dudando entre la fx-82SP CW y la fx-991SP CW para 2.º de Bachillerato, pregunta primero a tu profesor de Matemáticas qué modelos han sido admitidos en los últimos dos años en tu provincia. Invertir 30 € en la 991SP CW merece la pena si la aceptan, pero tener una fx-82SP CW de respaldo por 18 € evita cualquier sobresalto en la puerta del aula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Puedo entrar a la EBAU con la Casio fx-991SPX II antigua si ya la tengo?",
+      "answer": "Sí, en todas las comunidades donde aceptan la nueva fx-991SP CW también aceptan su antecesora fx-991SPX II, porque sus capacidades matemáticas son equivalentes y ninguna es programable ni gráfica."
+    },
+    {
+      "question": "¿Sirve la Casio fx-82MS antigua para Selectividad?",
+      "answer": "Sí está permitida en cualquier comunidad, aunque su pantalla de dos líneas sin escritura natural de fracciones resulta mucho más lenta e incómoda que la de una fx-82SP CW moderna."
+    },
+    {
+      "question": "¿Qué pasa si el vigilante duda de mi calculadora el día del examen?",
+      "answer": "Los vocales del tribunal suelen revisar las calculadoras al inicio de la prueba. Llevar un modelo estándar sin tapa (a veces piden retirar la carcasa deslizante) y sin pegatinas ni anotaciones en el reverso agiliza la inspección."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

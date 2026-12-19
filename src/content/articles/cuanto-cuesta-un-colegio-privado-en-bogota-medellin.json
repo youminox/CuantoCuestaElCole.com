@@ -1,0 +1,151 @@
+{
+  "id": 208,
+  "slug": "cuanto-cuesta-un-colegio-privado-en-bogota-medellin",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Cuánto Cuesta un Colegio Privado Bilingüe en Bogotá y Medellín",
+  "metaDescription": "Rangos de matrícula, pensión mensual y bono de admisión en colegios Calendario A y B de Bogotá, Chía, Envigado y Medellín.",
+  "primaryKeyword": "cuanto cuesta un colegio privado en bogota",
+  "secondaryKeywords": [
+    "cuanto cuesta un colegio privado en bogota espana",
+    "cuanto cuesta un colegio privado en bogota latinoamerica",
+    "guia cuanto cuesta colegio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre cuanto cuesta un colegio privado en bogota en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Nueva Granada",
+    "Anglo Colombiano"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Preescolar, Primaria y Bachillerato (Calendario A y B)",
+    "budgetTier": "Gama media, bilingüe y élite internacional (COP)",
+    "compatibility": "Bogotá, Chía, Cajicá, Medellín, Envigado y El Poblado",
+    "durability": "Presupuesto anual proyectado (10–12 meses)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-25",
+  "publishedAt": "2027-02-25",
+  "updatedAt": "2027-02-25",
+  "readTime": "5 min de lectura",
+  "wordCount": 1045,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un colegio privado bilingüe en Bogotá o Medellín cuesta entre 1.600.000 y 3.200.000 COP mensuales de pensión en gama media-alta, y entre 3.500.000 y más de 6.000.000 COP al mes en colegios internacionales élite (como Colegio Nueva Granada o Anglo Colombiano). A esa cifra hay que sumar matrícula anual, transporte escolar, alimentación y, en muchos Calendario B, un bono o aporte de admisión único.",
+  "sections": [
+    {
+      "id": "estructura-costos-calendario-a-y-b",
+      "heading": "Diferencias reales de presupuesto entre Calendario A y Calendario B",
+      "level": 2,
+      "paragraphs": [
+        "En Colombia, el primer filtro presupuestario está en el calendario académico. Los colegios Calendario A (enero a noviembre) concentran una oferta amplia de instituciones privadas tradicionales y bilingües de costo medio, mientras que la mayoría de colegios internacionales con acreditación IB, estadounidense o británica operan en Calendario B (agosto a junio) en zonas como el norte de Bogotá, Chía, Cajicá, El Poblado y Envigado.",
+        "Al calcular el costo real del año escolar, un error frecuente es mirar únicamente el valor de la pensión mensual. En la práctica, transporte puerta a puerta, restaurante escolar, plataforma digital, libros importados y salidas pedagógicas añaden entre un 25 % y un 40 % adicional sobre la pensión base."
+      ],
+      "bullets": [
+        "Formulario de inscripción y pruebas de admisión: entre 250.000 y 650.000 COP por aspirante (no reembolsable).",
+        "Matrícula anual: suele equivaler al valor de una pensión mensual, pagadera una vez al año.",
+        "Bono o donación de ingreso: presente en colegios élite de Bogotá y Medellín, con montos que pueden oscilar entre 15 y más de 60 millones de COP por familia."
+      ]
+    },
+    {
+      "id": "tabla-rangos-bogota-medellin",
+      "heading": "Rangos orientativos de pensión y gastos extras en Bogotá y Medellín",
+      "level": 2,
+      "paragraphs": [
+        "Los valores varían según el grado (Preescolar suele ser ligeramente más económico que Bachillerato en algunos centros, aunque en otros la tarifa es plana) y la modalidad de jornada. En la tabla se recogen rangos orientativos de mercado en pesos colombianos para instituciones bilingües e internacionales."
+      ],
+      "table": {
+        "caption": "Costos mensuales y anuales orientativos de colegios privados bilingües (COP)",
+        "headers": [
+          "Segmento de colegio",
+          "Pensión mensual (10–11 cuotas)",
+          "Matrícula anual",
+          "Transporte + almuerzo mes",
+          "Ejemplos de perfil"
+        ],
+        "rows": [
+          [
+            "Privado bilingüe gama media (Cal. A)",
+            "1.400.000 – 2.300.000 COP",
+            "1.400.000 – 2.300.000 COP",
+            "700.000 – 1.050.000 COP",
+            "Colegios locales bilingües en Bogotá/Medellín"
+          ],
+          [
+            "Bilingüe alto / IB emergente",
+            "2.400.000 – 3.600.000 COP",
+            "2.400.000 – 3.600.000 COP",
+            "900.000 – 1.350.000 COP",
+            "Campus en Chía, Cajicá, Envigado, Sabaneta"
+          ],
+          [
+            "Internacional élite (Cal. B)",
+            "3.800.000 – 6.200.000+ COP",
+            "3.800.000 – 6.500.000 COP",
+            "1.100.000 – 1.600.000 COP",
+            "Nueva Granada, Anglo Colombiano, Columbus"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Atención al bono de ingreso",
+        "text": "Antes de enamorarte del campus, pregunta en admisiones si el bono de ingreso es reembolsable al graduarse, si es por familia o por hijo, y si las cuotas de pensión se cobran a 10, 11 o 12 meses."
+      }
+    },
+    {
+      "id": "costos-ocultos-tecnologia-y-utiles",
+      "heading": "Gastos anuales que muchas familias pasan por alto",
+      "level": 2,
+      "paragraphs": [
+        "Además de la pensión y la ruta escolar, los colegios bilingües con metodologías activas o programas IB solicitan dotación tecnológica propia a partir de 4.º o 5.º de Primaria. Esto implica presupuestar un iPad o Chromebook/MacBook cada 3 a 4 años, además de licencias digitales de plataformas de lectura e inglés.",
+        "En materiales físicos, los textos escolares importados de editoriales británicas o estadounidenses (Cambridge, Oxford, Pearson) junto con el uniforme diario y deportivo suelen sumar entre 1.800.000 y 3.500.000 COP al inicio de cada ciclo."
+      ]
+    },
+    {
+      "id": "comparativa-bogota-sabana-vs-medellin",
+      "heading": "Bogotá y la Sabana frente a Medellín y el Valle de Aburrá",
+      "level": 2,
+      "paragraphs": [
+        "En Bogotá, muchos colegios campestres tradicionales se ubican en la zona norte (Suba, Arrayanes, Guaymaral) o en municipios vecinos como Chía, Cota y Cajicá. Eso eleva el costo del transporte escolar y el tiempo de desplazamiento diario, que puede superar los 60 minutos por trayecto.",
+        "En Medellín y su área metropolitana (El Poblado, Envigado, Sabaneta, Alto de Las Palmas y Llanogrande en Rionegro), el techo de pensiones en los colegios internacionales top compite de cerca con Bogotá, pero la oferta bilingüe de gama media en Envigado y Sabaneta suele resultar entre un 10 % y un 20 % más contenida en costos de transporte y alimentación."
+      ],
+      "bullets": [
+        "Pregunta siempre por descuentos por hermanos (habitualmente entre 10 % y 20 % en pensión o bono).",
+        "Verifica la regulación anual del Ministerio de Educación Nacional sobre el incremento máximo autorizado de matrículas y pensiones.",
+        "Compara si el colegio cobra derechos de grado o exámenes internacionales (IB, Cambridge, SAT) aparte en Bachillerato."
+      ]
+    },
+    {
+      "id": "como-planificar-presupuesto-escolar",
+      "heading": "Cómo calcular si una pensión es sostenible a 12 años vista",
+      "level": 2,
+      "paragraphs": [
+        "Un criterio financiero prudente es evitar que el gasto educativo total (pensión, matrícula prorrateada, ruta, almuerzo y útiles) supere el 20 %–25 % de los ingresos netos mensuales del hogar, especialmente si tienes más de un hijo en edad escolar. Ten en cuenta que la tarifa sube cada año conforme al IPC y a la categoría de certificación del colegio.",
+        "Solicita siempre en la entrevista de admisión la circular oficial de costos del año vigente por escrito: es la única forma de comparar dos colegios en igualdad de condiciones sin sorpresas en julio o enero."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los colegios privados cobran 10 o 12 pensiones al año en Colombia?",
+      "answer": "La gran mayoría cobra 10 u 11 cuotas mensuales (por ejemplo, de febrero a noviembre en Calendario A, o de septiembre a junio en Calendario B), además de la matrícula anual. Algunos colegios prorratean el costo anual en 12 mensualidades exactas, por lo que conviene dividir el total anual entre 12 para comparar."
+    },
+    {
+      "question": "¿Qué incluye normalmente la pensión y qué se paga aparte?",
+      "answer": "La pensión cubre la enseñanza académica regular y el uso básico de instalaciones. Casi siempre se cobran aparte el transporte escolar, el restaurante (almuerzo y lonchera), los uniformes, los libros de inglés o plataformas digitales, el seguro estudiantil y las salidas pedagógicas."
+    },
+    {
+      "question": "¿Es obligatorio pagar el bono de admisión en todos los colegios bilingües?",
+      "answer": "No. El bono o donación de ingreso es habitual en colegios privados tradicionales y fundaciones educativas élite de Bogotá y Medellín, pero existe una amplia oferta de colegios bilingües privados de excelente nivel académico que no cobran bono de capitalización."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

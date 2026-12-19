@@ -1,0 +1,142 @@
+{
+  "id": 256,
+  "slug": "impresora-en-casa-vs-copisteria-calculo-por-curso",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "Tener Impresora en Casa vs Ir a la Copistería: Cálculo Anual",
+  "metaDescription": "Punto de equilibrio real en número de páginas al mes para saber si te compensa comprar impresora según el nivel escolar de tus hijos.",
+  "primaryKeyword": "impresora en casa vs copisteria calculo",
+  "secondaryKeywords": [
+    "impresora en casa vs copisteria calculo espana",
+    "impresora en casa vs copisteria calculo latinoamerica",
+    "guia impresora casa copisteria padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre impresora en casa vs copisteria calculo en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Brother HL-L2400DW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Cálculo de ahorro familiar",
+    "compatibility": "Láser monocromo vs Tanque de tinta vs Copistería",
+    "durability": "Análisis de amortización a 3–5 años"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-19",
+  "publishedAt": "2027-03-19",
+  "updatedAt": "2027-03-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 935,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El punto de equilibrio entre tener impresora en casa o ir a la copistería se sitúa alrededor de las 60–80 páginas al mes durante el curso escolar: por debajo de 40 hojas mensuales (típico de infantil o colegios 100 % digitales), la copistería sale más barata y evita mantenimiento; a partir de 80–100 páginas al mes (primaria alta, secundaria o dos hijos), una láser monocromo como Brother HL-L2400DW o una EcoTank de tinta continua se amortizan en poco más de un año.",
+  "sections": [
+    {
+      "id": "cuanto-imprime-realmente-un-estudiante",
+      "heading": "Cuántas páginas imprime de verdad un estudiante según su curso",
+      "level": 2,
+      "paragraphs": [
+        "Antes de sacar la calculadora conviene medir el volumen real de papel que pide el colegio hoy. Muchos centros bilingües y privados han reducido drásticamente las fotocopias gracias a Google Classroom, pero siguen pidiendo cuadernillos de repaso antes de exámenes, mapas, autorizaciones, guías de estudio y borradores de monografías.",
+        "De media orientativa, un niño de Infantil o 1.º–2.º de Primaria apenas genera 15 a 30 páginas al mes; en Primaria alta sube a 50–80 páginas; y en Secundaria o Bachillerato con varios trabajos escritos puede superar fácilmente las 120 a 200 hojas mensuales."
+      ],
+      "bullets": [
+        "Infantil y 1.º ciclo Primaria: ~200–300 páginas por curso.",
+        "Primaria alta (4.º–6.º): ~500–800 páginas por curso.",
+        "Secundaria y Bachillerato (o dos hijos en casa): ~1.200–2.000 páginas por curso."
+      ]
+    },
+    {
+      "id": "comparativa-coste-anual-3-escenarios",
+      "heading": "Cálculo anual real: copistería vs impresora láser vs tanque de tinta",
+      "level": 2,
+      "paragraphs": [
+        "Para hacer una cuenta honesta hay que incluir no solo el precio de la copia en tienda (entre 0,04 y 0,10 € en blanco y negro y 0,25–0,50 € a color en copisterías urbanas de España o tarifas equivalentes en Latinoamérica), sino también la amortización del equipo en cuatro años, los consumibles y el paquete de 500 folios (unos 5–6 €).",
+        "Las impresoras baratas de cartuchos pequeños quedan fuera de cualquier recomendación económica porque su coste por página supera con facilidad al de la copistería de la esquina."
+      ],
+      "table": {
+        "caption": "Coste anual estimado (amortización equipo a 4 años + papel + tinta/tóner) en tres volúmenes escolares",
+        "headers": [
+          "Volumen escolar anual",
+          "Copistería de barrio (mix B/N y algo color)",
+          "Láser monocromo (Brother HL-L2400DW)",
+          "Tanque de tinta color (EcoTank / Smart Tank)"
+        ],
+        "rows": [
+          [
+            "300 págs/año (25/mes)",
+            "~25–35 € / año (Gana)",
+            "~42 € / año",
+            "~58 € / año"
+          ],
+          [
+            "900 págs/año (75/mes)",
+            "~75–95 € / año",
+            "~55 € / año (Gana B/N)",
+            "~65 € / año (Gana Color)"
+          ],
+          [
+            "1.800 págs/año (150/mes)",
+            "~150–190 € / año",
+            "~75 € / año (Gana B/N)",
+            "~78 € / año (Gana Color)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "el-factor-urgencia-domingo-noche",
+      "heading": "El coste oculto que no entra en la tabla: el domingo a las diez de la noche",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de ahorrar veinte euros al año, el motivo principal por el que muchas familias acaban comprando impresora es la logística diaria. Descubrir a las nueve y media de la noche que el trabajo de Ciencias se entrega impreso a primera hora del día siguiente —cuando la papelería ya cerró— convierte una simple hoja en un problema doméstico.",
+        "Si vives a diez minutos andando de una copistería con horario amplio y tu hijo imprime poco, ir a imprimir es comodísimo. Si dependes del coche o trabajas hasta tarde, tener equipo propio en casa vale su peso en tranquilidad."
+      ],
+      "callout": {
+        "label": "Alternativa inteligente",
+        "text": "Si el 95 % de impresiones son texto en blanco y negro y solo necesitas 5 portadas o láminas a color al año, compra una láser monocromo (como la Brother HL-L2400DW) y deja únicamente esas láminas puntuales para la copistería."
+      }
+    },
+    {
+      "id": "laser-vs-tanque-segun-frecuencia",
+      "heading": "Láser monocromo vs tanque de tinta si imprimes de forma irregular",
+      "level": 2,
+      "paragraphs": [
+        "Un detalle decisivo al decidir qué comprar es la regularidad de uso. Las impresoras de tinta (incluidas las de depósito) pueden sufrir atascos leves en los inyectores si pasan dos meses apagadas en verano sin imprimir ni una página de prueba.",
+        "Las impresoras láser monocromo usan polvo de tóner seco que no se seca jamás: puedes dejarla apagada desde junio hasta septiembre y volverá a imprimir perfecta al primer clic."
+      ]
+    },
+    {
+      "id": "escaner-en-casa-el-otro-uso",
+      "heading": "No olvides el escáner y las copias de documentos escolares",
+      "level": 2,
+      "paragraphs": [
+        "En colegios con entregas híbridas, es frecuente tener que rellenar a mano fichas de matrícula, autorizaciones médicas o ejercicios matemáticos y subirlos escaneados en PDF. Aunque hoy la cámara del móvil con aplicaciones como Adobe Scan o Google Drive resuelve la mayoría de envíos puntuales, una multifunción sigue siendo más rápida para bloques de varias páginas.",
+        "Si optas por una impresora láser solo de impresión sin escáner para ahorrar espacio y dinero, asegúrate de que toda la familia domine el escaneo limpio desde el teléfono."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuánto dura un tóner de impresora láser escolar como la Brother HL-L2400DW?",
+      "answer": "El tóner estándar TN-2510 rinde alrededor de 1.200 páginas y la versión XL alcanza unas 3.000 páginas. Para una familia con un estudiante de secundaria, suele durar entre uno y dos cursos completos sin cambiarlo."
+    },
+    {
+      "question": "¿Sigue siendo más barato imprimir a color en casa con EcoTank que en copistería?",
+      "answer": "Sí, con mucha diferencia. Una página a color en copistería cuesta entre 0,25 y 0,50 €, mientras que en una impresora de depósitos rellenables el coste real de tinta apenas llega a 0,01–0,02 € por hoja."
+    },
+    {
+      "question": "¿Qué papel conviene comprar para no atascar la impresora?",
+      "answer": "El estándar fiable para impresoras domésticas es el papel blanco de 80 g/m² (formato A4 en Europa o Carta/Letter en Latinoamérica). Evita papeles reciclados muy rugosos o de menos de 70 g si usas impresión automática a doble cara."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

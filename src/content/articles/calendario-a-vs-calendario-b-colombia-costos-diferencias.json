@@ -1,0 +1,157 @@
+{
+  "id": 222,
+  "slug": "calendario-a-vs-calendario-b-colombia-costos-diferencias",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Calendario A vs Calendario B en Colombia: Costos y Admisión",
+  "metaDescription": "Diferencias reales de fechas, bilingüismo, pensiones y transición universitaria entre colegios Calendario A y Calendario B en Colombia.",
+  "primaryKeyword": "calendario a vs calendario b colombia",
+  "secondaryKeywords": [
+    "calendario a vs calendario b colombia espana",
+    "calendario a vs calendario b colombia latinoamerica",
+    "guia calendario calendario colombia padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre calendario a vs calendario b colombia en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "English Grammar in Use"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Preescolar, Primaria y Bachillerato",
+    "budgetTier": "Comparativa de costos A vs B",
+    "compatibility": "Sistema educativo colombiano / IB / Cambridge",
+    "durability": "Decisión de ciclo escolar completo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-03",
+  "publishedAt": "2027-03-03",
+  "updatedAt": "2027-03-03",
+  "readTime": "6 min de lectura",
+  "wordCount": 1188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Colombia, el Calendario A inicia clases entre finales de enero y febrero y termina en noviembre, abarcando todos los colegios públicos y la mayoría de privados tradicionales. El Calendario B comienza entre agosto y septiembre y finaliza en junio, alineándose con Estados Unidos y Europa; suele concentrar colegios bilingües e internacionales con pensiones más altas y procesos de admisión con hasta un año de antelación.",
+  "sections": [
+    {
+      "id": "diferencias-fechas-vacaciones",
+      "heading": "Fechas de inicio, vacaciones y ritmo del año lectivo",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia más visible entre ambos regímenes está en el almanaque. Mientras los estudiantes de Calendario A arrancan su año académico entre la última semana de enero y la primera de febrero —con vacaciones largas en diciembre y enero, más un receso de mitad de año entre junio y julio—, los colegios de Calendario B abren puertas entre agosto y septiembre y cierran el grado en junio.",
+        "Esta asincronía tiene impacto directo en la logística familiar. Si tienes dos hijos en calendarios distintos o si ambos padres trabajan con vacaciones fijas en diciembre, el Calendario B obliga a planificar campamentos en julio y parte de agosto, mientras en enero el estudiante apenas tiene tres semanas de descanso navideño antes de retomar clases."
+      ],
+      "bullets": [
+        "Calendario A: 40 semanas lectivas de febrero a noviembre; receso principal diciembre–enero.",
+        "Calendario B: 40 semanas lectivas de agosto/septiembre a junio; verano largo en julio–agosto.",
+        "Semana de receso de octubre: ambos calendarios suelen coincidir en la semana de descanso institucional de octubre en Colombia."
+      ]
+    },
+    {
+      "id": "costos-pensiones-y-bonos",
+      "heading": "Comparativa de costos: matrícula, pensión y cuota de admisión",
+      "level": 2,
+      "paragraphs": [
+        "Aunque la ley colombiana regula los incrementos anuales de matrícula y pensión según la autoevaluación institucional y el IPC, en la práctica el mercado del Calendario B suele ubicarse en el segmento medio-alto y alto. La razón principal no es el calendario en sí, sino el modelo pedagógico asociado: inmersión bilingüe real, profesores nativos contratados bajo ciclo norteamericano o europeo, certificaciones IB o Cambridge y campus con amplias zonas deportivas.",
+        "Además de la mensualidad, muchas instituciones privadas de Calendario B solicitan un bono o cuota de admisión (aporte único al ingresar la familia) que en Bogotá, Medellín, Cali o Barranquilla puede equivaler a entre 3 y 12 salarios mínimos, además de textos importados en inglés como las series de Cambridge o el clásico English Grammar in Use para reforzar gramática en casa."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas y rango orientativo de presupuesto (referencia colegios privados urbanos)",
+        "headers": [
+          "Criterio",
+          "Calendario A (Privado)",
+          "Calendario B (Privado Bilingüe/Internacional)"
+        ],
+        "rows": [
+          [
+            "Inicio y cierre del año",
+            "Enero/Febrero a Noviembre",
+            "Agosto/Septiembre a Junio"
+          ],
+          [
+            "Pensión mensual habitual",
+            "Rango medio (accesible a medio-alto)",
+            "Rango medio-alto a premium"
+          ],
+          [
+            "Bilingüismo",
+            "Intensivo en algunos colegios, estándar en mayoría",
+            "Inmersión alta o doble titulación (IB / AP / US)"
+          ],
+          [
+            "Pruebas Saber 11 (ICFES)",
+            "Agosto (grado 11)",
+            "Marzo (grado 11)"
+          ],
+          [
+            "Textos y exámenes externos",
+            "Editoriales locales + inglés opcional",
+            "Textos importados + exámenes Cambridge / IB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "bilinguismo-y-examenes-internacionales",
+      "heading": "Bilingüismo, pruebas Saber 11 y salto a la universidad",
+      "level": 2,
+      "paragraphs": [
+        "Quienes aspiran a que sus hijos cursen pregrado en Estados Unidos, Canadá, Reino Unido o Europa encuentran en el Calendario B una transición natural: el estudiante se gradúa en junio y entra a la universidad en agosto o septiembre sin perder un semestre esperando convocatorias.",
+        "Por el contrario, si el proyecto universitario apunta a universidades públicas colombianas (como la Universidad Nacional, UdeA o Univalle) o privadas locales con ingreso fuerte en enero, el egresado de Calendario B que se gradúa en junio suele aprovechar ese semestre puente para hacer un curso de idiomas, voluntariado o preuniversitario, o bien ingresa en el ciclo de agosto en instituciones como Los Andes, Javeriana, EAFIT o Rosario, que abren admisiones dos veces al año."
+      ],
+      "callout": {
+        "label": "Ojo con el cambio de calendario",
+        "text": "Pasar de Calendario A a Calendario B en mitad de la primaria o el bachillerato implica un desfase de medio año: muchas familias optan por repetir el semestre en transición o nivelar en julio para no perder contenidos clave."
+      }
+    },
+    {
+      "id": "como-es-el-proceso-de-admision",
+      "heading": "Tiempos de admisión y requisitos que piden los colegios",
+      "level": 2,
+      "paragraphs": [
+        "Un error frecuente al buscar cupo en Calendario B es esperar a mayo o junio para iniciar averiguaciones. Los colegios bilingües de alta demanda abren sus convocatorias entre septiembre y noviembre del año anterior al ingreso —es decir, casi 10 meses antes del primer día de clases— y cierran cupos en preescolar y primeros grados con rapidez.",
+        "En Calendario A los procesos suelen concentrarse entre julio y octubre para iniciar en febrero, ofreciendo mayor disponibilidad de cupos en grados intermedios. En ambos casos conviene revisar el Proyecto Educativo Institucional (PEI), el costo real del transporte escolar y alimentación (que pueden sumar entre un 30 % y un 45 % adicional a la pensión) y el nivel real de inglés certificado al terminar grado 11."
+      ],
+      "bullets": [
+        "Solicita el valor total anual dividido en 11 o 10 mensualidades más matrícula, seguro, plataforma digital y papelería.",
+        "Pregunta qué porcentaje de asignaturas se dictan efectivamente en inglés (ciencias, matemáticas, sociales) más allá de la clase de idioma.",
+        "Verifica si el colegio exige examen de suficiencia de inglés para ingresar a partir de 3.º o 4.º de Primaria."
+      ]
+    },
+    {
+      "id": "cual-elegir-segun-perfil-familiar",
+      "heading": "Cómo decidir entre Calendario A y Calendario B sin sobregirar el presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "No existe un calendario objetivamente superior: hay colegios de Calendario A con resultados sobresalientes en Saber 11, bilingüismo sólido y tarifas mucho más equilibradas que un Calendario B de gama media. La clave está en alinear tres variables: el presupuesto sostenible a 12 o 14 años vista (sin comprometer la estabilidad financiera del hogar), la logística de vacaciones y el horizonte universitario.",
+        "Si el presupuesto familiar es ajustado o hay alta probabilidad de mudarse a otra ciudad donde escasea la oferta de Calendario B, un buen colegio de Calendario A con refuerzo de inglés extracurricular ofrece una relación calidad-precio excelente y evita saltos traumáticos de calendario."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede cambiar un niño de Calendario A a Calendario B sin que pierda el año?",
+      "answer": "Al terminar un grado en noviembre (Calendario A) y entrar en agosto siguiente (Calendario B) transcurren nueve meses; algunos colegios admiten al grado siguiente tras examen de nivelación y otros recomiendan cursar el segundo semestre en enero-junio en B si vienen del grado previo, evitando vacíos en matemáticas e inglés."
+    },
+    {
+      "question": "¿Todos los colegios de Calendario B son bilingües y caros?",
+      "answer": "La gran mayoría son bilingües o internacionales y pertenecen a estratos de pensión medio-alto o alto, aunque existen opciones de Calendario B con tarifas moderadas en ciudades principales. En contraste, los colegios públicos en Colombia operan exclusivamente en Calendario A."
+    },
+    {
+      "question": "¿Cuándo presentan el ICFES (Saber 11) los estudiantes de Calendario B?",
+      "answer": "Los estudiantes de grado 11 en Calendario B presentan las pruebas Saber 11 en la aplicación de marzo (habitualmente primer trimestre del año), mientras que los de Calendario A las presentan en agosto."
+    },
+    {
+      "question": "¿Qué gastos ocultos suelen olvidar los padres al comparar pensiones?",
+      "answer": "Además de matrícula y pensión mensual, conviene sumar transporte ruta puerta a puerta, restaurante escolar, uniformes deportivos y de gala, licencias de plataformas digitales, libros importados en inglés y derechos de grado o exámenes internacionales (IB, IELTS, Cambridge)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

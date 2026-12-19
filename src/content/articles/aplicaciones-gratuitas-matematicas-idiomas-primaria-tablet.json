@@ -1,0 +1,165 @@
+{
+  "id": 202,
+  "slug": "aplicaciones-gratuitas-matematicas-idiomas-primaria-tablet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Mejores Apps Educativas Gratuitas de Matemáticas e Idiomas (Primaria)",
+  "metaDescription": "Selección sin anuncios invasivos (Khan Academy Kids, Duolingo ABC, Smartick, GeoGebra) para reforzar contenidos desde casa.",
+  "primaryKeyword": "apps educativas gratuitas primaria",
+  "secondaryKeywords": [
+    "apps educativas gratuitas primaria espana",
+    "apps educativas gratuitas primaria latinoamerica",
+    "guia apps educativas gratuitas padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre apps educativas gratuitas primaria en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Samsung Galaxy Tab A9+"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil y Primaria (6 a 12 años)",
+    "budgetTier": "Gratuitas y freemium sin anuncios",
+    "compatibility": "iPadOS, Android (Samsung Galaxy Tab A9+) y Web",
+    "durability": "Sesiones diarias de 15–20 minutos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-22",
+  "publishedAt": "2027-02-22",
+  "updatedAt": "2027-02-22",
+  "readTime": "6 min de lectura",
+  "wordCount": 1105,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las mejores aplicaciones gratuitas de Primaria sin publicidad agresiva son Khan Academy Kids y Khan Academy (100 % gratuitas en matemáticas y lectura), Duolingo ABC para lectoescritura inicial en inglés, GeoGebra para geometría visual en 5.º y 6.º, y Anton para repaso curricular completo. Funcionan con fluidez en cualquier iPad o tablet Android básica como la Samsung Galaxy Tab A9+.",
+  "sections": [
+    {
+      "id": "criterios-seleccion-apps-sin-anuncios",
+      "heading": "Cómo distinguir una app educativa real de un juego con compras ocultas",
+      "level": 2,
+      "paragraphs": [
+        "Las tiendas de aplicaciones están llenas de títulos etiquetados como 'educativos' que interrumpen cada ejercicio con vídeos publicitarios de 30 segundos o muros de pago tras el tercer nivel. Para un estudiante de Primaria, esa fricción destruye la concentración y convierte el repaso de cálculo mental en una frustración.",
+        "Una buena herramienta de refuerzo escolar debe cumplir tres requisitos: ausencia total de anuncios de terceros, progresión adaptativa (sube o baja la dificultad según los aciertos reales del niño) y capacidad de funcionar sin conexión en trayectos o viajes, algo muy útil en tablets Wi-Fi."
+      ],
+      "bullets": [
+        "Sin banners ni recompensas por ver anuncios: evita cualquier app con sistema de 'vidas' recargables mediante publicidad.",
+        "Feedback inmediato constructivo: cuando el niño falla una resta o una conjugación, la app debe mostrar el porqué, no solo un sonido de error.",
+        "Perfiles independientes: fundamental si dos hermanos comparten la misma tablet en casa."
+      ]
+    },
+    {
+      "id": "comparativa-apps-matematicas-idiomas",
+      "heading": "Selección verificada por asignatura, edad y modelo de uso",
+      "level": 2,
+      "paragraphs": [
+        "No todas las plataformas sirven para toda la etapa de Primaria. Mientras que los cursos iniciales (1.º a 3.º) necesitan apoyo visual y fonético constante, a partir de 4.º de Primaria conviene introducir ejercicios de lógica, fracciones y geometría dinámica que conecten con lo que ven en clase.",
+        "La siguiente tabla reúne aplicaciones probadas en entornos escolares de España y Latinoamérica, compatibles tanto con iPad como con tablets Android de gama de entrada y media."
+      ],
+      "table": {
+        "caption": "Apps gratuitas y freemium recomendadas para Primaria (6 a 12 años)",
+        "headers": [
+          "Aplicación",
+          "Área principal",
+          "Edad recomendada",
+          "Coste real",
+          "Modo sin conexión"
+        ],
+        "rows": [
+          [
+            "Khan Academy Kids",
+            "Lógica, cálculo inicial e inglés",
+            "4 a 8 años",
+            "100 % gratuita (sin suscripción)",
+            "Parcial (actividades descargadas)"
+          ],
+          [
+            "Khan Academy (estándar)",
+            "Matemáticas completas de Primaria",
+            "8 a 12+ años",
+            "100 % gratuita (ONG)",
+            "Sí (descarga de vídeos y temas)"
+          ],
+          [
+            "Anton",
+            "Matemáticas, Lengua e Inglés",
+            "6 a 12 años",
+            "Gratuita (con minijuegos extra en Plus)",
+            "Limitado en versión gratis"
+          ],
+          [
+            "Duolingo / Duolingo ABC",
+            "Vocabulario y lectura en inglés",
+            "5 a 12 años",
+            "Gratuita con versión Super opcional",
+            "Solo versión de pago"
+          ],
+          [
+            "GeoGebra Geometría",
+            "Ángulos, polígonos y simetrías",
+            "9 a 12+ años",
+            "100 % gratuita (código abierto)",
+            "Sí, totalmente offline"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Nota sobre Smartick",
+        "text": "Smartick ofrece un método excelente de 15 minutos diarios en cálculo y lectura, pero únicamente es gratuito durante su prueba inicial de 7 a 15 días; después requiere suscripción mensual. Úsalo si buscas un tutor guiado de pago, o combínalo con Khan Academy si buscas coste cero."
+      }
+    },
+    {
+      "id": "apps-matematicas-por-etapas",
+      "heading": "Matemáticas: del conteo manipulativo a las fracciones y geometría",
+      "level": 2,
+      "paragraphs": [
+        "En 1.º y 2.º de Primaria, Khan Academy Kids destaca porque enseña sumas y restas con bloques visuales, rectas numéricas y pequeños problemas narrados en inglés muy sencillo. A partir de 3.º, conviene dar el salto a Khan Academy estándar en español, donde cada tema del currículo (tablas de multiplicar, divisiones de dos cifras, fracciones equivalentes) incluye vídeos cortos de pizarra negra y tandas de práctica ilimitadas.",
+        "Para alumnos de 5.º y 6.º que empiezan con áreas, perímetros y ángulos, GeoGebra Geometría en una pantalla de 10 u 11 pulgadas permite arrastrar vértices con el dedo o con lápiz óptico y comprobar al instante cómo cambian los ángulos internos de un triángulo. Muchos colegios bilingües la utilizan ya en el aula antes de pasar a Secundaria."
+      ]
+    },
+    {
+      "id": "apps-idiomas-bilinguismo",
+      "heading": "Inglés y lectura bilingüe sin saturación de pantalla",
+      "level": 2,
+      "paragraphs": [
+        "En colegios con inmersión en inglés, el refuerzo en casa funciona mejor cuando combina comprensión auditiva (phonics) con vocabulario contextual. Duolingo ABC es gratuita y carece de anuncios: trabaja el reconocimiento de letras y sonidos en inglés americano para niños de 5 a 8 años mediante trazos guiados en pantalla.",
+        "Para mayores de 8 años, la app principal de Duolingo resulta motivadora por sus rachas diarias, aunque conviene activar las restricciones de perfil infantil para desactivar ligas públicas y mensajes sociales. Otra alternativa sólida y gratuita es British Council LearnEnglish Kids (vía navegador o app de cuentos), ideal para escuchar historias narradas con acento británico."
+      ],
+      "bullets": [
+        "Activa siempre los subtítulos en inglés (no en español) en vídeos cortos educativos.",
+        "Limita las sesiones a 15–20 minutos diarios: la constancia de 4 días a la semana supera a una maratón de domingo.",
+        "Usa auriculares infantiles con limitador de 85 dB si practican pronunciación en zonas comunes."
+      ]
+    },
+    {
+      "id": "configuracion-tablet-control-parental",
+      "heading": "Cómo preparar la tablet para que solo estudien durante la sesión",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la mejor aplicación instalada, un niño de 8 años puede sentirse tentado a salir hacia YouTube o juegos instalados en la misma tablet. Tanto en iPadOS ('Tiempo de uso' y 'Acceso guiado') como en Android ('Google Family Link' o el modo Samsung Kids de la Galaxy Tab A9+), puedes fijar un bloque de apps educativas permitidas o bloquear la pantalla dentro de una sola aplicación.",
+        "El uso de 'Acceso guiado' en iPad (triple clic en el botón lateral o de inicio) es especialmente práctico: fija Khan Academy o Anton durante 20 minutos y desactiva las notificaciones entrantes para que el estudiante termine su tarea sin distracciones."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Necesito un iPad caro para usar estas apps de Primaria?",
+      "answer": "No. Khan Academy, Anton, Duolingo y GeoGebra funcionan sin problemas en tablets Android económicas de 150–220 € como la Samsung Galaxy Tab A9+ o una Lenovo Tab M11, así como en cualquier iPad básico de generaciones recientes. Solo necesitas al menos 4 GB de RAM y 64 GB de almacenamiento para evitar lentitud."
+    },
+    {
+      "question": "¿Khan Academy Kids está disponible en español?",
+      "answer": "Khan Academy Kids está diseñada originalmente en inglés, lo que la convierte en una herramienta doble muy útil para colegios bilingües. En cambio, la plataforma principal Khan Academy (para niños de 7–8 años en adelante) sí cuenta con todo el currículo de matemáticas traducido y locutado al español de España y Latinoamérica."
+    },
+    {
+      "question": "¿Cuánto tiempo diario de tablet educativa recomiendan los docentes?",
+      "answer": "En Primaria, la mayoría de orientadores escolares recomiendan bloques cortos de 15 a 25 minutos al día, preferiblemente antes de la cena y nunca justo antes de dormir para no alterar el descanso. Es más efectivo practicar cálculo mental 15 minutos cuatro veces por semana que una hora seguida el fin de semana."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

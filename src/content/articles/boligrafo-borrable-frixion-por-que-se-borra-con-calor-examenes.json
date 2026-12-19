@@ -1,0 +1,147 @@
+{
+  "id": 79,
+  "slug": "boligrafo-borrable-frixion-por-que-se-borra-con-calor-examenes",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "utiles-escolares-y-zona-de-estudio",
+  "title": "Por Qué Nunca Debes Usar Bolígrafos Borrables en Exámenes Oficiales",
+  "metaDescription": "Explicación química de la tinta termosensible (desaparece a >60 °C al plastificar o en coches calientes) y cómo recuperarla en el congelador.",
+  "primaryKeyword": "boligrafo borrable examenes peligro calor",
+  "secondaryKeywords": [
+    "boligrafo borrable examenes peligro calor espana",
+    "boligrafo borrable examenes peligro calor latinoamerica",
+    "guia boligrafo borrable examenes padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre boligrafo borrable examenes peligro calor en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Pilot FriXion Ball Clicker 0.7"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Guía preventiva esencial",
+    "compatibility": "Exámenes escolares, EBAU/Selectividad, IB y oposiciones",
+    "durability": "Conocimiento clave para evitar suspensos accidentales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-26",
+  "publishedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "readTime": "5 min de lectura",
+  "wordCount": 987,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Los bolígrafos borrables como los Pilot FriXion utilizan tinta termosensible que no se borra por abrasión del papel, sino por el calor generado al frotar con su goma (~60 °C). Por eso están prohibidos en exámenes oficiales como la EBAU, el Bachillerato Internacional o pruebas universitarias: si el fajo de exámenes queda expuesto al sol, en el maletero de un coche o pasa por un escáner caliente, las respuestas pueden volverse completamente transparentes e ilegibles.",
+  "sections": [
+    {
+      "id": "como-funciona-realmente-tinta-termosensible",
+      "heading": "El secreto químico de la tinta termosensible: por qué desaparece sin dejar rastro",
+      "level": 2,
+      "paragraphs": [
+        "A diferencia de los antiguos bolígrafos de goma que arrancaban la capa superficial del papel, los bolígrafos borrables modernos (como Pilot FriXion) emplean microcápsulas de tinta termosensible compuestas por tres elementos: un colorante leuco, un revelador de color y un regulador térmico.",
+        "A temperatura ambiente normal, el colorante y el revelador permanecen unidos y muestran el color azul, negro o rojo sobre el papel. Cuando frotas el papel con la goma de silicona del extremo del bolígrafo, la fricción eleva localmente la temperatura por encima de los 60 °C; el calor rompe esa unión química y vuelve la tinta totalmente transparente, aunque la sustancia sigue depositada en las fibras del folio."
+      ],
+      "bullets": [
+        "No borra la tinta del papel: simplemente la vuelve invisible al superar ~60 °C.",
+        "Cualquier fuente de calor ambiental superior a ese umbral produce exactamente el mismo efecto."
+      ]
+    },
+    {
+      "id": "peligros-reales-en-examenes-y-documentos",
+      "heading": "Situaciones cotidianas donde un examen o apunte puede borrarse solo",
+      "level": 2,
+      "paragraphs": [
+        "Aunque 60 °C parezca una temperatura alta, se alcanza con facilidad en situaciones escolares y cotidianas totalmente normales. En exámenes de acceso universitario de junio (como la EBAU en España) o en climas cálidos de Latinoamérica, un paquete de exámenes guardado en el coche del profesor bajo el sol supera los 65 °C en menos de media hora.",
+        "También se han dado casos reales de trabajos plastificados en caliente cuyos textos desaparecieron por completo dentro de la plastificadora, cuadernos estropeados al apoyarse sobre ellos una taza de té caliente o un portátil ventilando aire cálido, y hojas borradas al pasar por impresoras láser o escáneres de alimentación rápida."
+      ],
+      "table": {
+        "caption": "Riesgos térmicos de la tinta borrable frente a tinta estándar",
+        "headers": [
+          "Situación cotidiana",
+          "Temperatura aproximada",
+          "Efecto en bolígrafo borrable (FriXion)"
+        ],
+        "rows": [
+          [
+            "Fricción con goma del bolígrafo",
+            "60–65 °C",
+            "Desaparece al instante (efecto deseado)"
+          ],
+          [
+            "Maletero o salpicadero de coche al sol",
+            "60–75 °C",
+            "Borra exámenes y cuadernos completos"
+          ],
+          [
+            "Plastificadora térmica escolar",
+            "100–130 °C",
+            "Texto borrado de forma irreversible en segundos"
+          ],
+          [
+            "Taza caliente o cargador de portátil encima",
+            "55–70 °C",
+            "Manchas circulares en blanco en medio de los apuntes"
+          ],
+          [
+            "Escáner rápido de corrección masiva",
+            "45–60 °C",
+            "Riesgo de pérdida de contraste en pruebas oficiales"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-recuperar-apuntes-borrados-en-el-congelador",
+      "heading": "El truco de emergencia: cómo recuperar un cuaderno borrado en el congelador",
+      "level": 2,
+      "paragraphs": [
+        "Dado que la tinta termosensible no se ha evaporado del folio sino que ha cambiado de estado químico por calor, el proceso es reversible mediante frío intenso. Al someter el papel a una temperatura inferior a -10 °C, el regulador térmico permite que el colorante y el revelador vuelvan a unirse y el texto reaparece.",
+        "Si un niño dejó su cuaderno al sol o junto a un radiador y apareció en blanco, mételo dentro de una bolsa hermética para protegerlo de la humedad e introdúcelo en el congelador doméstico durante 1 o 2 horas. Verás cómo reaparece el texto escrito, aunque también volverán a verse las palabras que el alumno había borrado adrede anteriormente."
+      ],
+      "callout": {
+        "label": "Regla de oro para exámenes",
+        "text": "Permite el bolígrafo borrable para tomar apuntes limpios en Primaria o hacer borradores en casa, pero acostumbra al estudiante a llevar siempre un bolígrafo de tinta permanente (BIC Cristal, Pilot G2 o similar) para exámenes, firmas y documentos oficiales."
+      }
+    },
+    {
+      "id": "por-que-los-prohiben-en-ebau-ib-y-oposiciones",
+      "heading": "Normativa oficial en EBAU, Bachillerato Internacional y oposiciones",
+      "level": 2,
+      "paragraphs": [
+        "Tanto las comisiones organizadoras de la EBAU/Selectividad como el Bachillerato Internacional (IB) y los tribunales de oposiciones prohíben explícitamente el uso de bolígrafos de tinta borrable en sus instrucciones de examen.",
+        "Además del riesgo de borrado accidental durante el transporte o escaneado de los cuadernillos para su corrección digital, existe una razón de seguridad documental: un examen oficial es un documento público revisable, y no puede estar escrito con una tinta manipulable posteriormente sin dejar huella visible."
+      ]
+    },
+    {
+      "id": "alternativas-seguras-para-escribir-limpio",
+      "heading": "Qué bolígrafos usar para exámenes con trazo fluido y sin borrones",
+      "level": 2,
+      "paragraphs": [
+        "Muchos estudiantes prefieren el Pilot FriXion no solo porque se borra, sino por la suavidad de su tinta de gel. Si buscas esa misma comodidad de escritura sin el peligro térmico para el día del examen, existen alternativas de tinta permanente o de gel de secado rápido como el Pilot G2, el Pentel EnerGel o el clásico BIC Cristal Soft.",
+        "Para los cursos de Primaria (3.º a 6.º) donde los profesores piden escritura limpia en los cuadernos diarios, los borrables siguen siendo excelentes aliados; basta con explicar en casa en qué situaciones no deben utilizarse jamás."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si congelo un examen borrado, vuelve a aparecer todo perfecto?",
+      "answer": "Sí, reaparece la mayor parte del texto escrito si la temperatura baja de -10 °C a -18 °C, aunque con un tono ligeramente más tenue y mostrando también los trazos antiguos que el alumno había borrado con la goma antes de entregar la hoja."
+    },
+    {
+      "question": "¿Todos los bolígrafos borrables funcionan con calor?",
+      "answer": "La práctica totalidad de los borrables modernos de gel (Pilot FriXion, Legami, Milan, etc.) utilizan tinta termosensible que desaparece con el calor. Los antiguos bolígrafos de tinta borrable tipo goma abrasiva son muy raros hoy en día y dañan el papel."
+    },
+    {
+      "question": "¿Puedo usar corrector líquido (Tipp-Ex) en exámenes oficiales en su lugar?",
+      "answer": "En muchos exámenes oficiales como la EBAU o el IB también restringen el corrector líquido porque puede manchar los escáneres o simular alteraciones; lo correcto es tachar limpiamente con una línea horizontal y seguir escribiendo al lado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-lamparas-led-escritorio-estudiar-ninos",
+    "mejores-lapices-de-colores-escolares-calidad-precio",
+    "mejores-sillas-ergonomicas-juveniles-escritorio-estudio",
+    "mejores-cuadernos-escolares-papel-grueso-no-traspasa"
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "id": 52,
+  "slug": "que-tamano-litros-mochila-escolar-segun-edad-altura",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-escolares-y-ergonomia",
+  "title": "Qué Tamaño y Litros de Mochila Escolar Elegir Según Edad y Estatura",
+  "metaDescription": "Tabla práctica desde infantil (8–12 L) hasta primaria (18–24 L) y secundaria/bachillerato (26–32 L) con medidas en centímetros.",
+  "primaryKeyword": "tamano litros mochila escolar edad",
+  "secondaryKeywords": [
+    "tamano litros mochila escolar edad espana",
+    "tamano litros mochila escolar edad latinoamerica",
+    "guia tamano litros mochila padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre tamano litros mochila escolar edad en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "JanSport SuperBreak Plus"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Guía de tallas y capacidad escolar",
+    "compatibility": "Carpetas A4, archivadores y portátiles de 13\" a 16\"",
+    "durability": "Elección precisa para 3 a 5 cursos sin sobredimensionar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1094,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El tamaño ideal de mochila escolar depende de la estatura del alumno y del formato de sus carpetas: en Infantil (3–5 años) bastan 8 a 12 litros; en Primaria inicial (6–8 años) convienen 16 a 20 litros; en Primaria superior (9–11 años), 20 a 25 litros; y en Secundaria y Bachillerato (12–18 años), entre 26 y 32 litros con al menos 40 cm de alto para archivadores A4.",
+  "sections": [
+    {
+      "id": "tabla-litros-y-centimetros-por-edad-estatura",
+      "heading": "Tabla de capacidad en litros y dimensiones en centímetros según etapa",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una mochila demasiado grande «para que dure más años» es uno de los errores más frecuentes al preparar la vuelta al cole. Cuando una mochila supera la anchura de los hombros o la longitud del torso del niño, no apoya de forma estable en la zona dorsal, oscila al caminar y tienta al alumno a llenarla de material innecesario.",
+        "La referencia más fiable no es solo la edad cronológica, sino la estatura y la longitud de la espalda combinadas con el tamaño mínimo exigido por las carpetas escolares estándar."
+      ],
+      "table": {
+        "caption": "Guía de capacidad (litros) y altura de mochila recomendada por edad y estatura",
+        "headers": [
+          "Etapa educativa",
+          "Edad y estatura orientativa",
+          "Capacidad ideal",
+          "Alto recomendado (cm)",
+          "Compatibilidad de formato"
+        ],
+        "rows": [
+          [
+            "Educación Infantil",
+            "3–5 años (95–115 cm)",
+            "8 – 12 L",
+            "28 – 33 cm",
+            "Agenda pequeña, muda y lonchera compacta"
+          ],
+          [
+            "Primaria inicial (1.º–3.º)",
+            "6–8 años (115–132 cm)",
+            "16 – 20 L",
+            "36 – 39 cm",
+            "Carpetas A4 finas sin doblar esquinas"
+          ],
+          [
+            "Primaria superior (4.º–6.º)",
+            "9–11 años (133–148 cm)",
+            "20 – 25 L",
+            "39 – 42 cm",
+            "Libros grandes, archivador A4 y estuche"
+          ],
+          [
+            "Secundaria (ESO)",
+            "12–15 años (149–170 cm)",
+            "25 – 30 L",
+            "42 – 45 cm",
+            "Archivador ancho, libros y tablet/laptop 14\""
+          ],
+          [
+            "Bachillerato / Prepa",
+            "16–18 años (+165 cm)",
+            "28 – 32 L",
+            "44 – 48 cm",
+            "Portátil 15,6\", carpetas gruesas y almuerzo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regla-del-formato-a4-y-carpetas-oficio",
+      "heading": "El filtro práctico: que quepa una carpeta A4 o tamaño oficio sin forzar la cremallera",
+      "level": 2,
+      "paragraphs": [
+        "En Educación Primaria y Secundaria, un folio A4 mide 21 × 29,7 cm, pero las carpetas de anillas y archivadores rígidos alcanzan entre 31,5 y 33 cm de alto por 26 cm de ancho (y algo más en algunos países latinoamericanos que usan formato Oficio o Carta con lomos anchos). Si la mochila tiene 36 cm de altura exterior pero una forma muy redondeada en la parte superior, las esquinas de la carpeta golpearán la cremallera y acabarán rompiendo las costuras.",
+        "Antes de decidirte por un modelo, comprueba que el compartimento principal supere al menos los 38 cm de altura útil interior a partir de 1.º de Primaria. Modelos clásicos como la JanSport SuperBreak Plus ofrecen 26 litros en unas dimensiones aproximadas de 42 × 32 × 14 cm, encajando con holgura desde finales de Primaria hasta Bachillerato."
+      ],
+      "callout": {
+        "label": "Cómo medir la espalda de tu hijo en 30 segundos",
+        "text": "Con una cinta métrica, mide desde la vértebra prominente de la base del cuello (C7) hasta la línea imaginaria que une la parte superior de ambos huesos de la cadera. El alto de la mochila no debería superar esa medida más de 3 o 4 centímetros."
+      }
+    },
+    {
+      "id": "como-saber-si-una-mochila-queda-grande-o-pequena",
+      "heading": "Señales de que la talla de la mochila no corresponde al cuerpo del niño",
+      "level": 2,
+      "paragraphs": [
+        "El volumen en litros por sí solo puede engañar porque algunas marcas incluyen los bolsillos laterales de malla o los compartimentos frontales en el cómputo total. Dos mochilas de 24 litros pueden tener formas muy distintas: una alta y estrecha que pega el peso al cuerpo, y otra ancha y profunda que sobresale demasiado hacia atrás.",
+        "Al probarla sobre el estudiante, conviene revisar cuatro puntos visuales básicos para descartar tallas inadecuadas."
+      ],
+      "bullets": [
+        "Anchura lateral: la mochila no debe sobresalir más allá del contorno de los hombros del niño cuando se mira de frente.",
+        "Profundidad: cuando supera los 18–20 cm de fondo en niños pequeños, el peso queda lejos de la columna y genera tirón hacia atrás.",
+        "Borde superior: nunca debe chocar con la nuca al mirar hacia arriba o al girar la cabeza.",
+        "Borde inferior: debe apoyarse en la zona lumbar y nunca colgar por debajo de la línea del cinturón."
+      ]
+    },
+    {
+      "id": "capacidad-segun-uso-tecnologico-portatil-y-deporte",
+      "heading": "Litros extra cuando se añade portátil, ropa de deporte o tupper",
+      "level": 2,
+      "paragraphs": [
+        "Hoy en día muchos colegios bilingües y concertados trabajan en formato híbrido: menos libros de papel, pero con obligación de llevar iPad, Chromebook o portátil de 14 pulgadas, además de botella reutilizable y fiambrera o lonchera térmica.",
+        "Si el estudiante lleva el equipo informático, el almuerzo y la ropa de educación física en un mismo bulto, una mochila de 20 litros se quedará corta enseguida y obligará a aplastar la pantalla del ordenador contra el tupper. En esos casos es preferible elegir 26 a 30 litros con funda suspendida para el portátil y bolsillo separado para comida, o bien llevar una bolsa de deporte independiente los días de gimnasia."
+      ]
+    },
+    {
+      "id": "mochilas-con-espalda-regulable-para-varios-cursos",
+      "heading": "Mochilas evolutivas con regulación de espalda: cuándo compensan",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas que una sola mochila de gama media-alta acompañe al estudiante durante toda la Primaria superior o el salto a Secundaria (entre los 135 cm y los 175 cm de estatura), existen modelos ergonómicos con sistema de espalda regulable por guías.",
+        "Estas mochilas permiten adaptar la distancia entre las hombreras y el cinturón lumbar conforme el niño crece, manteniendo la capacidad entre 24 y 30 litros sin que quede desproporcionada los primeros años. Aunque su precio inicial es superior al de una mochila escolar convencional, su vida útil suele cubrir cuatro o cinco cursos completos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos litros necesita una mochila para 1.º de Primaria (6 años)?",
+      "answer": "Lo ideal para 1.º de Primaria son 16 a 20 litros, con una altura exterior cercana a los 36–39 cm para que entren carpetas A4 sin doblarse y sin que el bulto supere el tamaño del torso del niño."
+    },
+    {
+      "question": "¿Una mochila de 30 litros es demasiado grande para Secundaria?",
+      "answer": "No para estudiantes que ya superan los 150 cm de estatura y llevan archivadores, varios libros gruesos y dispositivo electrónico. En cambio, para alumnos de 1.º de ESO de menor estatura puede resultar algo voluminosa si tiene mucho fondo."
+    },
+    {
+      "question": "¿Cómo se miden los litros reales de una mochila?",
+      "answer": "El estándar industrial llena cada compartimento con pequeñas bolas de plástico de 20 mm y mide su volumen total en litros. Como cada fabricante incluye o excluye los bolsillos exteriores, conviene fijarse siempre en las medidas en centímetros (alto × ancho × fondo)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-escolares-ergonomicas-primaria-secundaria",
+    "mejores-mochilas-escolares-con-ruedas-resistentes",
+    "jansport-superbreak-plus-mochila-escolar-analisis",
+    "mejores-mochilas-escolares-juveniles-instituto-secundaria"
+  ]
+}

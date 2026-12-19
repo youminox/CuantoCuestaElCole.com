@@ -1,0 +1,249 @@
+{
+  "id": 3,
+  "slug": "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Texas Instruments TI-Nspire CX II-T (Sin CAS): Análisis IB",
+  "metaDescription": "Análisis técnico de la TI-Nspire CX II-T sin CAS aceptada en el Bachillerato Internacional: pantalla HD, hojas dinámicas y diferencia con la versión CAS.",
+  "primaryKeyword": "texas instruments ti-nspire cx ii-t",
+  "secondaryKeywords": [
+    "texas instruments ti-nspire cx ii-t espana",
+    "texas instruments ti-nspire cx ii-t latinoamerica",
+    "comparativa texas instruments ti-nspire amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Texas Instruments TI-Nspire CX II-T, Casio fx-CG50, HP Prime G2 en Amazon.",
+  "amazonBrandsModels": [
+    "Texas Instruments TI-Nspire CX II-T",
+    "Casio fx-CG50",
+    "HP Prime G2"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (IB) / Ingeniería",
+    "budgetTier": "Premium",
+    "compatibility": "Aprobada IB (versión Sin CAS) / SAT / AP",
+    "durability": "5 a 7 cursos escolares"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "8 min de lectura",
+  "wordCount": 1627,
+  "requiresImage": true,
+  "image": "/images/articles/texas-instruments-ti-nspire-cx-ii-t-ib-analisis.webp",
+  "imageAlt": "Texas Instruments TI-Nspire CX II-T (Sin CAS): Análisis IB",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Texas Instruments TI-Nspire CX II-T (versión sin CAS) es la calculadora gráfica más avanzada permitida en el Bachillerato Internacional gracias a sus documentos con pestañas vinculadas, hojas de cálculo dinámicas y geometría interactiva. Supera a la Casio fx-CG50 en análisis de datos para la Evaluación Interna, pero es más cara y compleja de dominar. Asegúrate siempre de comprar la edición sin CAS.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica: TI-Nspire CX II-T frente a Casio fx-CG50 y HP Prime G2",
+    "headers": [
+      "Modelo",
+      "Sistema / CAS",
+      "Pantalla e interfaz",
+      "Aprobación IB",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "TI-Nspire CX II-T (Sin CAS)",
+        "Numérico sin CAS (hojas dinámicas)",
+        "Color 3,2\" + touchpad óptico",
+        "Sí (100 % aceptada en IB)",
+        "150–185 € / USD"
+      ],
+      [
+        "Casio fx-CG50",
+        "Numérico sin CAS + Gráficos 3D",
+        "Color 384 × 216 px + iconos",
+        "Sí (100 % aceptada en IB)",
+        "105–135 € / USD"
+      ],
+      [
+        "HP Prime G2",
+        "Con CAS (desactivable en modo examen)",
+        "Táctil capacitiva 3,5\" a color",
+        "Solo si el centro autoriza bloqueo CAS; prohibida si no",
+        "140–175 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Texas Instruments TI-Nspire CX II-T",
+      "badge": "Protagonista / Más Avanzada del IB",
+      "bestFor": "Estudiantes de Bachillerato Internacional (especialmente Matemáticas AA HL y AI HL) en colegios con entorno TI",
+      "gradeLevel": "Bachillerato Internacional y Universidad",
+      "priceRange": "150–185 € / USD",
+      "keySpecs": [
+        "Pantalla retroiluminada a color de 320 × 240 píxeles con cursor touchpad",
+        "Arquitectura por documentos con 7 aplicaciones dinámicas enlazadas",
+        "Programación integrada en TI-Basic y Python",
+        "Incluye licencia de software TI-Nspire Student para ordenador"
+      ],
+      "pros": [
+        "Vinculación en tiempo real entre tabla de datos, regresión y gráfica",
+        "Teclado alfabético dedicado y diseño ultrafino con batería de litio",
+        "Software incluido para preparar la Evaluación Interna cómodamente en el portátil"
+      ],
+      "cons": [
+        "Precio elevado frente a la alternativa de Casio",
+        "Curva de aprendizaje inicial más exigente por la cantidad de menús"
+      ],
+      "analysis": "La TI-Nspire CX II-T destaca por funcionar como un entorno de exploración matemática completo en el bolsillo. Su gran diferencia frente a las calculadoras gráficas clásicas radica en la capacidad de guardar archivos con múltiples páginas vinculadas: el alumno puede introducir mediciones de laboratorio en una hoja de cálculo, generar un diagrama de dispersión en la pestaña siguiente y ajustar parámetros con deslizadores interactivos. La versión II mejoró notablemente la velocidad de procesador respecto a la primera generación, logrando gráficos fluidos y animación de trayectorias en tiempo real. Además, suele incluir licencia del software de escritorio para Windows o Mac, lo que facilita enormemente la redacción de la Evaluación Interna del IB. Eso sí, es fundamental revisar que la carcasa indique claramente 'TI-Nspire CX II-T' (en Europa) o 'TI-Nspire CX II' (en América) sin las siglas CAS.",
+      "queryES": "texas instruments ti-nspire cx ii-t",
+      "queryUS": "texas instruments ti-nspire cx ii"
+    },
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Alternativa Más Económica y Directa",
+      "bestFor": "Familias que buscan ahorro, manejo sencillo y cumplimiento inmediato con la normativa IB",
+      "gradeLevel": "Bachillerato / IB / A-Levels",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "Pantalla a color de alta resolución (384 × 216 píxeles)",
+        "Gráficos 3D nativos y Python integrado",
+        "Funciona con 4 pilas AAA reemplazables",
+        "Modo Examen oficial IB con marco verde de verificación"
+      ],
+      "pros": [
+        "Hasta 45 euros/dólares más barata que la TI-Nspire CX II-T",
+        "Curva de aprendizaje inmediata si el alumno viene de Casio científica"
+      ],
+      "cons": [
+        "Menor integración dinámica entre hoja de cálculo y gráficos",
+        "Requiere recambio de pilas AAA"
+      ],
+      "analysis": "La Casio fx-CG50 es la rival natural de la TI-Nspire CX II-T y la opción preferida cuando el colegio no impone marca obligatoria. Aunque no alcanza el nivel de documentos interactivos de Texas Instruments, cubre el 100 % del temario de Matemáticas AA y AI del IB, incluyendo distribuciones de probabilidad, matrices, vectores y representación 3D nativa. Su mayor ventaja práctica es la inmediatez: un estudiante de 16 años tarda dos días en dominarla, mientras que la TI-Nspire suele requerir varias semanas de práctica con el touchpad y sus menús jerárquicos.",
+      "queryES": "casio fx-cg50 calculadora grafica",
+      "queryUS": "casio fx-cg50 graphing calculator"
+    },
+    {
+      "name": "HP Prime G2",
+      "badge": "Potencia Táctil (Con Restricciones IB)",
+      "bestFor": "Estudiantes de ingeniería universitaria o centros donde se permite CAS con bloqueo por hardware",
+      "gradeLevel": "Universidad e Ingeniería",
+      "priceRange": "140–175 € / USD",
+      "keySpecs": [
+        "Pantalla táctil capacitiva multitáctil de 3,5 pulgadas a color",
+        "Procesador ARM Cortex-A7 a 528 MHz extremadamente rápido",
+        "Motor CAS simbólico integrado (bloqueable en modo examen)",
+        "Carcasa frontal de aluminio cepillado"
+      ],
+      "pros": [
+        "La calculadora más rápida y táctil del mercado para ingeniería",
+        "Calidad de construcción metálica sobresaliente"
+      ],
+      "cons": [
+        "La normativa del IB restringe modelos con CAS nativo salvo configuración específica supervisada",
+        "Menor soporte docente en colegios de secundaria y bachillerato"
+      ],
+      "analysis": "La HP Prime G2 impresiona por su pantalla táctil similar a la de un teléfono móvil y por la velocidad de su procesador al rotar superficies en 3D o resolver ecuaciones simbólicas. Sin embargo, para el Bachillerato Internacional presenta un escollo serio: incorpora sistema CAS nativo. Aunque dispone de un modo examen que desactiva el CAS, muchos coordinadores del IB la rechazan directamente para evitar complicaciones durante las inspecciones de examen, por lo que solo es recomendable para ingeniería universitaria.",
+      "queryES": "hp prime g2 calculadora grafica",
+      "queryUS": "hp prime g2 graphing calculator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-critica-cx-ii-t-vs-cas",
+      "heading": "Diferencia crítica: TI-Nspire CX II-T (Sin CAS) vs. versión CAS",
+      "level": 2,
+      "paragraphs": [
+        "Este es el error de compra más costoso que cometen muchas familias en Amazon. Texas Instruments vende dos modelos casi idénticos por fuera: la TI-Nspire CX II-T (o CX II en EE. UU.), de color azul/blanco o negro según región, y la TI-Nspire CX II-T CAS, que incluye cálculo algebraico simbólico.",
+        "El Bachillerato Internacional (IBO) y exámenes como el ACT prohíben taxativamente las calculadoras con capacidad CAS porque permiten factorizar polinomios, derivar simbólicamente e integrar con incógnitas sin intervención numérica. Si un alumno se presenta a las pruebas oficiales con la versión CAS, el supervisor retirará la calculadora al inicio del examen."
+      ],
+      "callout": {
+        "label": "Cómo distinguirlas antes de comprar",
+        "text": "Comprueba la parte superior del frontal de la calculadora en las fotos de Amazon: la versión válida para el IB muestra únicamente 'TI-Nspire CX II-T' o 'TI-Nspire CX II', sin las letras 'CAS' en ningún lugar de la carcasa."
+      }
+    },
+    {
+      "id": "hojas-dinamicas-y-evaluacion-interna",
+      "heading": "Ventaja real en la Evaluación Interna y Matemáticas Nivel Superior",
+      "level": 2,
+      "paragraphs": [
+        "Donde la TI-Nspire CX II-T justifica su sobreprecio frente a la Casio fx-CG50 es en la exploración matemática. Al permitir crear documentos con múltiples pestañas —similar a un cuaderno de trabajo—, el alumno puede definir una función en la página 1, graficarla en la página 2, variar un parámetro mediante un deslizador en pantalla y ver la tabla de valores en la página 3.",
+        "Además, el paquete oficial suele incorporar un código de licencia para el software de escritorio TI-Nspire CX Student Software en Windows y macOS. Poder replicar exactamente los mismos cálculos y gráficas en el portátil facilita exportar capturas limpias para la Evaluación Interna (IA) de Matemáticas o Física."
+      ],
+      "table": {
+        "caption": "Comparativa de nomenclatura regional de la TI-Nspire CX II válida para el IB",
+        "headers": [
+          "Región / Tienda",
+          "Nombre oficial sin CAS",
+          "Aprobada en IB",
+          "¿Incluye CAS?"
+        ],
+        "rows": [
+          [
+            "Amazon España / Europa",
+            "TI-Nspire CX II-T",
+            "Sí",
+            "No"
+          ],
+          [
+            "Amazon EE. UU. / Latinoamérica",
+            "TI-Nspire CX II",
+            "Sí",
+            "No"
+          ],
+          [
+            "Cualquier tienda (modelo prohibido IB)",
+            "TI-Nspire CX II-T CAS / CX II CAS",
+            "No",
+            "Sí (Prohibida en IB)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "modo-press-to-test-y-bateria",
+      "heading": "Modo Press-to-Test y gestión de batería en época de exámenes",
+      "level": 2,
+      "paragraphs": [
+        "Para activar el Modo Examen (Press-to-Test) en la TI-Nspire CX II-T, el alumno debe apagarla, mantener pulsados los botones ESC y ON simultáneamente hasta que aparezca el menú de configuración de examen y seleccionar las restricciones exigidas por el centro. Un LED verde o naranja en la parte superior parpadeará de forma visible para el profesorado durante toda la prueba.",
+        "Respecto a la autonomía, su batería de litio recargable ofrece entre dos y tres semanas de uso escolar moderado por carga. Eso sí, conviene cargar la calculadora completamente dos días antes de los exámenes de mayo o noviembre, ya que no admite pilas de repuesto de emergencia."
+      ]
+    },
+    {
+      "id": "cuando-elegir-ti-nspire-frente-a-casio",
+      "heading": "Cuándo merece la pena elegirla frente a la Casio fx-CG50",
+      "level": 2,
+      "paragraphs": [
+        "La decisión entre la TI-Nspire CX II-T y la Casio fx-CG50 no debe basarse solo en especificaciones sobre el papel, sino en la metodología del colegio. Si los profesores proyectan el emulador de TI-Nspire en la pizarra digital durante las clases, comprar la versión de Texas Instruments ahorrará al alumno horas de frustración intentando traducir menús.",
+        "Por el contrario, si el centro deja libertad total de marca o utiliza Casio en clase, la fx-CG50 ofrece todas las funciones necesarias para sacar la máxima nota en el IB por unos 45 euros o dólares menos."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Verifica tres puntos clave en la ficha de Amazon antes de confirmar el pedido: primero, que el título y la imagen del producto correspondan a la versión SIN CAS (TI-Nspire CX II-T en Europa o CX II en América); segundo, que se trate de la segunda generación 'II' con procesador rápido y Python; y tercero, que el paquete incluya la tarjeta con la clave de licencia del software para ordenador si tu hijo la va a usar para redactar trabajos.",
+      "También es recomendable añadir una funda rígida semidura con cremallera (cuestan entre 10 y 15 euros/dólares), ya que la TI-Nspire trae una tapa deslizante frontal pero su pantalla a color y su puerto lateral agradecen una protección extra en mochilas cargadas."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Qué significa la 'T' en TI-Nspire CX II-T?",
+      "answer": "La letra 'T' identifica la versión comercializada para el mercado europeo (incluyendo España) con el nuevo sistema operativo sin CAS, cálculo exacto en modo numérico (Exact Arithmetic Engine) y cumplimiento con las normativas de exámenes europeas y del Bachillerato Internacional."
+    },
+    {
+      "question": "¿Puedo usar la TI-Nspire CX II-T en el examen SAT o AP?",
+      "answer": "Sí, la versión sin CAS está aprobada por el College Board tanto para el examen SAT como para las pruebas AP de Cálculo, Estadística, Física y Química."
+    },
+    {
+      "question": "¿Cómo se sale del Modo Examen Press-to-Test en la TI-Nspire?",
+      "answer": "A diferencia de la Casio que se desbloquea automáticamente tras 12 horas, en la TI-Nspire CX II-T necesitas conectarla por cable USB a otra TI-Nspire que no esté en modo examen o a un ordenador con el software TI-Nspire para transferir el archivo de salida."
+    },
+    {
+      "question": "¿Tiene menús en español la TI-Nspire CX II-T?",
+      "answer": "Sí, permite configurar completamente la interfaz, los menús y los mensajes del sistema operativo en idioma español desde los ajustes iniciales."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib",
+    "como-activar-modo-examen-casio-fx-cg50-y-ti-nspire-ib"
+  ]
+}

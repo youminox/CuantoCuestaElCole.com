@@ -1,0 +1,153 @@
+{
+  "id": 288,
+  "slug": "tablets-reacondicionadas-para-estudiantes-guia-revision",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Tablets Reacondicionadas para el Colegio: Qué Comprobar Antes",
+  "metaDescription": "Cómo verificar salud de batería, bloqueo MDM escolar previo (muy común en iPads usados) y compatibilidad de lápiz antes de comprar.",
+  "primaryKeyword": "tablets reacondicionadas estudiantes",
+  "secondaryKeywords": [
+    "tablets reacondicionadas estudiantes espana",
+    "tablets reacondicionadas estudiantes latinoamerica",
+    "guia tablets reacondicionadas estudiantes padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre tablets reacondicionadas estudiantes en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Apple iPad Air M2"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Ahorro 25%–45% sobre equipo nuevo",
+    "compatibility": "iPadOS (iPad / iPad Air) y Android (Galaxy Tab)",
+    "durability": "3 a 5 años adicionales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-03",
+  "publishedAt": "2027-04-03",
+  "updatedAt": "2027-04-03",
+  "readTime": "5 min de lectura",
+  "wordCount": 1023,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Comprar una tablet reacondicionada ahorra entre un 25% y un 45% respecto a un modelo nuevo como un iPad Air M2, pero exige comprobar cuatro puntos críticos nada más recibirla: ausencia total de gestión remota MDM de un colegio anterior, salud de batería superior al 85%, pantalla original sin manchas de presión y compatibilidad exacta con el lápiz óptico o teclado exigido por el centro.",
+  "sections": [
+    {
+      "id": "riesgo-bloqueo-mdm-en-ipads-usados",
+      "heading": "El peligro número uno en iPads de segunda mano: el bloqueo MDM escolar",
+      "level": 2,
+      "paragraphs": [
+        "Muchos iPads reacondicionados que circulan en mercados online proceden de flotas renovadas por colegios o empresas. El problema aparece cuando la institución anterior olvidó dar de baja el número de serie en Apple School Manager antes de vender el lote a un mayorista.",
+        "Un equipo con gestión remota (MDM) activa puede parecer normal al encenderlo, pero en cuanto lo restauras de fábrica o actualizas iPadOS, aparece una pantalla de 'Gestión Remota' pidiendo credenciales del antiguo colegio o empresa. Peor aún: si el nuevo centro educativo de tu hijo intenta enrolar la tablet en su propio sistema, el doble MDM bloqueará la instalación de apps escolares."
+      ],
+      "bullets": [
+        "Restaura siempre la tablet de fábrica el mismo día que llega a casa para comprobar que la activación queda 100% limpia.",
+        "Entra en Ajustes > General > Gestión de VPN y dispositivos: debe aparecer vacío, sin ningún perfil instalado.",
+        "Desconfía de vendedores que entregan la tablet ya configurada 'lista para usar' sin pasar por el asistente inicial de bienvenida."
+      ]
+    },
+    {
+      "id": "checklist-revision-al-recibirla",
+      "heading": "Checklist de revisión técnica en los primeros 15 días de devolución",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en Amazon Renewed como en reacondicionadores certificados, la ventana de devolución gratuita es tu mejor seguro. No guardes el equipo en un cajón esperando a que empiece el curso en septiembre o marzo; realiza estas cinco comprobaciones el primer fin de semana.",
+        "Esta tabla resume las pruebas rápidas y los umbrales mínimos aceptables para un dispositivo que debe aguantar toda una jornada de clases."
+      ],
+      "table": {
+        "caption": "Qué verificar en una tablet reacondicionada antes de que venza el plazo de devolución",
+        "headers": [
+          "Elemento a revisar",
+          "Cómo comprobarlo",
+          "Criterio para quedártela o devolverla"
+        ],
+        "rows": [
+          [
+            "Salud de batería",
+            "Ajustes (iPadOS nuevos) o CoconutBattery / 3uTools",
+            "Mínimo 85% de capacidad real; menos de 80% devolver"
+          ],
+          [
+            "Bloqueo MDM / iCloud",
+            "Restaurar de fábrica y configurar desde cero",
+            "Debe activar sin pedir cuenta ni perfil previo"
+          ],
+          [
+            "Pantalla táctil y LCD",
+            "Fondo blanco al 100% brillo + app de dibujo",
+            "Sin manchas amarillas, píxeles muertos ni zonas muertas al trazo"
+          ],
+          [
+            "Puerto de carga USB-C",
+            "Conectar cable y mover suavemente",
+            "Carga estable sin desconexiones al tocar el conector"
+          ],
+          [
+            "Soporte de actualizaciones",
+            "Verificar año de lanzamiento del modelo",
+            "Al menos 3 años más de parches y apps escolares"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "compatibilidad-lapiz-y-teclado",
+      "heading": "Compatibilidad de lápiz óptico y teclados según generación",
+      "level": 2,
+      "paragraphs": [
+        "Un error muy frecuente al comprar reacondicionado es fijarse solo en el nombre comercial ('iPad' o 'Galaxy Tab') sin mirar la generación exacta. Apple, por ejemplo, ha cambiado la compatibilidad de sus Apple Pencil varias veces: el iPad de 9ª generación usa el Pencil de 1ª generación, el de 10ª generación usa USB-C o 1ª con adaptador, y el iPad Air M2 requiere Apple Pencil USB-C o Pencil Pro.",
+        "Lo mismo ocurre con las fundas con teclado magnético y los conectores Smart Connector. Antes de pagar por una tablet reacondicionada, anota el número de modelo exacto (por ejemplo A2696 o SM-X510) para asegurarte de que los accesorios escolares encajen sin adaptadores incómodos."
+      ],
+      "callout": {
+        "label": "Cuidado con los modelos demasiado antiguos",
+        "text": "Evita ahorrar comprando un iPad de 6ª o 7ª generación o tablets Android con más de 4 años: aunque la carcasa esté impecable, muchas plataformas educativas como Google Classroom, Notability o apps de exámenes dejan de dar soporte a versiones antiguas del sistema."
+      }
+    },
+    {
+      "id": "grados-esteticos-y-garantia",
+      "heading": "Qué significa grado 'Excelente', 'Muy bueno' o 'Correcto'",
+      "level": 2,
+      "paragraphs": [
+        "Los reacondicionadores clasifican los equipos según su aspecto exterior, no según su funcionamiento interno. Para un estudiante que va a colocar la tablet dentro de una funda antigolpes gruesa desde el primer minuto, pagar extra por un grado 'Como nuevo' suele ser innecesario.",
+        "El grado 'Muy bueno' o 'Bueno' presenta apenas microrrayas en la parte trasera invisibles con funda, pero mantiene la pantalla limpia y ofrece un ahorro notable. Lo único que no conviene aceptar son golpes en las esquinas de aluminio, ya que debilitan el cristal ante futuras caídas en el colegio."
+      ]
+    },
+    {
+      "id": "cuando-conviene-nueva-en-oferta",
+      "heading": "Cuándo sale más a cuenta comprar nueva en oferta que reacondicionada",
+      "level": 2,
+      "paragraphs": [
+        "En ocasiones, el precio de un modelo reacondicionado reciente apenas queda 40 o 50 euros por debajo del modelo nuevo en campañas como Prime Day o Vuelta al Cole. Si la diferencia es menor al 20%, compensa ir a por el equipo nuevo con batería al 100% y garantía oficial completa del fabricante.",
+        "El mercado reacondicionado brilla especialmente cuando buscas gamas superiores (como un iPad Air o una Samsung Galaxy Tab S FE de la generación inmediatamente anterior) al precio de una tablet básica nueva."
+      ],
+      "bullets": [
+        "Exige siempre factura con IVA o comprobante fiscal para tramitar la garantía de 1 a 2 años.",
+        "Comprueba si incluye cargador y cable certificados; muchos reacondicionados incluyen cables genéricos lentos.",
+        "Verifica la política de devolución por batería degradada antes de confirmar el pedido."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro comprar una tablet reacondicionada en Amazon Renewed para el colegio?",
+      "answer": "Sí, suele ser una opción segura porque Amazon exige a los vendedores que las baterías superen el 80% de capacidad y ofrece un año de garantía con devolución sencilla si detectas algún defecto o bloqueo MDM al probarla."
+    },
+    {
+      "question": "¿Qué porcentaje mínimo de batería debe tener un iPad reacondicionado?",
+      "answer": "Para un estudiante que pasará seis horas en clase sin enchufe, busca unidades con al menos un 85% a 90% de salud de batería. Por debajo del 80% notarás caídas bruscas de porcentaje y tendrás que recargarla a mitad de la tarde."
+    },
+    {
+      "question": "¿Puedo quitar yo mismo el bloqueo MDM si viene de otro colegio?",
+      "answer": "No de forma permanente. Solo el administrador de sistemas de la institución propietaria original puede liberar el número de serie desde su panel de Apple School Manager. Si recibes una tablet con MDM activo, devuélvela de inmediato."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

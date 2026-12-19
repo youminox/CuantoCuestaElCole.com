@@ -1,0 +1,231 @@
+{
+  "id": 145,
+  "slug": "logitech-crayon-usb-c-ipad-colegio-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Logitech Crayon USB-C para iPad Escolar: Análisis y Resistencia",
+  "metaDescription": "Analizamos el lápiz digital Logitech Crayon diseñado específicamente para aulas: cuerpo plano que no rueda en el pupitre y precio inferior al Apple Pencil.",
+  "primaryKeyword": "logitech crayon usb c ipad",
+  "secondaryKeywords": [
+    "logitech crayon usb c ipad espana",
+    "logitech crayon usb c ipad latinoamerica",
+    "comparativa logitech crayon ipad amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Logitech Crayon USB-C, Apple Pencil USB-C en Amazon.",
+  "amazonBrandsModels": [
+    "Logitech Crayon USB-C",
+    "Apple Pencil USB-C"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Gama media (65–80 € / USD)",
+    "compatibility": "Todos los iPad desde 2018 con iPadOS 12.2+",
+    "durability": "3 a 5 cursos (resistencia caídas 1,2 m)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-26",
+  "publishedAt": "2027-01-26",
+  "updatedAt": "2027-01-26",
+  "readTime": "8 min de lectura",
+  "wordCount": 1680,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Logitech Crayon USB-C es la mejor compra escolar frente al Apple Pencil USB-C para el 90 % de estudiantes de Primaria y Secundaria. Utiliza la misma tecnología oficial de Apple para rechazo de palma y sensibilidad a la inclinación sin emparejamiento Bluetooth, resiste caídas de hasta 1,22 metros sobre el suelo del aula y su cuerpo plano de aluminio evita que ruede por el pupitre.",
+  "comparisonTable": {
+    "caption": "Comparativa técnica del Logitech Crayon USB-C frente a sus rivales directos para iPad escolar",
+    "headers": [
+      "Modelo",
+      "Conexión y carga",
+      "Resistencia a caídas",
+      "Sensibilidad presión",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Logitech Crayon USB-C",
+        "Instantánea sin Bluetooth / USB-C",
+        "1,22 metros (uso aula)",
+        "No (sí inclinación)",
+        "65–79 € / USD"
+      ],
+      [
+        "Apple Pencil (USB-C)",
+        "Acoplamiento magnético / USB-C",
+        "Estándar (cuerpo liso)",
+        "No (sí inclinación)",
+        "85–95 € / USD"
+      ],
+      [
+        "ESR Geo Digital Pencil",
+        "Bluetooth opcional / USB-C",
+        "Estándar (plástico)",
+        "No (sí inclinación)",
+        "28–38 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Logitech Crayon USB-C",
+      "badge": "Mejor para Aulas y Colegios",
+      "bestFor": "Estudiantes de Primaria, ESO y Bachillerato con iPad escolar",
+      "gradeLevel": "Primaria, Secundaria y Bachillerato",
+      "priceRange": "65–79 € / USD",
+      "keySpecs": [
+        "Tecnología oficial Apple Pencil sin emparejamiento",
+        "Carga directa por puerto USB-C (hasta 7 h de uso)",
+        "Cuerpo plano de aluminio anti-rodadura",
+        "Punta reemplazable resistente a caídas de 1,22 m"
+      ],
+      "pros": [
+        "No rueda en el pupitre ni se cae con facilidad",
+        "Funciona al instante con solo encender el interruptor físico",
+        "Más económico y robusto que el Apple Pencil oficial"
+      ],
+      "cons": [
+        "No se adhiere magnéticamente al lateral del iPad",
+        "Sin sensibilidad a la presión para ilustración artística avanzada"
+      ],
+      "analysis": "El Logitech Crayon USB-C fue diseñado en colaboración directa con Apple pensando específicamente en mochilas, pupitres pequeños y aulas compartidas. Su principal ventaja frente a lápices genéricos baratos radica en que utiliza el protocolo propietario de Apple: la latencia es prácticamente nula, el rechazo de palma funciona de forma nativa desde el primer segundo y no requiere emparejamiento Bluetooth, de modo que el alumno puede cambiar de iPad o prestar el lápiz sin configuraciones. El interruptor deslizante físico resulta mucho más fiable que los botones táctiles capacitivos de modelos económicos, que se apagan accidentalmente al apoyar los dedos. Con dos minutos de carga rápida USB-C recupera 30 minutos de escritura, suficiente para terminar un examen o clase completa. Además, su perfil plano y el capuchón integrado protegen el puerto frente al polvo de goma de borrar dentro del estuche.",
+      "queryES": "logitech crayon usb c ipad",
+      "queryUS": "logitech crayon usb c ipad"
+    },
+    {
+      "name": "Apple Pencil (USB-C)",
+      "badge": "Mejor Integración Magnética",
+      "bestFor": "Alumnos de Bachillerato con iPad 10 o iPad Air que buscan sujeción lateral",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "85–95 € / USD",
+      "keySpecs": [
+        "Fijación magnética en el lateral de iPad compatibles",
+        "Puntero flotante (hover) en modelos iPad Pro/Air M2",
+        "Puerto USB-C oculto bajo tapón deslizante",
+        "Acabado mate ligero de 20,5 gramos"
+      ],
+      "pros": [
+        "Se acopla magnéticamente al lateral del iPad 10, Air y Pro",
+        "Compatible con puntero flotante en iPad recientes",
+        "Puntas oficiales Apple muy fáciles de conseguir"
+      ],
+      "cons": [
+        "Entre 15 y 25 € más caro que el Logitech Crayon",
+        "Sin carga inalámbrica magnética ni sensibilidad a presión"
+      ],
+      "analysis": "El Apple Pencil con conector USB-C ocupa el punto intermedio dentro del catálogo de Apple y compite cara a cara con el Logitech Crayon. A nivel de escritura en apps como GoodNotes, Notability o Apple Notas, ambos ofrecen exactamente la misma precisión de trazo, inclinación y rechazo de palma. La diferencia real está en la ergonomía de transporte: el Apple Pencil USB-C se pega con imán al marco plano de los iPad 10, iPad Air y iPad mini, lo que ayuda a no dejarlo olvidado en clase si la funda deja ese lateral libre o tiene ranura específica. No obstante, su cuerpo cilíndrico casi liso rueda más fácilmente en mesas inclinadas y resiste peor los golpes secos contra suelo de baldosa que la carcasa de aluminio reforzado del Crayon.",
+      "queryES": "apple pencil usb c",
+      "queryUS": "apple pencil usb c"
+    },
+    {
+      "name": "ESR Geo Digital Pencil (con Find My)",
+      "badge": "Mejor Alternativa Económica",
+      "bestFor": "Familias que buscan bajo presupuesto y rastreo si el niño lo pierde",
+      "gradeLevel": "Primaria y Secundaria",
+      "priceRange": "28–38 € / USD",
+      "keySpecs": [
+        "Compatible con la red Buscar (Find My) de Apple",
+        "Carga rápida USB-C en 30 minutos (12 h autonomía)",
+        "Rechazo de palma y detección de inclinación",
+        "Incluye 3 puntas de repuesto en la caja"
+      ],
+      "pros": [
+        "Cuesta menos de la mitad que las opciones oficiales",
+        "Localización mediante la app Buscar si se extravía en el colegio",
+        "Se adhiere magnéticamente al lateral de iPad compatibles"
+      ],
+      "cons": [
+        "Construcción plástica menos resistente a golpes fuertes",
+        "Botón superior puede activarse por error en manos pequeñas"
+      ],
+      "analysis": "Si el colegio exige un stylus pero temes que tu hijo lo pierda durante el primer trimestre, el ESR Geo Digital Pencil aporta una solución muy inteligente por su precio ajustado. Su rasgo diferenciador es la integración nativa con la red Buscar de Apple, permitiendo ver la última ubicación o hacerlo pitar dentro de la mochila o del aula antes de comprarlo de nuevo. En escritura cotidiana responde con fluidez aceptable y rechazo de palma correcto en iPad desde 2018. Frente al Logitech Crayon USB-C pierde en robustez estructural ante caídas repetidas y en consistencia del trazo rápido en caligrafía muy pequeña, pero cumple sobradamente para subrayar PDF, resolver ejercicios matemáticos y hacer esquemas.",
+      "queryES": "esr geo digital pencil ipad",
+      "queryUS": "esr geo digital pencil ipad"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ergonomia-aula-logitech-crayon",
+      "heading": "Diseño plano anti-rodadura y resistencia a caídas en pupitres reales",
+      "level": 2,
+      "paragraphs": [
+        "Cualquiera que haya observado una clase de sexto de primaria o segundo de ESO sabe que los lápices digitales pasan más tiempo rodando por la mesa que dentro del estuche. La forma rectangular redondeada del Logitech Crayon USB-C (inspirada en los lápices de carpintero) resuelve ese problema de raíz: lo apoyas sobre el pupitre o el cuaderno y se queda exactamente donde lo dejaste.",
+        "Además, Logitech sometió este modelo a pruebas de caída desde 1,22 metros sobre hormigón, la altura estándar de un escritorio escolar. La carcasa de aluminio cepillado protege la electrónica interna mucho mejor que los plásticos huecos de stylus genéricos."
+      ],
+      "bullets": [
+        "Peso equilibrado de 20 gramos: no fatiga la mano en sesiones largas de dictado o exámenes.",
+        "Interruptor físico de encendido con LED verde/rojo/ámbar para ver la batería restante de un vistazo.",
+        "Apagado automático tras 30 minutos de inactividad para conservar batería entre clases."
+      ],
+      "callout": {
+        "label": "Detalle de mantenimiento",
+        "text": "La punta del Logitech Crayon es reemplazable girando o usando la herramienta de extracción estándar, aunque suele durar entre uno y dos cursos completos salvo que el alumno escriba sobre protectores de pantalla tipo Paperlike muy abrasivos."
+      }
+    },
+    {
+      "id": "compatibilidad-ipad-y-apps-escolares",
+      "heading": "Compatibilidad con modelos de iPad y aplicaciones educativas",
+      "level": 2,
+      "paragraphs": [
+        "Una duda habitual antes de comprar es si el Logitech Crayon USB-C funciona con el iPad concreto que pide el colegio. La respuesta es sencilla: es compatible con todos los iPad lanzados desde 2018 en adelante con iPadOS 12.2 o superior. Esto incluye iPad 6.ª a 10.ª generación, iPad Air desde 3.ª gen, iPad mini desde 5.ª gen y todos los iPad Pro con Face ID o chip M.",
+        "En aplicaciones escolares como GoodNotes 6, Notability, OneNote, GeoGebra, Classroom y los editores PDF integrados en iPadOS, el reconocimiento de escritura a mano (Escribir a mano / Scribble) funciona sin instalar software adicional."
+      ],
+      "bullets": [
+        "No requiere emparejamiento previo: basta pulsar el botón de encendido y tocar la pantalla.",
+        "Varios alumnos pueden usar el mismo Crayon en distintos iPad del aula sin desconectar dispositivos.",
+        "Incluye detección de inclinación para sombrear en plástica o resaltar textos en PDF."
+      ]
+    },
+    {
+      "id": "carga-usb-c-vs-lightning",
+      "heading": "Logitech Crayon USB-C frente a la versión antigua Lightning",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon siguen conviviendo dos generaciones del Logitech Crayon: la versión clásica con puerto Lightning (tapa naranja o gris) y la renovada con puerto USB-C y acabado plateado/gris espacial. Para cualquier compra actual conviene elegir directamente el modelo USB-C.",
+        "No solo unifica el cable de carga con los iPad modernos (iPad 10, Air, mini 6 y Pro) y con la mayoría de portátiles escolares, sino que incorpora el práctico interruptor deslizante en la parte superior que evita pulsaciones accidentales dentro del estuche."
+      ]
+    },
+    {
+      "id": "que-pierdes-respecto-apple-pencil",
+      "heading": "Qué pierdes (y qué no importa) frente al Apple Pencil de 2.ª gen o Pro",
+      "level": 2,
+      "paragraphs": [
+        "El Logitech Crayon USB-C prescinde de tres funciones presentes en los Apple Pencil de gama alta: sensibilidad a la presión, carga inalámbrica magnética y doble toque lateral para cambiar de herramienta. Para dibujo artístico profesional o bachillerato de artes plásticas donde se trabaje con Procreate, la falta de niveles de presión sí se nota.",
+        "Sin embargo, para tomar apuntes diarios, resolver ecuaciones, completar fichas interactivas y subrayar libros digitales, la sensibilidad a la presión es irrelevante e incluso incómoda para niños pequeños que aprietan demasiado la punta contra el cristal."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Antes de añadir el stylus al carrito, confirma el año exacto del iPad de tu hijo (Ajustes > General > Información > Nombre del modelo). Si es un iPad anterior a 2018 (como iPad 5.ª generación o iPad Air 2), ningún lápiz con tecnología Apple Pencil funcionará.",
+      "Complementa el Logitech Crayon con una funda para iPad que incluya presilla o compartimento cerrado para el lápiz, ya que al no tener imán lateral en el cuerpo, guardarlo en un hueco dedicado de la funda evitará extravíos en los cambios de aula."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Logitech Crayon USB-C tiene rechazo de palma?",
+      "answer": "Sí, cuenta con rechazo de palma nativo gracias a la tecnología oficial de Apple. El estudiante puede apoyar cómodamente el lateral de la mano y la muñeca sobre la pantalla del iPad mientras escribe apuntes o resuelve operaciones matemáticas sin generar trazos fantasma."
+    },
+    {
+      "question": "¿Sirve el Logitech Crayon USB-C para el iPad de 9.ª y 10.ª generación?",
+      "answer": "Funciona perfectamente en ambos modelos. En el iPad 10 incluso comparte exactamente el mismo cable cargador USB-C que la tablet, mientras que en el iPad 9 se carga con cualquier cable USB-C estándar aunque el iPad use conector Lightning."
+    },
+    {
+      "question": "¿Dónde se compran las puntas de repuesto del Logitech Crayon?",
+      "answer": "Están disponibles en Amazon bajo el nombre Logitech Crayon Replacement Tips y también en distribuidores educativos oficiales. Cada kit suele incluir varias puntas y una pequeña herramienta para retirar la punta desgastada en segundos."
+    },
+    {
+      "question": "¿Cuánto dura la batería del Logitech Crayon USB-C en una jornada escolar?",
+      "answer": "Ofrece hasta 7 horas de escritura activa continua. Como el alumno no escribe sin parar durante todas las clases, una carga completa al inicio de la semana suele cubrir entre tres y cinco días lectivos sin necesidad de llevar el cable al colegio."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

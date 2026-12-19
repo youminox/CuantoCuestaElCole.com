@@ -1,0 +1,159 @@
+{
+  "id": 34,
+  "slug": "diferencia-calculadora-cas-y-no-cas-bachillerato-ib",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Diferencia entre Calculadora CAS y No-CAS en Exámenes IB y PAU",
+  "metaDescription": "Qué es un Sistema Algebraico Computacional (CAS), por qué el Bachillerato Internacional lo prohíbe y cómo identificarlo en la caja antes de comprar.",
+  "primaryKeyword": "diferencia calculadora cas y no cas",
+  "secondaryKeywords": [
+    "diferencia calculadora cas y no cas espana",
+    "diferencia calculadora cas y no cas latinoamerica",
+    "guia diferencia calculadora padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre diferencia calculadora cas y no cas en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TI-Nspire CX II-T"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria superior, Bachillerato Nacional y Bachillerato Internacional (IB)",
+    "budgetTier": "Inversión de 110 € a 175 € (evitar compras erróneas)",
+    "compatibility": "Exámenes IB, PAU/EBAU, SAT, AP y pruebas universitarias",
+    "durability": "4 a 6 años de uso entre colegio y primeros cursos de ingeniería"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1060,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Una calculadora CAS (Sistema Algebraico Computacional) resuelve derivadas, integrales, factorizaciones y ecuaciones de forma simbólica con letras y variables, mientras que una No-CAS solo entrega resultados numéricos concretos. El Bachillerato Internacional (IB) y la PAU/EBAU prohíben terminantemente las calculadoras con CAS en sus exámenes oficiales.",
+  "sections": [
+    {
+      "id": "que-es-sistema-algebraico-computacional-cas",
+      "heading": "Qué significa CAS y qué hace distinto a nivel matemático",
+      "level": 2,
+      "paragraphs": [
+        "Las siglas CAS corresponden a Computer Algebra System (Sistema Algebraico Computacional). Cuando un alumno introduce en una calculadora convencional la expresión 'x^2 + 2x', el dispositivo pide un valor numérico para 'x' antes de calcular nada. En cambio, una calculadora CAS manipula los símbolos algebraicos exactamente igual que un estudiante sobre el papel.",
+        "Por ejemplo, si se le pide derivar 'sen(3x^2)', un modelo CAS responde literalmente '6x·cos(3x^2)', simplifica fracciones algebraicas con incógnitas, factoriza polinomios de grado alto y resuelve integrales indefinidas sin límites numéricos. Esa capacidad sustituye destrezas básicas de álgebra y cálculo que los tribunales evalúan directamente."
+      ],
+      "bullets": [
+        "Cálculo simbólico: opera con letras (x, y, a, b) sin asignarles números.",
+        "Derivación e integración indefinida: devuelve la fórmula exacta de la derivada o primitiva.",
+        "Factorización y expansión algebraica automática de expresiones complejas.",
+        "Resolución literal de ecuaciones con parámetros."
+      ]
+    },
+    {
+      "id": "por-que-ib-y-selectividad-prohiben-cas",
+      "heading": "Por qué el Bachillerato Internacional y los exámenes de acceso prohíben el CAS",
+      "level": 2,
+      "paragraphs": [
+        "La Organización del Bachillerato Internacional (IBO) actualiza cada curso su lista oficial de calculadoras permitidas para Matemáticas AA (Análisis y Enfoques) y Matemáticas AI (Aplicaciones e Interpretación). La regla es taxativa: cualquier dispositivo que incorpore un motor CAS nativo —como la TI-Nspire CX II-T CAS o la HP Prime en modo estándar— queda excluido.",
+        "Si un alumno se presenta el día del examen con una versión CAS, el supervisor tiene orden de retirarle la calculadora inmediatamente, dejándole sin herramienta gráfica para el Paper 2 o Paper 3. En España, además, las comisiones de la EBAU/PAU prohíben cualquier calculadora con capacidad gráfica o simbólica en la mayoría de comunidades, limitando el examen a científicas no programables."
+      ],
+      "callout": {
+        "label": "Regla de oro al comprar en Amazon",
+        "text": "Muchos padres compran la versión CAS pensando que 'tiene más funciones por casi el mismo precio'. Para el colegio e IB es un error costoso: el modelo válido en Europa y Latinoamérica es el TI-Nspire CX II-T (sin las siglas CAS en el frontal ni en la caja)."
+      }
+    },
+    {
+      "id": "comparativa-cas-vs-no-cas",
+      "heading": "Comparativa directa: calculadora gráfica No-CAS vs calculadora CAS",
+      "level": 2,
+      "paragraphs": [
+        "Para entender qué pierde y qué conserva un estudiante al elegir una calculadora No-CAS homologada, conviene comparar ambos tipos frente a problemas reales de Bachillerato."
+      ],
+      "table": {
+        "caption": "Diferencias prácticas de cálculo y homologación entre modelos No-CAS y CAS",
+        "headers": [
+          "Operación o criterio",
+          "Calculadora No-CAS (Ej. TI-Nspire CX II-T / fx-CG50)",
+          "Calculadora CAS (Ej. TI-Nspire CX II-T CAS)"
+        ],
+        "rows": [
+          [
+            "Integral definida entre 0 y 2",
+            "Sí (resultado numérico exacto o decimal)",
+            "Sí (resultado simbólico y numérico)"
+          ],
+          [
+            "Integral indefinida (con + C)",
+            "No disponible",
+            "Sí (devuelve expresión con x)"
+          ],
+          [
+            "Derivada en un punto concreto x = 3",
+            "Sí (pendiente numérica en el punto)",
+            "Sí (función derivada completa y punto)"
+          ],
+          [
+            "Permitida en Bachillerato Internacional (IB)",
+            "Sí, activando el Modo Examen",
+            "Prohibida en todas las asignaturas"
+          ],
+          [
+            "Permitida en exámenes SAT y ACT",
+            "Sí",
+            "SAT sí / ACT no"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-identificar-modelo-no-cas-en-la-caja",
+      "heading": "Cómo identificar en la caja o ficha de Amazon si un modelo es CAS o No-CAS",
+      "level": 2,
+      "paragraphs": [
+        "Los fabricantes utilizan nombres muy parecidos y carcasas casi idénticas, lo que provoca confusiones frecuentes al comprar por internet. La línea más delicada es la familia Texas Instruments TI-Nspire, donde la diferencia estética entre la versión permitida y la prohibida es mínima.",
+        "Antes de confirmar el pedido, revisa siempre tres elementos visuales en la fotografía del producto y en el título de la ficha técnica."
+      ],
+      "bullets": [
+        "Busca las siglas 'CAS' impresas en la esquina superior derecha de la carcasa o en la banda superior de la caja: si aparecen, NO sirve para el IB.",
+        "En Texas Instruments, el modelo homologado en España y Latinoamérica se llama 'TI-Nspire CX II-T' (carcasa azul y blanca) o 'TI-Nspire CX II' en EE. UU., sin la palabra CAS.",
+        "En Casio, la fx-CG50 y la fx-991SP CW son No-CAS de fábrica y no existen versiones CAS equivalentes con ese nombre.",
+        "En HP Prime G2, aunque incluye un 'Modo Examen' que desactiva el CAS, muchos colegios IB prefieren no complicarse y exigen explícitamente Casio fx-CG50 o TI-Nspire CX II-T no-CAS."
+      ]
+    },
+    {
+      "id": "cuando-si-conviene-una-calculadora-cas",
+      "heading": "Cuándo sí merece la pena comprar una calculadora CAS",
+      "level": 2,
+      "paragraphs": [
+        "Aunque no sirva para los exámenes del IB ni para la Selectividad española, una calculadora CAS resulta muy útil en la universidad —especialmente en grados de Ingeniería Mecánica, Eléctrica, Telecomunicaciones o Física— donde algunas asignaturas permiten herramientas de cálculo simbólico para agilizar sistemas complejos y transformadas.",
+        "Si tu hijo está terminando 4º de ESO o 1º de Bachillerato y aún tiene por delante dos años de colegio antes de la universidad, la compra inteligente es siempre una No-CAS homologada. Más adelante, en la carrera, suelen emplearse programas en ordenador como MATLAB, Python o WolframAlpha."
+      ],
+      "bullets": [
+        "Estudiantes de Bachillerato Internacional o colegios bilingües: comprar obligatoriamente No-CAS.",
+        "Estudiantes de 1º o 2º de Ingeniería que ya superaron los exámenes de acceso: pueden valorar CAS si su facultad lo autoriza.",
+        "Opositores y estudiantes de Bachillerato nacional en España: confirmar primero si su comunidad permite siquiera calculadoras gráficas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se puede desactivar el CAS con el Modo Examen para que la acepten en el IB?",
+      "answer": "En la TI-Nspire CX II-T CAS, aunque el sistema Press-to-Test permite marcar la casilla de desactivar funciones CAS, la normativa oficial del IB establece explícitamente que los modelos con hardware/software CAS nativo no están autorizados en la lista de calculadoras válidas. No te arriesgues a que el coordinador la rechace."
+    },
+    {
+      "question": "¿La Casio fx-CG50 tiene CAS?",
+      "answer": "No. La Casio fx-CG50 es una calculadora gráfica a color No-CAS aprobada oficialmente por el Bachillerato Internacional. Calcula integrales definidas, derivadas numéricas, matrices y gráficas en 3D, pero no realiza álgebra simbólica con variables."
+    },
+    {
+      "question": "¿Qué diferencia hay entre la TI-Nspire CX II y la TI-Nspire CX II-T?",
+      "answer": "Ambas son No-CAS y equivalentes en potencia. La terminación '-T' identifica la versión comercializada en Europa (incluida España) con menú multilingüe en español y ciertas mejoras de firmware exigidas en exámenes europeos, mientras que la versión sin '-T' es la habitual en Estados Unidos y parte de Latinoamérica."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

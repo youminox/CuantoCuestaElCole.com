@@ -1,0 +1,228 @@
+{
+  "id": 308,
+  "slug": "lenovo-chromebook-vs-asus-chromebook-escolar",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Lenovo Chromebook vs Asus Chromebook Escolar: Duelo BYOD",
+  "metaDescription": "Enfrentamos los dos Chromebooks escolares más vendidos en Amazon en resistencia a golpes, teclado, autonomía y soporte de actualizaciones.",
+  "primaryKeyword": "lenovo chromebook vs asus chromebook",
+  "secondaryKeywords": [
+    "lenovo chromebook vs asus chromebook espana",
+    "lenovo chromebook vs asus chromebook latinoamerica",
+    "comparativa lenovo chromebook asus amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en analizar y comparar Lenovo IdeaPad Slim 3 Chromebook, Asus Chromebook CR1100 en Amazon.",
+  "amazonBrandsModels": [
+    "Lenovo IdeaPad Slim 3 Chromebook",
+    "Asus Chromebook CR1100"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Económico a Gama media (220–350 € / USD)",
+    "compatibility": "Google Workspace for Education, Classroom y BYOD",
+    "durability": "4 a 6 cursos escolares con actualizaciones ChromeOS"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-13",
+  "publishedAt": "2027-04-13",
+  "updatedAt": "2027-04-13",
+  "readTime": "8 min de lectura",
+  "wordCount": 1538,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Lenovo IdeaPad Slim 3 Chromebook gana para estudiantes de Secundaria y Bachillerato que priorizan pantalla amplia de 14 pulgadas Full HD, ligereza y comodidad para redactar trabajos largos en casa y en clase. El Asus Chromebook CR1100 es el claro vencedor para Primaria alta y primeros años de Secundaria en programas BYOD de mochila diaria gracias a su chasis reforzado con parachoques de goma, certificación militar contra caídas y teclado resistente a derrames.",
+  "comparisonTable": {
+    "caption": "Comparativa BYOD: Lenovo IdeaPad Slim 3 Chromebook vs Asus Chromebook CR1100",
+    "headers": [
+      "Especificación",
+      "Lenovo IdeaPad Slim 3 Chromebook",
+      "Asus Chromebook CR1100"
+    ],
+    "rows": [
+      [
+        "Tamaño y resolución de pantalla",
+        "14 pulgadas Full HD (1920x1080) IPS",
+        "11,6 pulgadas HD (1366x768) antirreflejo"
+      ],
+      [
+        "Resistencia física",
+        "Chasis delgado estándar de uso cuidadoso",
+        "Bordes de goma, estándar MIL-STD-810H y teclado antiderrames"
+      ],
+      [
+        "Peso aproximado",
+        "1,3 kg",
+        "1,32 kg"
+      ],
+      [
+        "Puertos útiles escolares",
+        "USB-C, USB-A, lector microSD y jack audio",
+        "2x USB-C, 2x USB-A, microSD y pestaña de privacidad cámara"
+      ],
+      [
+        "Perfil de alumno ideal",
+        "Secundaria alta / Bachillerato (más pantalla)",
+        "Primaria alta / 1º–2º ESO (máxima resistencia)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Lenovo IdeaPad Slim 3 Chromebook",
+      "badge": "Mejor Pantalla y Comodidad para Redactar",
+      "bestFor": "Estudiantes de Secundaria y Bachillerato que trabajan varias horas en documentos y presentaciones",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "240–330 € / USD",
+      "keySpecs": [
+        "Pantalla de 14 pulgadas Full HD IPS antirreflejo con buena nitidez",
+        "Procesador MediaTek Kompanio 520 con 8 GB de RAM en versiones recomendadas",
+        "Almacenamiento eMMC de 64 GB o 128 GB ampliable por microSD",
+        "Autonomía real de 10 a 12 horas de jornada escolar con carga USB-C"
+      ],
+      "pros": [
+        "Pantalla Full HD de 14 pulgadas mucho más descansada para leer textos largos",
+        "Muy silencioso (sin ventilador) y ligero para transportar entre aulas",
+        "Teclado cómodo con buen recorrido para ensayos y trabajos de historia"
+      ],
+      "cons": [
+        "Carcasa sin refuerzos de goma frente a caídas accidentales de pupitre",
+        "Hay que vigilar en Amazon no elegir por error la variante básica de 4 GB de RAM"
+      ],
+      "analysis": "El Lenovo IdeaPad Slim 3 Chromebook representa el salto lógico cuando un estudiante deja atrás las fichas sencillas y empieza a redactar ensayos en Google Docs, investigar con diez pestañas abiertas y preparar exposiciones en Canva. Su panel de 14 pulgadas Full HD ofrece un área de trabajo muchísimo más amplia que los equipos compactos de 11,6 pulgadas, permitiendo colocar dos documentos en paralelo sin forzar la vista ni hacer zoom constante. Equipado con el procesador MediaTek Kompanio 520 y sin ventiladores ruidosos, mantiene una batería capaz de aguantar toda la jornada lectiva más la tarde de estudio en casa. Su diseño estilizado lo hace parecer un portátil tradicional atractivo para adolescentes, aunque esa delgadez exige usar siempre una funda acolchada dentro de la mochila para proteger las esquinas.",
+      "queryES": "Lenovo IdeaPad Slim 3 Chromebook 14",
+      "queryUS": "Lenovo IdeaPad Slim 3 Chromebook 14 inch"
+    },
+    {
+      "name": "Asus Chromebook CR1100",
+      "badge": "Mejor Resistencia a Golpes y Mochila Diaria",
+      "bestFor": "Alumnos de Primaria y primeros cursos de Secundaria en colegios BYOD con transporte escolar",
+      "gradeLevel": "Primaria alta y 1º–2º Secundaria / ESO",
+      "priceRange": "210–290 € / USD",
+      "keySpecs": [
+        "Chasis rugerizado con parachoques de goma en las 4 esquinas (MIL-STD-810H)",
+        "Teclado resistente a salpicaduras de hasta 330 ml de agua",
+        "Pantalla compacta de 11,6 pulgadas mate antirreflejo con bisagra de 180°",
+        "Diseño modular de fácil reparación (batería, teclado y puertos accesibles)"
+      ],
+      "pros": [
+        "Soporta caídas desde la altura de un pupitre escolar sin romperse",
+        "Base con agarre texturizado antideslizante que evita resbalones en manos pequeñas",
+        "Doble puerto USB-C y doble USB-A para conectar cualquier accesorio sin adaptadores"
+      ],
+      "cons": [
+        "Resolución HD en 11,6 pulgadas menos nítida para leer PDF extensos",
+        "Estética robusta tipo escolar menos atractiva para alumnos de Bachillerato"
+      ],
+      "analysis": "El Asus Chromebook CR1100 fue diseñado específicamente para sobrevivir al entorno escolar real: mochilas lanzadas al suelo en el patio, botellas mal cerradas cerca del pupitre y traslados diarios en autobús. Toda su estructura exterior está rodeada por un borde de goma amortiguador que absorbe impactos, mientras que su teclado sellado soporta derrames accidentales de agua o zumo sin freír la placa base. Además, incorpora teclas con retención mecánica para que los niños no puedan arrancarlas fácilmente y una bisagra de 180 grados que permite abrirlo plano sobre la mesa al trabajar en grupo. Aunque su pantalla de 11,6 pulgadas y resolución HD es más modesta que la del Lenovo, resulta más que suficiente para Google Classroom, plataformas de lectura, cuestionarios y programación por bloques.",
+      "queryES": "Asus Chromebook CR1100 escolar",
+      "queryUS": "Asus Chromebook CR1100 laptop"
+    }
+  ],
+  "sections": [
+    {
+      "id": "pantalla-14-fhd-vs-11-6-hd-en-jornadas-largas",
+      "heading": "Pantalla de 14 pulgadas Full HD frente a 11,6 pulgadas compacta",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia visual entre ambos modelos es inmediata al abrir una plataforma educativa con barra lateral, documento principal y chat de clase. En el Lenovo IdeaPad Slim 3 de 14 pulgadas Full HD cabe mucha más información nítida en pantalla sin necesidad de desplazarse arriba y abajo cada dos líneas.",
+        "Por el contrario, la pantalla de 11,6 pulgadas del Asus CR1100 obliga a trabajar a ventana completa y tiene menos densidad de píxeles. A cambio, ocupa mucho menos espacio en pupitres pequeños de primaria y cabe en mochilas infantiles compactas sin sobresalir."
+      ],
+      "bullets": [
+        "Si el estudiante pasa más de tres horas diarias leyendo textos largos: gana Lenovo por descanso visual.",
+        "Si el equipo viaja en una mochila apretada con libros de texto grandes: el tamaño compacto de Asus sufre menos presión."
+      ]
+    },
+    {
+      "id": "resistencia-a-caidas-derrames-y-teclado-escolar",
+      "heading": "Supervivencia en el aula: golpes, derrames y bisagras",
+      "level": 2,
+      "paragraphs": [
+        "En colegios con modelo BYOD (Bring Your Own Device), la causa más frecuente de gasto imprevisto no es la obsolescencia técnica, sino una esquina golpeada contra el suelo o un teclado estropeado por humedad. Aquí el Asus Chromebook CR1100 juega en otra liga al estar certificado bajo pruebas militares de caída desde más de un metro.",
+        "El Lenovo IdeaPad Slim 3 ofrece una construcción sólida para su rango de precio, pero responde a un diseño doméstico tradicional. Si lo eliges para un alumno menor de trece años, es prácticamente obligatorio acompañarlo de una funda semirrígida tipo EVA."
+      ],
+      "callout": {
+        "label": "Detalle práctico de reparación",
+        "text": "El Asus CR1100 utiliza tornillería cautiva y módulos internos pensados para los departamentos técnicos de los colegios, permitiendo cambiar el teclado o la batería en pocos minutos si hiciera falta."
+      }
+    },
+    {
+      "id": "memoria-ram-y-politica-de-actualizaciones-aue",
+      "heading": "Memoria RAM recomendada y fecha de caducidad de ChromeOS (AUE)",
+      "level": 2,
+      "paragraphs": [
+        "Tanto Lenovo como Asus comercializan varias configuraciones bajo nombres parecidos en Amazon. Un error habitual al buscar el precio más bajo es adquirir un modelo antiguo con solo 4 GB de RAM o cuya fecha de fin de actualizaciones automáticas (AUE) esté cerca.",
+        "Para que el Chromebook rinda fluido en videollamadas de tutoría y con diez pestañas abiertas durante cuatro o cinco años, conviene buscar configuraciones con 8 GB de RAM cuando estén en oferta, y verificar que el modelo sea generación reciente con soporte de actualizaciones garantizado hasta más allá de 2030."
+      ],
+      "table": {
+        "caption": "Guía rápida de configuración mínima antes de comprar en Amazon",
+        "headers": [
+          "Componente",
+          "Mínimo aceptable (Primaria)",
+          "Recomendado (Secundaria / Bachillerato)"
+        ],
+        "rows": [
+          [
+            "Memoria RAM",
+            "4 GB (uso básico Classroom)",
+            "8 GB (multitarea fluida)"
+          ],
+          [
+            "Almacenamiento",
+            "64 GB eMMC",
+            "64 GB o 128 GB + microSD"
+          ],
+          [
+            "Resolución de panel",
+            "HD 1366x768 antirreflejo",
+            "Full HD 1920x1080 IPS"
+          ],
+          [
+            "Teclado idioma",
+            "QWERTY Español (con Ñ) si compras en España/Latam",
+            "QWERTY Español (verificar en ficha)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "teclado-espanol-y-atencion-al-comprar-en-amazon",
+      "heading": "Cuidado con el idioma del teclado al pedir en Amazon",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon España y Amazon Estados Unidos conviven vendedores que ofrecen Chromebooks con teclado QWERTY español (con tecla Ñ física) junto a ofertas importadas con teclado QWERTY inglés estadounidense (US) o alemán (QWERTZ).",
+        "Aunque ChromeOS permite configurar el teclado en español por software, para un niño que está aprendiendo mecanografía o redactando trabajos de Lengua es mucho más cómodo contar con la tecla Ñ y los signos de puntuación impresos en el lugar correcto desde el primer día."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "La elección entre el Lenovo IdeaPad Slim 3 Chromebook y el Asus Chromebook CR1100 se resume en edad y cuidado del alumno. Si el estudiante está entre 4º de Primaria y 2º de ESO y el equipo va a entrar y salir de la mochila en patio y autobús, la armadura de goma del Asus CR1100 te ahorrará sustos y reparaciones.",
+      "Si el estudiante ya cursa 3º de ESO, Bachillerato o tiene buen cuidado con sus dispositivos, la pantalla Full HD de 14 pulgadas del Lenovo IdeaPad Slim 3 marca una diferencia enorme en comodidad de lectura y escritura. En ambos casos, comprueba en la ficha del producto la presencia de la tecla Ñ si la necesitas y confirma los requisitos de memoria RAM que pida el departamento TIC del colegio."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirven estos Chromebooks si el colegio usa Microsoft Word y PowerPoint?",
+      "answer": "Sí, pero con matices: en ChromeOS no se instala la versión completa de escritorio de Office, sino que se trabaja mediante Office en la web (Microsoft 365 online) desde el navegador Chrome. Para el 95 % de tareas escolares en secundaria funciona bien, aunque si el centro exige macros avanzadas de Excel necesitarás un portátil Windows."
+    },
+    {
+      "question": "¿Cuál tiene mejor batería para aguantar todo el día sin llevar el cargador al colegio?",
+      "answer": "Ambos superan sin problemas las nueve o diez horas reales de clase con brillo medio en aula. El Lenovo con procesador MediaTek Kompanio suele estirar ligeramente más la autonomía en reposo, y ambos cargan por puerto USB-C universal."
+    },
+    {
+      "question": "¿Se puede usar un Chromebook sin conexión a internet en casa o de viaje?",
+      "answer": "Sí, activando el modo sin conexión en Google Drive y Google Docs puedes redactar documentos, editar presentaciones y abrir archivos PDF guardados localmente; al volver a tener Wi-Fi se sincronizan automáticamente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

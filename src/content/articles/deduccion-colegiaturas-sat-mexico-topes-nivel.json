@@ -1,0 +1,154 @@
+{
+  "id": 186,
+  "slug": "deduccion-colegiaturas-sat-mexico-topes-nivel",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Deducción de Colegiaturas en el SAT México: Topes Anuales por Nivel",
+  "metaDescription": "Montos máximos deducibles vigentes ante el SAT para preescolar, primaria, secundaria y preparatoria, y requisitos exactos de facturación CFDI.",
+  "primaryKeyword": "deduccion colegiaturas sat mexico",
+  "secondaryKeywords": [
+    "deduccion colegiaturas sat mexico espana",
+    "deduccion colegiaturas sat mexico latinoamerica",
+    "guia deduccion colegiaturas mexico padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre deduccion colegiaturas sat mexico en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Finocam Agenda"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Preescolar, Primaria, Secundaria y Preparatoria",
+    "budgetTier": "Beneficio fiscal México",
+    "compatibility": "SAT México / CFDI 4.0",
+    "durability": "Declaración Anual vigente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-14",
+  "publishedAt": "2027-02-14",
+  "updatedAt": "2027-02-14",
+  "readTime": "5 min de lectura",
+  "wordCount": 1042,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En México, el SAT permite deducir colegiaturas en la Declaración Anual como estímulo fiscal (fuera de la bolsa general de deducciones personales) con topes anuales por alumno: $14,200 MXN en preescolar, $12,900 MXN en primaria, $19,900 MXN en secundaria, $17,100 MXN en profesional técnico y $24,500 MXN en bachillerato o preparatoria. Es obligatorio pagar por medios bancarizados (nunca efectivo) y exigir CFDI 4.0 con complemento educativo.",
+  "sections": [
+    {
+      "id": "topes-anuales-deducibles-sat",
+      "heading": "Topes máximos anuales deducibles ante el SAT por nivel educativo",
+      "level": 2,
+      "paragraphs": [
+        "El estímulo fiscal por servicios educativos permite a las personas físicas disminuir de su base gravable anual lo pagado en colegiaturas propias, de su cónyuge, concubino o hijos (siempre que estos no perciban ingresos propios superiores a una UMA anual). Aunque los montos llevan años sin actualizarse frente a la inflación de las escuelas privadas, aprovecharlos íntegramente reduce de forma tangible el ISR a pagar o aumenta el saldo a favor en abril.",
+        "Un punto muy favorable para las familias es que este límite aplica por cada hijo inscrito. Si tienes dos hijos en primaria, puedes deducir hasta $12,900 MXN por cada uno ($25,800 MXN en total), y además este beneficio no compite ni consume el tope global de deducciones personales del 15% de los ingresos o cinco UMAs."
+      ],
+      "table": {
+        "caption": "Límites anuales vigentes de deducción de colegiaturas por alumno (SAT México)",
+        "headers": [
+          "Nivel educativo",
+          "Tope anual deducible (MXN)",
+          "Equivalencia mensual aprox. (10 meses)",
+          "Aplica en universidad"
+        ],
+        "rows": [
+          [
+            "Preescolar",
+            "$14,200 MXN",
+            "$1,420 MXN",
+            "No"
+          ],
+          [
+            "Primaria",
+            "$12,900 MXN",
+            "$1,290 MXN",
+            "No"
+          ],
+          [
+            "Secundaria",
+            "$19,900 MXN",
+            "$1,990 MXN",
+            "No"
+          ],
+          [
+            "Profesional técnico",
+            "$17,100 MXN",
+            "$1,710 MXN",
+            "No"
+          ],
+          [
+            "Bachillerato o equivalente (Preparatoria)",
+            "$24,500 MXN",
+            "$2,450 MXN",
+            "No"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-conceptos-entran-y-cuales-no",
+      "heading": "Colegiatura sí, inscripción y uniformes no: qué cubre exactamente el estímulo",
+      "level": 2,
+      "paragraphs": [
+        "Uno de los errores más frecuentes al revisar el visor de deducciones del SAT es descubrir que ciertas facturas emitidas por el colegio aparecen rechazadas. La ley únicamente permite deducir los pagos destinados estrictamente a cubrir los servicios de enseñanza correspondientes a la colegiatura mensual.",
+        "Quedan excluidos de forma expresa las cuotas de inscripción o reinscripción, los exámenes extraordinarios, los libros, uniformes, actividades extracurriculares vespertinas, cuotas de padres de familia y el transporte escolar (salvo cuando el transporte escolar sea obligatorio para todos los alumnos del plantel y venga desglosado aparte dentro de las deducciones personales generales, no como colegiatura)."
+      ],
+      "bullets": [
+        "Deducible: mensualidades ordinarias de enseñanza en instituciones privadas con RVOE oficial.",
+        "No deducible: inscripciones, reinscripciones, seguros escolares, uniformes, papelería o excursiones.",
+        "Si un mismo niño cambia de nivel en el año (por ejemplo, pasa de primaria a secundaria en agosto), el límite aplicable en ese ejercicio fiscal será el del nivel de mayor monto ($19,900 MXN)."
+      ]
+    },
+    {
+      "id": "requisitos-cfdi-40-y-forma-de-pago",
+      "heading": "Requisitos obligatorios de factura CFDI 4.0 y métodos de pago válidos",
+      "level": 2,
+      "paragraphs": [
+        "Para que el sistema del SAT precargue automáticamente las facturas en tu declaración anual de abril, el pago debe realizarse exclusivamente mediante transferencia electrónica, cheque nominativo del contribuyente, tarjeta de débito, tarjeta de crédito o monedero electrónico autorizado. Un solo pago en efectivo en la caja del colegio invalida la deducción de ese recibo.",
+        "Además, el colegio debe emitir el Comprobante Fiscal Digital por Internet (CFDI 4.0) incorporando el Complemento de Instituciones Educativas Privadas (IEDU), donde figuren sin errores el nombre completo del alumno, su CURP, el nivel escolar que cursa y el RVOE del plantel."
+      ],
+      "callout": {
+        "label": "Revisa el Uso de CFDI",
+        "text": "Solicita al departamento de cobranza del colegio que emita cada factura con Uso de CFDI 'D10 - Pagos por servicios educativos (colegiaturas)' y verifique que tu RFC, código postal y régimen fiscal coincidan letra por letra con tu Constancia de Situación Fiscal."
+      }
+    },
+    {
+      "id": "consejos-practicos-padres-optimizar",
+      "heading": "Estrategias legales cuando ambos padres declaran impuestos",
+      "level": 2,
+      "paragraphs": [
+        "Como el límite anual se calcula por hijo y no por padre, no es posible duplicar la deducción de un mismo hijo dividiendo seis meses a nombre de la madre y seis a nombre del padre: la suma total por ese alumno no puede rebasar el tope del nivel. Sin embargo, cuando una familia tiene dos o más hijos, resulta inteligente asignar las facturas de cada hijo al progenitor que tenga mayor tasa de ISR.",
+        "Lleva una carpeta digital ordenada mes a mes —o un registro claro en tu agenda financiera anual— comprobando en el portal del SAT cada trimestre que los XML emitidos por la escuela no presenten errores de clave de producto o forma de pago. Corregir una factura mal timbrada en octubre es rápido; pedirle al colegio que refacture en abril del año siguiente suele ser un dolor de cabeza."
+      ]
+    },
+    {
+      "id": "escuelas-extranjero-y-becas",
+      "heading": "Qué ocurre con becas parciales y colegios bilingües sin RVOE",
+      "level": 2,
+      "paragraphs": [
+        "Si el alumno cuenta con una beca parcial del 30% o 50%, únicamente podrás deducir la cantidad efectivamente pagada de tu bolsillo y reflejada en el CFDI, nunca el importe bruto antes del descuento. En el caso de colegiaturas pagadas en el extranjero o en academias de idiomas sin validez oficial de estudios ante la SEP o autoridad educativa estatal (RVOE), el SAT no permite su deducción.",
+        "Antes de inscribir a tus hijos en un colegio privado nuevo o bilingüe, confirma que su clave de centro de trabajo y RVOE estén activos y aparezcan registrados en el complemento educativo de sus recibos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La deducción de colegiaturas se suma al límite del 15% de deducciones personales?",
+      "answer": "No. Al tratarse de un estímulo fiscal establecido por decreto presidencial y no de una deducción personal tradicional del artículo 151, el importe de las colegiaturas no consume el tope global de cinco UMAs anuales o el 15% de tus ingresos."
+    },
+    {
+      "question": "¿Puedo deducir las colegiaturas de la universidad de mis hijos ante el SAT?",
+      "answer": "No. El estímulo fiscal abarca únicamente desde preescolar hasta nivel medio superior (bachillerato, preparatoria o profesional técnico equivalente). Las licenciaturas y posgrados quedan fuera del beneficio."
+    },
+    {
+      "question": "¿Qué pasa si pagué la colegiatura anual por adelantado en un solo mes?",
+      "answer": "Puedes deducir el pago realizado durante ese ejercicio fiscal hasta alcanzar el tope anual del nivel escolar correspondiente, siempre que el pago se haya hecho por vía electrónica o tarjeta y cuente con su CFDI D10 correcto."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

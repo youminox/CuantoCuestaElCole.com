@@ -1,0 +1,159 @@
+{
+  "id": 158,
+  "slug": "deducciones-gastos-escolares-irpf-espana-comunidades",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Deducciones por Gastos Escolares en el IRPF en España por CCAA",
+  "metaDescription": "Qué gastos de escolaridad, uniformes, libros de texto e idiomas puedes desgravar en la declaración de la renta según tu comunidad autónoma.",
+  "primaryKeyword": "deducciones gastos escolares irpf espana",
+  "secondaryKeywords": [
+    "deducciones gastos escolares irpf espana espana",
+    "deducciones gastos escolares irpf espana latinoamerica",
+    "guia deducciones gastos escolares padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre deducciones gastos escolares irpf espana en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Oxford Pocket Diccionario"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria, ESO y Bachillerato (familias en España)",
+    "budgetTier": "Ahorro fiscal autonómico (hasta 400–900 € según CCAA)",
+    "compatibility": "Declaración de la Renta (IRPF tramo autonómico)",
+    "durability": "Revisión anual antes de la campaña de Renta"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-01",
+  "publishedAt": "2027-02-01",
+  "updatedAt": "2027-02-01",
+  "readTime": "6 min de lectura",
+  "wordCount": 1078,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En España, la deducción por gastos escolares (libros de texto, vestuario de uso exclusivo escolar, idiomas y escolaridad privada) no es estatal sino autonómica: depende de la comunidad autónoma donde tengas tu residencia fiscal. Comunidades como Madrid, Comunidad Valenciana, Cataluña (con límites específicos), Aragón, Baleares, Castilla-La Mancha, Extremadura, Murcia o Canarias aplican distintos porcentajes, límites de renta y requisitos de factura nominativa.",
+  "sections": [
+    {
+      "id": "como-funcionan-deducciones-autonomicas-irpf",
+      "heading": "Por qué no aparece el gasto escolar en el borrador automático de Hacienda",
+      "level": 2,
+      "paragraphs": [
+        "Cada primavera, miles de familias en España confirman el borrador de la Renta sin incluir los gastos de libros de texto, idiomas o uniforme escolar porque no aparecen precargados. Al tratarse de deducciones del tramo autonómico del IRPF, la Agencia Tributaria no cruza automáticamente las facturas de librerías, academias o tiendas de uniformes.",
+        "Para aprovecharlas hay que conservar todas las facturas (no simples tickets de caja sin NIF) y comprobar los requisitos exactos de tu comunidad autónoma en el ejercicio fiscal correspondiente, ya que casi todas fijan topes máximos de base liquidable familiar y edades concretas de los hijos."
+      ],
+      "bullets": [
+        "Exige siempre factura completa a nombre de uno de los progenitores (con NIF, concepto detallado y fecha).",
+        "Guarda justificantes de pago bancario o tarjeta: varias haciendas autonómicas exigen que el pago no sea en efectivo para validar la deducción."
+      ],
+      "callout": {
+        "label": "Aviso fiscal práctico",
+        "text": "Los topes de renta, porcentajes y listas de conceptos deducibles cambian con frecuencia en los presupuestos anuales de cada comunidad; verifica siempre el manual práctico vigente de la AEAT de tu campaña."
+      }
+    },
+    {
+      "id": "mapa-deducciones-principales-ccaa",
+      "heading": "Qué gastos escolares se deducen en las principales comunidades autónomas",
+      "level": 2,
+      "paragraphs": [
+        "Mientras unas regiones permiten desgravar cuotas de escolaridad privada y vestuario escolar, otras se centran exclusivamente en libros de texto y material o en guardería (primer ciclo de Educación Infantil 0–3 años). Esta tabla resume los criterios habituales en varias comunidades representativas."
+      ],
+      "table": {
+        "caption": "Resumen orientativo de conceptos deducibles por comunidad autónoma (sujeto a límites de renta)",
+        "headers": [
+          "Comunidad Autónoma",
+          "Conceptos principales deducibles",
+          "Particularidades frecuentes"
+        ],
+        "rows": [
+          [
+            "Comunidad de Madrid",
+            "Escolaridad (15 %), idiomas (15 %), vestuario escolar (5 %)",
+            "Límite conjunto por hijo (hasta 400–900 €/1.000 € según caso); no incluye libros de texto"
+          ],
+          [
+            "Comunidad Valenciana",
+            "Material escolar (libros y papelería)",
+            "Importe fijo por hijo en enseñanza obligatoria; sujeto a situación laboral y tope de renta"
+          ],
+          [
+            "Aragón",
+            "Libros de texto y material escolar",
+            "Porcentajes/límites según base imponible y número de hijos"
+          ],
+          [
+            "Castilla-La Mancha",
+            "Libros de texto e idiomas extraescolares",
+            "Deducción del 100 % en libros (con topes) y 15 % en idiomas bajo límites de renta"
+          ],
+          [
+            "Illes Balears",
+            "Libros de texto y estudios de idiomas",
+            "Cobertura por hijo en etapas obligatorias y Bachillerato con tope de renta"
+          ],
+          [
+            "Canarias / Murcia / Extremadura",
+            "Gastos de estudios, material escolar o guardería",
+            "Requisitos específicos por etapa educativa y límites de base liquidable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "uniformes-idiomas-y-libros-que-entra-y-que-no",
+      "heading": "Uniformes, idiomas y material: qué entra exactamente y qué queda fuera",
+      "level": 2,
+      "paragraphs": [
+        "Incluso dentro de las comunidades más generosas como Madrid, conviene distinguir muy bien qué acepta una inspección tributaria. En vestuario escolar, por ejemplo, solo entra la ropa exigida por el centro educativo con logotipo o código específico del colegio (pantalón, falda, polo, chándal oficial); nunca entran zapatillas deportivas genéricas de calle ni abrigos sin distintivo.",
+        "En el apartado de idiomas, suelen ser deducibles las clases extraescolares de inglés, francés o alemán en academias o escuelas oficiales, así como el material didáctico específico (como un diccionario Oxford Pocket o libros de preparación Cambridge si van facturados como material de idioma donde proceda), pero casi nunca entran campamentos de verano recreativos ni estancias en el extranjero por ocio."
+      ],
+      "bullets": [
+        "Comedor escolar y ruta de autobús: salvo excepciones muy concretas vinculadas a conciliación en Infantil 0–3 años, no suelen ser deducibles en el IRPF autonómico.",
+        "Portátiles o tablets (BYOD): rara vez entran como 'material escolar' salvo en deducciones específicas de adquisición de equipamiento informático cuando estén vigentes."
+      ]
+    },
+    {
+      "id": "guarderia-0-3-anos-estatal-y-retribucion-flexible",
+      "heading": "Deducción estatal por guardería (0–3 años) y cheque escolar en nómina",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de las deducciones autonómicas, existe la deducción estatal por maternidad ampliada por gastos de custodia en guarderías o centros de educación infantil autorizados (hasta 1.000 € anuales adicionales para madres trabajadoras con hijos menores de 3 años), que sí comunica directamente el centro autorizado mediante el modelo 233.",
+        "Por otro lado, muchas empresas permiten pagar la guardería (0–3 años) mediante retribución flexible o 'ticket guardería', exento de IRPF sin límite autonómico, lo que supone un ahorro fiscal directo en la nómina mensual."
+      ]
+    },
+    {
+      "id": "como-organizar-facturas-durante-el-curso",
+      "heading": "Sistema sencillo para no perder ni una factura de septiembre a junio",
+      "level": 2,
+      "paragraphs": [
+        "El mayor enemigo del ahorro fiscal escolar es llegar a abril sin encontrar los papeles de septiembre. Crea una carpeta digital en Google Drive o en el móvil llamada 'Renta Escolar [Año]' y haz una foto o guarda el PDF de cada factura el mismo día que compras los libros en Amazon, en la librería del barrio o en la tienda de uniformes.",
+        "En Amazon España, recuerda configurar tu perfil de compras con tu NIF/DNI antes de pedir libros de texto o diccionarios para poder descargar la factura fiscal completa desde 'Mis pedidos', ya que el albarán simple no sirve ante Hacienda."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve el ticket de compra de la librería para deducir libros de texto en el IRPF?",
+      "answer": "No. La Agencia Tributaria y las haciendas autonómicas exigen factura completa donde figure el NIF del comercio, el nombre y NIF del padre o madre contribuyente, la fecha y el desglose claro de los libros o material escolar adquirido."
+    },
+    {
+      "question": "¿Puedo deducir la escolaridad si mi hijo va a un colegio concertado o privado?",
+      "answer": "Depende de tu comunidad autónoma. En la Comunidad de Madrid, por ejemplo, sí es deducible un porcentaje de las cuotas de escolaridad privada obligatoria (no el comedor ni actividades lúdicas), siempre por debajo de ciertos límites de renta familiar."
+    },
+    {
+      "question": "¿Qué pasa si pago los libros de texto en Amazon España?",
+      "answer": "Puedes descargar la factura oficial en PDF desde tu cuenta de Amazon en 'Mis pedidos > Factura'. Asegúrate de haber introducido tu DNI/NIF en la dirección de facturación antes de tramitar el pedido para que aparezca impreso en el documento."
+    },
+    {
+      "question": "¿Cómo se reparte la deducción por gastos escolares si los padres hacen declaración individual?",
+      "answer": "Por regla general, cuando los hijos conviven con ambos progenitores y presentan declaraciones individuales, las deducciones autonómicas se prorratean por mitades iguales entre ambos, siempre que cada uno cumpla el límite individual de base imponible."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

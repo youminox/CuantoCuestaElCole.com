@@ -1,0 +1,290 @@
+{
+  "id": 258,
+  "slug": "mejores-portatiles-asus-estudiantes-vivobook-chromebook",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Mejores Portátiles Asus para Estudiantes (Vivobook y Chromebook)",
+  "metaDescription": "Comparamos las series escolares de Asus en Amazon: Chromebook CR1100 rugerizado, Vivobook Go 15 y Zenbook 14 para bachillerato.",
+  "primaryKeyword": "portatiles asus estudiantes",
+  "secondaryKeywords": [
+    "portatiles asus estudiantes espana",
+    "portatiles asus estudiantes latinoamerica",
+    "comparativa portatiles asus estudiantes amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en analizar y comparar Asus Chromebook CR1100, Asus Vivobook Go 15, Asus Zenbook 14 en Amazon.",
+  "amazonBrandsModels": [
+    "Asus Chromebook CR1100",
+    "Asus Vivobook Go 15",
+    "Asus Zenbook 14"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Económico a Gama alta",
+    "compatibility": "Amazon.es y Amazon.com / ChromeOS y Windows 11",
+    "durability": "4 a 6 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-20",
+  "publishedAt": "2027-03-20",
+  "updatedAt": "2027-03-20",
+  "readTime": "10 min de lectura",
+  "wordCount": 1907,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Dentro de los portátiles Asus para estudiantes, el Chromebook CR1100 (o su sucesor CR11) es el mejor equipo rugerizado para primaria y primeros años de secundaria en entornos Google Workspace; el Asus Vivobook Go 15 ofrece la opción Windows más equilibrada por debajo de 450 € para estudiar en casa; el Vivobook 14/15 estándar sube a pantallas IPS y procesadores Core i5/Ryzen 5; y el Zenbook 14 OLED es el ultrabook ligero de referencia para bachillerato y universidad.",
+  "comparisonTable": {
+    "caption": "Comparativa de las principales gamas Asus escolares y universitarias",
+    "headers": [
+      "Modelo Asus",
+      "Sistema operativo",
+      "Pantalla y chasis",
+      "Peso aprox.",
+      "Perfil de estudiante"
+    ],
+    "rows": [
+      [
+        "Asus Chromebook CR1100 / CR11",
+        "ChromeOS",
+        "11,6\" / bordes de goma rugerizados",
+        "1,27 kg",
+        "Primaria y 1.º–2.º ESO (uso rudo)"
+      ],
+      [
+        "Asus Vivobook Go 15 (E1504)",
+        "Windows 11",
+        "15,6\" Full HD / apertura 180°",
+        "1,63 kg",
+        "Secundaria en escritorio y presupuesto ajustado"
+      ],
+      [
+        "Asus Vivobook 14 / 15 (X1404/X1504)",
+        "Windows 11",
+        "14\" o 15,6\" IPS / bisagra 180°",
+        "1,4–1,7 kg",
+        "Secundaria y Bachillerato polivalente"
+      ],
+      [
+        "Asus Zenbook 14 OLED",
+        "Windows 11",
+        "14\" OLED 2.8K / aluminio ultrafino",
+        "1,2 kg",
+        "Bachillerato, IB y Universidad"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asus Chromebook CR1100 (Serie Education)",
+      "badge": "Más Resistente para Niños",
+      "bestFor": "Estudiantes de 8 a 13 años que transportan el equipo a diario en mochila",
+      "gradeLevel": "Primaria alta y Secundaria inicial",
+      "priceRange": "220–290 € / USD",
+      "keySpecs": [
+        "Parachoques de goma perimetral y certificación militar MIL-STD-810H",
+        "Teclado resistente a derrames de hasta 330 cc de líquido",
+        "Pantalla antirreflejos de 11,6\" abatible 180° (o Flip 360° según variante)",
+        "Autonomía real de 10 a 12 horas con carga USB-C"
+      ],
+      "pros": [
+        "Aguanta caídas accidentales desde la altura de un pupitre",
+        "Superficie texturizada que disimula arañazos y huellas",
+        "Mantenimiento cero y arranque instantáneo en Google Classroom"
+      ],
+      "cons": [
+        "Pantalla pequeña de 11,6\" si el estudiante trabaja muchas horas seguidas en casa",
+        "Limitado al ecosistema web/Android de ChromeOS"
+      ],
+      "analysis": "Asus diseña la serie CR (CR1100 y CR11) específicamente para aulas escolares, y eso se nota en cada esquina. Todo el contorno del chasis está rodeado por un bumper de goma amortiguador capaz de absorber golpes contra taquillas o caídas del pupitre, mientras que el teclado cuenta con drenaje para sobrevivir si se vuelca la botella de agua encima. En su versión con 8 GB de RAM, mueve con soltura Google Docs, Classroom y videollamadas durante toda la jornada sin necesidad de llevar el cargador al colegio. Es el candidato perfecto para listas BYOD de primaria alta y primeros cursos de secundaria.",
+      "queryES": "Asus Chromebook CR1100 estudiante",
+      "queryUS": "Asus Chromebook CR1100 rugged education"
+    },
+    {
+      "name": "Asus Vivobook Go 15 (E1504)",
+      "badge": "Mejor Windows Económico",
+      "bestFor": "Familias que buscan Windows 11 funcional por menos de 450 € / USD",
+      "gradeLevel": "Secundaria",
+      "priceRange": "360–460 € / USD",
+      "keySpecs": [
+        "Procesador AMD Ryzen 5 7520U o Intel Core i3-N305 (evitar Celeron)",
+        "8 GB o 16 GB de RAM LPDDR5 y 512 GB SSD",
+        "Pantalla 15,6 pulgadas Full HD con bisagra plana 180°",
+        "Certificación de durabilidad MIL-STD-810H y obturador de cámara"
+      ],
+      "pros": [
+        "Rendimiento muy ágil para ofimática, navegación y Office completo",
+        "Buen teclado con pad numérico para ejercicios de cálculo y Excel",
+        "Incluye puerto USB-C, USB-A, HDMI y carga rápida"
+      ],
+      "cons": [
+        "Muchas configuraciones básicas montan panel TN con ángulos de visión justos",
+        "La memoria RAM va soldada y no se puede ampliar después"
+      ],
+      "analysis": "El Asus Vivobook Go 15 es uno de los portátiles Windows más vendidos en campañas de vuelta al cole porque ofrece hardware moderno a un precio muy contenido. Eso sí, hay que saber elegir la configuración exacta: descarta las versiones con procesador Intel Celeron N4500 o 4 GB de RAM y apunta directamente a la variante con AMD Ryzen 5 7520U (o Core i3-N305) y al menos 8 GB de RAM con 512 GB SSD. Con esa base, el alumno tendrá equipo rápido para Word, PowerPoint, plataformas educativas y reproducción multimedia durante toda la secundaria, sobre todo si estudia principalmente sobre el escritorio de casa.",
+      "queryES": "Asus Vivobook Go 15 Ryzen 5 512GB",
+      "queryUS": "Asus Vivobook Go 15 laptop Ryzen 5"
+    },
+    {
+      "name": "Asus Zenbook 14 OLED",
+      "badge": "Mejor Ultrabook para Bachillerato e IB",
+      "bestFor": "Estudiantes de bachillerato, IB o universidad que cargan el portátil a diario",
+      "gradeLevel": "Bachillerato y Universidad",
+      "priceRange": "850–1.100 € / USD",
+      "keySpecs": [
+        "Chasis ultradelgado íntegramente en aluminio de apenas 1,2 kg",
+        "Pantalla OLED de 14 pulgadas (1920x1200 o 2.8K) con certificación de baja luz azul",
+        "Procesador Intel Core Ultra 5/7 o AMD Ryzen 7 con 16 GB RAM y 512 GB/1 TB SSD",
+        "Batería de 75 Wh capaz de superar las 10–12 horas reales"
+      ],
+      "pros": [
+        "Ligereza excepcional en la mochila con acabados de gama alta",
+        "Pantalla OLED nítida y cómoda para leer documentos durante horas",
+        "Autonomía real de jornada completa + carga USB-C universal"
+      ],
+      "cons": [
+        "Inversión elevada para etapas escolares tempranas",
+        "Menor variedad de puertos tradicionales (requiere adaptador para Ethernet)"
+      ],
+      "analysis": "Cuando un estudiante entra en Bachillerato, Bachillerato Internacional o da el salto a la universidad, las prioridades cambian: necesita un equipo que pese poco en la espalda, arranque al instante, aguante diez horas lejos de un enchufe y no se quede corto al abrir hojas de datos enormes, edición de vídeo o programación. El Asus Zenbook 14 OLED compite cara a cara con el MacBook Air en portabilidad (1,2 kg y menos de 1,5 cm de grosor) ofreciendo Windows 11 nativo, pantalla OLED 16:10 espectacular y una batería de 75 Wh fuera de lo común en su tamaño.",
+      "queryES": "Asus Zenbook 14 OLED 16GB",
+      "queryUS": "Asus Zenbook 14 OLED laptop 16GB"
+    },
+    {
+      "name": "Asus Vivobook 14 / 15 (X1404 / X1504)",
+      "badge": "Mejor Equilibrio Intermedio",
+      "bestFor": "Estudiantes que necesitan más potencia que un Go sin pagar un Zenbook",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "520–680 € / USD",
+      "keySpecs": [
+        "Procesadores Intel Core i5 / Core 5 o AMD Ryzen 5 serie U/H",
+        "16 GB de RAM y 512 GB SSD NVMe",
+        "Pantalla IPS antirreflejos de 14 o 15,6 pulgadas",
+        "Tratamiento antimicrobiano Asus Antimicrobial Guard en teclado y reposamuñecas"
+      ],
+      "pros": [
+        "Salto claro en calidad de pantalla IPS frente a la gama Go más básica",
+        "16 GB de RAM de serie para multitarea exigente sin tirones",
+        "Bisagra abatible 180° muy práctica para trabajos en grupo"
+      ],
+      "cons": [
+        "Autonomía media (6–7 horas) frente a las 11+ horas del Zenbook",
+        "Acabado exterior en plástico aunque bien ensamblado"
+      ],
+      "analysis": "Entre el Vivobook Go de entrada y el Zenbook premium se sitúa la familia Vivobook 14 y 15 estándar (series X1404 y X1504). Es el punto medio ideal para familias que quieren 16 GB de memoria RAM, un procesador Core i5 o Ryzen 5 solvente y pantalla IPS con buenos ángulos de visión sin superar la barrera psicológica de los 650–700 euros. En formato de 14 pulgadas resulta muy manejable para llevar al instituto varios días a la semana, manteniendo puertos USB-A, USB-C y HDMI completo para conectarlo directamente al proyector del aula en presentaciones orales.",
+      "queryES": "Asus Vivobook 14 16GB Core i5",
+      "queryUS": "Asus Vivobook 14 16GB Intel Core i5"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-vivobook-go-vivobook-zenbook",
+      "heading": "Vivobook Go vs Vivobook vs Zenbook: no te confundas con nombres parecidos",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon es muy fácil ver dos portátiles Asus de 15 pulgadas con precios separados por 200 euros que parecen idénticos en la foto. La diferencia está en la familia: «Vivobook Go» recorta en chasis, pantalla (muchas veces panel TN) y puertos para ajustar el presupuesto; «Vivobook» estándar mejora procesador, memoria y panel IPS; y «Zenbook» da el salto a aluminio completo, batería de gran capacidad y peso pluma.",
+        "Además, los modelos «Flip» añaden bisagra de 360 grados y pantalla táctil, mientras que los «Chromebook» sustituyen Windows por ChromeOS."
+      ],
+      "bullets": [
+        "Chromebook CR: blindado escolar para ChromeOS y uso infantil/juvenil.",
+        "Vivobook Go: Windows económico para tareas básicas y escritorio en casa.",
+        "Vivobook 14/15: gama media equilibrada con 16 GB RAM y panel IPS.",
+        "Zenbook 14 OLED: ultrabook premium de 1,2 kg para bachillerato y carrera."
+      ]
+    },
+    {
+      "id": "procesadores-evitar-en-ofertas-asus",
+      "heading": "Qué procesadores evitar en las ofertas escolares de Asus",
+      "level": 2,
+      "paragraphs": [
+        "Durante las rebajas de agosto y septiembre aparecen Vivobook muy baratos (240–290 €) equipados con procesadores Intel Celeron N4020 o N4500 y 4 GB de RAM con Windows 11. Aunque el precio resulte tentador, Windows 11 consume demasiados recursos para ese hardware y el equipo acaba frustrando al estudiante en pocos meses.",
+        "Si el presupuesto ronda los 250–300 €, compra un Chromebook como el CR1100 con 8 GB de RAM, que vuela con ese nivel de potencia. Si necesitas Windows sí o sí, exige como mínimo un Core i3-N305, Core i5 de 12.ª/13.ª gen o Ryzen 5 serie 7000."
+      ],
+      "callout": {
+        "label": "Regla de oro en Amazon",
+        "text": "Comprueba siempre dos cifras antes de comprar un Vivobook: mínimo 8 GB de RAM (16 GB ideal en Windows) y almacenamiento SSD de 256 GB o 512 GB (nunca eMMC de 64 GB en Windows)."
+      }
+    },
+    {
+      "id": "cuidado-pantallas-oled-y-tn",
+      "heading": "Paneles TN vs IPS vs OLED en Asus: impacto en la vista del estudiante",
+      "level": 2,
+      "paragraphs": [
+        "Un estudiante pasa entre dos y cuatro horas diarias leyendo apuntes, buscando información y redactando en pantalla. Los paneles TN económicos pierden contraste en cuanto inclinas un poco la tapa hacia atrás, obligando a forzar la postura del cuello.",
+        "Los paneles IPS de los Vivobook intermedios ofrecen colores estables desde cualquier ángulo, y las pantallas OLED del Zenbook 14 reducen drásticamente la emisión de luz azul dañina con certificación TÜV Rheinland, logrando texto muy nítido sobre fondo blanco o modo oscuro."
+      ],
+      "table": {
+        "caption": "Guía rápida de elección Asus según etapa educativa",
+        "headers": [
+          "Etapa escolar",
+          "Requisito principal",
+          "Modelo Asus recomendado"
+        ],
+        "rows": [
+          [
+            "Primaria alta / 1.º-2.º ESO",
+            "Resistencia a golpes y Google Classroom",
+            "Asus Chromebook CR1100 (8 GB)"
+          ],
+          [
+            "Secundaria (escritorio en casa)",
+            "Windows barato con buen rendimiento",
+            "Asus Vivobook Go 15 (Ryzen 5 / 8-16 GB)"
+          ],
+          [
+            "Secundaria / Bachillerato diario",
+            "Portabilidad, IPS y multitarea",
+            "Asus Vivobook 14 (16 GB RAM)"
+          ],
+          [
+            "Bachillerato IB / Universidad",
+            "1,2 kg, batería todo el día y pantalla OLED",
+            "Asus Zenbook 14 OLED"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "garantia-y-teclado-en-espanol",
+      "heading": "Verificación de teclado QWERTY español y garantía",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon España y Amazon Estados Unidos conviene revisar con lupa si el vendedor indica «Teclado QWERTY Español» (con tecla Ñ) o teclado internacional/US. Algunos chollos importados de Alemania (QWERTZ) o Reino Unido traen distribución distinta que resulta incómoda para redactar trabajos largos en castellano.",
+        "Para compras en Latinoamérica a través de Amazon.com, si el equipo viene con teclado US inglés sin Ñ, recuerda que puedes configurar Windows o ChromeOS en «Estados Unidos Internacional» para escribir tildes y la ñ cómodamente con combinaciones rápidas."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Define primero si el portátil va a salir de casa todos los días en la mochila o si se quedará sobre el escritorio. Para transporte diario en primaria y primeros años de secundaria, prioriza el Chromebook CR1100 rugerizado o un Vivobook de 14 pulgadas; para bachillerato con trayectos largos, el Zenbook 14 OLED ahorra peso y elimina la necesidad de cargar el transformador.",
+      "Revisa también que el paquete incluya el sistema operativo preinstalado (algunos portátiles en Amazon España se venden como «FreeDOS» o sin sistema operativo para abaratar 40 €, lo que obliga a instalar Windows por tu cuenta)."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Asus Vivobook Go 15 sirve para programación básica o edición ligera?",
+      "answer": "En su versión con AMD Ryzen 5 7520U y 16 GB de RAM mueve sin problemas Python, Scratch, Visual Studio Code, Canva y edición de vídeo escolar sencilla en 1080p. Evita las variantes con procesador Celeron."
+    },
+    {
+      "question": "¿Cuánto dura la batería real del Asus Zenbook 14 OLED en clase?",
+      "answer": "Con brillo al 50–60 % trabajando en documentos, PDFs y navegación Wi-Fi, supera habitualmente las 10 a 12 horas reales, cubriendo una jornada escolar completa más estudio por la tarde."
+    },
+    {
+      "question": "¿Los Chromebook de Asus admiten Microsoft Word y Excel?",
+      "answer": "Pueden usar Microsoft 365 en versión web gratuita desde el navegador Chrome con total normalidad, aunque no instalan las versiones pesadas de escritorio de Windows ni soportan macros avanzadas de Excel."
+    },
+    {
+      "question": "¿Qué significa 'FreeDOS' o 'Sin sistema operativo' en algunos Asus de Amazon?",
+      "answer": "Significa que el portátil llega sin Windows instalado para reducir el precio inicial. Si no sabes instalar Windows desde un USB y comprar licencia aparte, filtra siempre por modelos con 'Windows 11 Home' incluido."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

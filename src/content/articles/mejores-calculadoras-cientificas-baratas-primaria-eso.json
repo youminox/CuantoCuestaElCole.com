@@ -1,0 +1,257 @@
+{
+  "id": 232,
+  "slug": "mejores-calculadoras-cientificas-baratas-primaria-eso",
+  "type": "transactional",
+  "transactionalSubtype": "product-type",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Mejores Calculadoras Científicas Baratas (< 25 € / USD)",
+  "metaDescription": "Modelos duraderos y fáciles de usar por menos de 25 €/USD para los primeros cursos de secundaria y física/química básica.",
+  "primaryKeyword": "calculadoras cientificas baratas eso",
+  "secondaryKeywords": [
+    "calculadoras cientificas baratas eso espana",
+    "calculadoras cientificas baratas eso latinoamerica",
+    "comparativa calculadoras cientificas baratas amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (product-type) centrada en analizar y comparar Casio fx-82SP CW, Casio fx-85SP CW, Texas Instruments TI-30XB en Amazon.",
+  "amazonBrandsModels": [
+    "Casio fx-82SP CW",
+    "Casio fx-85SP CW",
+    "Texas Instruments TI-30XB"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "6.º Primaria y Secundaria (1.º–4.º ESO)",
+    "budgetTier": "14 – 24 € / USD",
+    "compatibility": "Exámenes oficiales ESO / Secundaria (sin gráficos)",
+    "durability": "4 a 6 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-08",
+  "publishedAt": "2027-03-08",
+  "updatedAt": "2027-03-08",
+  "readTime": "9 min de lectura",
+  "wordCount": 1798,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La mejor calculadora científica barata para Secundaria (ESO) por debajo de 25 € / USD es la Casio fx-82SP CW (o fx-82ES Plus 2 en Latinoamérica), por su pantalla natural en español/portugués de alta resolución, más de 290 funciones y aceptación universal en exámenes. Si quieres olvidarte de cambiar pilas, la Casio fx-85SP CW añade panel solar por apenas unos euros más; la Texas Instruments TI-30XB MultiView destaca por su historial de varias líneas visible.",
+  "comparisonTable": {
+    "caption": "Comparativa de calculadoras científicas económicas (< 25 € / USD) en Amazon",
+    "headers": [
+      "Modelo",
+      "Alimentación",
+      "Pantalla",
+      "Funciones / Menú",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Casio fx-82SP CW",
+        "1 pila AAA",
+        "LCD 4 niveles gris alta resolución",
+        "290+ funciones (menús en español)",
+        "16–22 € / USD"
+      ],
+      [
+        "Casio fx-85SP CW",
+        "Solar + pila botón LR44",
+        "LCD 4 niveles gris alta resolución",
+        "290+ funciones (misma que 82SP CW)",
+        "19–25 € / USD"
+      ],
+      [
+        "Texas Instruments TI-30XB MultiView",
+        "Solar + pila",
+        "4 líneas MultiView",
+        "Edición simultánea de expresiones",
+        "18–24 € / USD"
+      ],
+      [
+        "Casio fx-82MS (2.ª edición)",
+        "1 pila AAA",
+        "2 líneas clásica (no natural)",
+        "240 funciones (sin vista fracción real)",
+        "12–16 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio fx-82SP CW (ClassWiz)",
+      "badge": "Mejor Global < 25 €",
+      "bestFor": "Estudiantes de 1.º a 4.º de ESO y Física/Química que buscan claridad visual y menús en español",
+      "gradeLevel": "6.º Primaria y Secundaria",
+      "priceRange": "16–22 € / USD",
+      "keySpecs": [
+        "Pantalla LCD de alta resolución con 4 tonalidades de gris",
+        "Escritura Natural (muestra fracciones, raíces y potencias como en el libro)",
+        "Más de 290 funciones incluyendo tabla de valores, estadística y MathBox",
+        "Menús en español, catalán, euskera, gallego y portugués; pila AAA incluida"
+      ],
+      "pros": [
+        "Fácil de entender para niños de 11–15 años gracias a los iconos claros del menú",
+        "Aprobada en todos los colegios e institutos al no ser programable ni gráfica",
+        "Tapa rígida deslizante y teclas duraderas para años de mochila"
+      ],
+      "cons": [
+        "Solo funciona a pila (aunque dura 2 años con uso escolar)",
+        "La disposición de botones de la serie CW cambia respecto a las antiguas SPX II (por ejemplo la tecla S<=>D ahora está dentro de FORMAT)"
+      ],
+      "analysis": "La Casio fx-82SP CW es la sucesora moderna de la mítica fx-82SPX II y la reina indiscutible de las listas escolares en España (y en Latinoamérica bajo las variantes fx-82LA CW o fx-82ES Plus 2). Su gran baza frente a modelos de 10 euros es la pantalla de escritura natural con escala de grises: el alumno ve las fracciones apiladas y las raíces cuadradas exactamente igual que en la pizarra o el libro de texto, lo que evita errores de paréntesis al operar. Además, incorpora generador de códigos QR para ver gráficas en el móvil en casa (desactivado en examen) y una función de tabla de valores muy útil en 3.º y 4.º de ESO. Por menos de 20 euros cubre sobradamente toda la Secundaria obligatoria.",
+      "queryES": "Casio fx-82SP CW calculadora",
+      "queryUS": "Casio fx-82 scientific calculator"
+    },
+    {
+      "name": "Casio fx-85SP CW (ClassWiz Solar)",
+      "badge": "Mejor con Panel Solar",
+      "bestFor": "Quienes buscan exactamente la fx-82SP CW pero sin depender nunca de que se agote la pila",
+      "gradeLevel": "Secundaria y Bachillerato inicial",
+      "priceRange": "19–25 € / USD",
+      "keySpecs": [
+        "Alimentación dual: panel solar superior + pila de respaldo LR44",
+        "Idénticas 290+ funciones y pantalla de 4 tonos que la fx-82SP CW",
+        "Factorización en números primos, MCD/MCM y trigonometría completa",
+        "Carcasa con tapa rígida deslizante en varios colores"
+      ],
+      "pros": [
+        "No te deja tirado en mitad de un examen de Física por pila gastada",
+        "Mismo precio o apenas 2–3 € más que la 82SP CW en ofertas de Amazon",
+        "Ideal para heredar entre hermanos durante más de 5 cursos"
+      ],
+      "cons": [
+        "En aulas con luz muy tenue tira de la pila botón LR44 de respaldo",
+        "Misma curva de aprendizaje de menús nuevos respecto a modelos Casio antiguos"
+      ],
+      "analysis": "Técnicamente, la Casio fx-85SP CW es gemela de la fx-82SP CW: comparte procesador, pantalla de alta resolución, idioma español y las más de 290 funciones matemáticas y estadísticas. La única diferencia práctica está en la parte superior derecha del chasis, donde incorpora una célula solar que alimenta la calculadora con la luz del aula. Si la diferencia de precio en Amazon respecto a la 82SP CW es de apenas 2 o 3 euros, la 85SP CW merece mucho la pena: elimina la ansiedad de que la pila falle el día del examen final y reduce residuos.",
+      "queryES": "Casio fx-85SP CW solar",
+      "queryUS": "Casio fx-85 scientific calculator"
+    },
+    {
+      "name": "Texas Instruments TI-30XB MultiView",
+      "badge": "Mejor Pantalla Multilínea",
+      "bestFor": "Colegios internacionales o bilingües (especialmente currículo USA / Latinoamérica) que usan Texas Instruments",
+      "gradeLevel": "Secundaria (Grades 6–10)",
+      "priceRange": "18–24 € / USD",
+      "keySpecs": [
+        "Pantalla MultiView de 4 líneas para ver varias operaciones y resultados a la vez",
+        "Alimentación dual solar + batería",
+        "Tecla directa de conversión fracción/decimal y notación científica sencilla",
+        "Entrada algebraica natural MathPrint"
+      ],
+      "pros": [
+        "Ver cuatro líneas simultáneas facilita comparar pasos sin subir y bajar",
+        "Botones grandes, espaciados y con tacto firme muy agradable",
+        "Estándar muy común en colegios americanos de Latinoamérica y Estados Unidos"
+      ],
+      "cons": [
+        "No muestra menús en español tan detallados como la Casio ClassWiz",
+        "Menos extendida en institutos públicos de España (el profesor suele explicar atajos en Casio)"
+      ],
+      "analysis": "Si tu hijo estudia en un colegio americano de México, Colombia, Chile o en un centro internacional donde los profesores enseñan con Texas Instruments, la TI-30XB MultiView es la alternativa exacta bajo los 25 dólares. Su pantalla de cuatro líneas reales permite mantener a la vista la operación anterior mientras escribes la siguiente, y la tecla de alternancia rápida entre fracción y decimal está directamente en el teclado sin entrar a submenús. Es muy robusta, solar y fácil de usar; solo ten en cuenta que en España la mayoría de profesores de ESO dan sus explicaciones de teclado tomando como referencia Casio.",
+      "queryES": "Texas Instruments TI-30XB MultiView",
+      "queryUS": "Texas Instruments TI-30XB MultiView"
+    },
+    {
+      "name": "Casio fx-82MS (2.ª Edición)",
+      "badge": "Opción Ultrabarata Clásica",
+      "bestFor": "Repuesto de emergencia o presupuestos mínimos en 1.º–2.º de ESO",
+      "gradeLevel": "Primaria alta y 1.º–2.º ESO",
+      "priceRange": "12–16 € / USD",
+      "keySpecs": [
+        "Pantalla clásica de 2 líneas (entrada arriba, resultado abajo)",
+        "240 funciones científicas básicas y estadística",
+        "Teclado tradicional directo sin submenús profundos",
+        "1 pila AAA de larga duración"
+      ],
+      "pros": [
+        "Precio muy bajo (a menudo ronda los 12–14 euros/dólares)",
+        "Resistente y ligera con tapa protectora",
+        "Teclas directas tradicionales para quienes ya conocen el formato clásico"
+      ],
+      "cons": [
+        "No tiene pantalla natural: las fracciones se escriben con símbolo `┘` en una línea",
+        "Mucho más propensa a errores de paréntesis en operaciones largas"
+      ],
+      "analysis": "La Casio fx-82MS de segunda edición sigue vendiéndose en Amazon por unos 12–15 euros porque es prácticamente irrompible y barata. Sin embargo, frente a la serie ClassWiz (fx-82SP CW) tiene una limitación importante para estudiantes de ESO: su pantalla de dos líneas no muestra fracciones apiladas ni raíces reales, sino notación lineal con símbolos antiguos. Para un repuesto de mochila o cálculos básicos de 6.º de Primaria cumple perfectamente, pero si vas a comprar una calculadora nueva para toda la Secundaria, invertir 4 o 5 euros más en la fx-82SP CW facilita muchísimo el aprendizaje.",
+      "queryES": "Casio fx-82MS 2 edicion",
+      "queryUS": "Casio fx-82MS 2nd edition"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-calculadora-piden-en-eso",
+      "heading": "Qué calculadora piden realmente en 1.º a 4.º de ESO y Secundaria",
+      "level": 2,
+      "paragraphs": [
+        "En los primeros cursos de Secundaria los institutos no permiten calculadoras gráficas ni programables, y en muchos centros incluso vetan modelos capaces de resolver ecuaciones simbólicas avanzadas en 1.º y 2.º de ESO para asegurar que el alumno aprende a despejar a mano.",
+        "Las calculadoras científicas no programables de gama básica como la Casio fx-82SP CW, fx-85SP CW o la TI-30XB están permitidas en prácticamente el 100 % de los exámenes escolares de ESO, Física y Química, y también en pruebas de acceso universitarias donde no se exija gráfica."
+      ],
+      "callout": {
+        "label": "Diferencia clave con Bachillerato",
+        "text": "Si tu hijo ya está en 4.º de ESO o va a cursar Bachillerato Científico-Tecnológico o IB, puede convenir saltar directamente a la Casio fx-991SP CW (unos 35 €) que resuelve sistemas, matrices e integrales numéricas, en lugar de comprar una básica de 18 €."
+      }
+    },
+    {
+      "id": "pantalla-natural-vs-lineal",
+      "heading": "Por qué es obligatorio elegir pantalla «Natural» y evitar la lineal antigua",
+      "level": 2,
+      "paragraphs": [
+        "La característica más importante en una calculadora por debajo de 25 euros no es tener 500 funciones, sino la pantalla de escritura natural (Natural Textbook Display / MathPrint). Cuando un estudiante de 12 años teclea una fracción dentro de una raíz cuadrada en una calculadora lineal antigua, tiene que anidar paréntesis a ciegas y suele equivocarse en el resultado.",
+        "En cambio, con una pantalla natural ve la fracción escrita arriba y abajo igual que en su cuaderno, detectando al instante si cerró mal un paréntesis o puso un exponente fuera de sitio."
+      ],
+      "bullets": [
+        "Comprueba que en la caja ponga «Natural Textbook Display», «ClassWiz» o «MathPrint».",
+        "Evita calculadoras sin marca de bazar por 6 €: suelen tener teclas que fallan y notación confusa.",
+        "Revisa la normativa de idioma: en España el código «SP» indica idioma español/ibérico."
+      ]
+    },
+    {
+      "id": "cuidado-con-falsificaciones-en-amazon",
+      "heading": "Cómo evitar falsificaciones de Casio en compras online",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras Casio más populares sufren copias de aspecto casi idéntico en tiendas de terceros que fallan en redondeos científicos o tienen pantallas de bajo contraste. En Amazon, verifica siempre que el vendedor sea «Amazon» directamente o la tienda oficial de Casio, y comprueba el holograma o código QR de autenticidad de la caja al recibirla."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-tapa-protectora",
+      "heading": "Cómo alargar la vida útil de la calculadora en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Coloca siempre la carcasa rígida deslizante cubriendo las teclas antes de meter la calculadora en la mochila; la presión de los libros sobre la pantalla LCD es la causa número uno de manchas negras en el cristal. Escribe el nombre y teléfono con rotulador permanente o etiqueta en la parte trasera (no en la tapa, que se intercambia entre compañeros)."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de compra: acierta por menos de 25 € / USD",
+    "paragraphs": [
+      "Si el colegio no especifica marca, compra la Casio fx-85SP CW si está por debajo de 24 € (por la tranquilidad del panel solar) o la Casio fx-82SP CW si quieres ahorrar unos euros. Ambas tienen exactamente las mismas funciones y menús en español.",
+      "Si tu hijo estudia en un colegio americano o el profesor usa Texas Instruments en clase, opta por la TI-30XB MultiView. Evita gastar en la fx-82MS clásica salvo que necesites el precio mínimo absoluto para un apuro."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Casio fx-82SP CW para Selectividad / EBAU o Bachillerato?",
+      "answer": "Está totalmente permitida en EBAU/Selectividad en todas las comunidades autónomas, aunque en Bachillerato Científico y Tecnológico se queda algo corta porque no resuelve ecuaciones de segundo/tercer grado, sistemas ni matrices. Para Bachillerato suele recomendarse la Casio fx-991SP CW."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Casio fx-82SP CW y fx-85SP CW?",
+      "answer": "Exactamente una: la fx-82SP CW funciona únicamente con una pila AAA, mientras que la fx-85SP CW combina energía solar con una pila botón de respaldo. En funciones matemáticas, pantalla e idioma son idénticas."
+    },
+    {
+      "question": "¿Están permitidas estas calculadoras en exámenes de Bachillerato Internacional (IB)?",
+      "answer": "Sí, como calculadoras científicas básicas están permitidas en cursos previos y en pruebas donde no se requiere calculadora gráfica, aunque para IB Diploma Matemáticas (AA y AI) el currículo exige obligatoriamente una calculadora gráfica aprobada como la Casio fx-CG50 o TI-Nspire."
+    },
+    {
+      "question": "¿Por qué no encuentro la tecla S<=>D en las nuevas Casio CW?",
+      "answer": "En la nueva generación ClassWiz CW (fx-82SP CW / fx-85SP CW), Casio sustituyó la tecla S<=>D por el botón «FORMAT», donde el alumno elige convertir entre fracción, decimal exacto, notación científica o grados."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

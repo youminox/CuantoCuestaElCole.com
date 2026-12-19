@@ -1,0 +1,151 @@
+{
+  "id": 170,
+  "slug": "como-configurar-impresora-wifi-desde-chromebook-e-ipad",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "Cómo Imprimir Desde un Chromebook o iPad Escolar por Wi-Fi",
+  "metaDescription": "Configuración sin cables mediante AirPrint, Mopria y ChromeOS nativo para que los estudiantes impriman sus trabajos sin ayuda.",
+  "primaryKeyword": "imprimir desde chromebook ipad wifi",
+  "secondaryKeywords": [
+    "imprimir desde chromebook ipad wifi espana",
+    "imprimir desde chromebook ipad wifi latinoamerica",
+    "guia imprimir desde chromebook padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre imprimir desde chromebook ipad wifi en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "HP Smart Tank 5105"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Guía tecnológica doméstica",
+    "compatibility": "ChromeOS, iPadOS (AirPrint), Mopria, HP, Epson, Canon y Brother",
+    "durability": "Configuración permanente en casa"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-07",
+  "publishedAt": "2027-02-07",
+  "updatedAt": "2027-02-07",
+  "readTime": "5 min de lectura",
+  "wordCount": 1005,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para imprimir desde un Chromebook o un iPad escolar por Wi-Fi sin instalar drivers ni depender del ordenador de los padres, la impresora y el dispositivo deben estar conectados a la misma red doméstica y ser compatibles con AirPrint (iPad) o impresión nativa IPP/Mopria (ChromeOS). Basta con añadir la impresora una sola vez en los ajustes de ChromeOS o pulsar Compartir > Imprimir en el iPad.",
+  "sections": [
+    {
+      "id": "requisito-previo-misma-red-wifi",
+      "heading": "El paso previo que resuelve el 80 % de los fallos: la red Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "Antes de tocar ajustes en el iPad o en el Chromebook, verifica que tanto la impresora como el dispositivo escolar estén conectados exactamente a la misma red Wi-Fi de casa. En muchos hogares modernos el router emite dos redes distintas (una normal y otra de invitados, o una banda de 2,4 GHz y otra de 5 GHz con aislamiento de clientes).",
+        "La mayoría de impresoras domésticas (como las HP Smart Tank, Epson EcoTank o Canon PIXMA) se conectan a la banda de 2,4 GHz. Si el iPad está en la red de invitados, nunca encontrará la impresora aunque esté a un metro de distancia."
+      ],
+      "bullets": [
+        "Conecta primero la impresora al Wi-Fi de casa desde su pantalla o desde la app del fabricante en tu móvil.",
+        "Evita conectar el Chromebook o iPad a la red de invitados cuando vayan a imprimir trabajos.",
+        "Si tu impresora entra en reposo profundo, activa el encendido automático por red en su menú."
+      ]
+    },
+    {
+      "id": "como-imprimir-desde-ipad-con-airprint",
+      "heading": "Cómo imprimir desde un iPad escolar con Apple AirPrint (sin apps)",
+      "level": 2,
+      "paragraphs": [
+        "Todos los iPad actuales integran de fábrica el protocolo AirPrint, que detecta impresoras compatibles automáticamente sin necesidad de descargar software adicional, algo fundamental en iPads gestionados por el colegio donde la App Store suele estar bloqueada.",
+        "Para imprimir un documento de Google Docs, Safari o un PDF de clase, pulsa el icono de Compartir (el cuadrado con la flecha hacia arriba) o el menú de tres puntos, selecciona Imprimir, toca Seleccionar impresora, elige el modelo de casa que aparecerá en la lista y ajusta si lo quieres en color o blanco y negro antes de pulsar Imprimir."
+      ],
+      "callout": {
+        "label": "Si el iPad dice 'No se encontraron impresoras AirPrint'",
+        "text": "Reinicia primero el router y la impresora desenchufándola diez segundos. Si sigue sin aparecer, comprueba en la web de configuración del router que no esté activada la opción 'AP Isolation' o 'Aislamiento de clientes Wi-Fi'."
+      }
+    },
+    {
+      "id": "como-anadir-impresora-en-chromebook",
+      "heading": "Cómo configurar la impresora en un Chromebook paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "ChromeOS no utiliza controladores tradicionales de Windows o Mac, sino impresión nativa mediante protocolos IPP Everywhere o Mopria. La primera vez conviene guardar la impresora en los ajustes del equipo para que aparezca siempre disponible al pulsar Ctrl + P.",
+        "Haz clic en el reloj de la esquina inferior derecha, entra en Configuración (el icono del engranaje), baja hasta Dispositivos o Avanzada > Impresión > Impresoras. El Chromebook buscará automáticamente impresoras en tu red y mostrará un botón azul de Guardar junto al nombre de tu modelo. Una vez guardada, el alumno solo tendrá que pulsar Ctrl + P desde Google Classroom o Docs."
+      ]
+    },
+    {
+      "id": "tabla-protocolos-y-solucion-problemas",
+      "heading": "Resumen de compatibilidad por sistema y solución de bloqueos",
+      "level": 2,
+      "paragraphs": [
+        "Si utilizas una impresora antigua o un Chromebook administrado por el centro educativo, esta tabla resume qué protocolo necesitas comprobar y cómo actuar si el botón de imprimir aparece deshabilitado:"
+      ],
+      "table": {
+        "caption": "Protocolos de impresión sin cables y soluciones rápidas en dispositivos escolares",
+        "headers": [
+          "Dispositivo",
+          "Protocolo estándar",
+          "Si no aparece la impresora",
+          "Alternativa si el colegio bloquea ajustes"
+        ],
+        "rows": [
+          [
+            "iPad / iPhone",
+            "Apple AirPrint",
+            "Verificar misma red Wi-Fi (no invitados)",
+            "Imprimir vía Wi-Fi Direct o enviar PDF por correo"
+          ],
+          [
+            "Chromebook personal",
+            "IPP / Mopria nativo",
+            "Añadir manualmente por dirección IP en Ajustes",
+            "Conectar cable USB-A/B directamente al Chromebook"
+          ],
+          [
+            "Chromebook del colegio",
+            "Impresión local (si está habilitada)",
+            "Comprobar si el administrador permite añadir impresoras",
+            "Compartir archivo en Drive y lanzar desde móvil/PC"
+          ],
+          [
+            "Tablet Android",
+            "Servicio de impresión Mopria",
+            "Activar plugin Mopria en Ajustes > Impresión",
+            "Usar app oficial (HP Smart, Epson iPrint)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-ip-fija-y-ahorro-tinta",
+      "heading": "Trucos para que no se desconecte cada semana y ahorrar tinta escolar",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frecuente ocurre cuando el router asigna una dirección IP distinta a la impresora tras un corte de luz, haciendo que el Chromebook pierda el rastro. Si sabes entrar al panel de tu router o a la app de la impresora, reservar una IP estática para la impresora evita tener que reconfigurarla durante todo el curso.",
+        "También merece la pena enseñar al estudiante a seleccionar Blanco y Negro y Modo Borrador en los ajustes de impresión para lecturas, borradores de redacciones o ejercicios de matemáticas, reservando el color normal únicamente para mapas, gráficos y portadas de trabajos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo imprimir desde un Chromebook si el colegio ha bloqueado la instalación de extensiones?",
+      "answer": "Sí, en la mayoría de casos. La impresión nativa de ChromeOS (Ajustes > Impresión > Impresoras) no requiere instalar extensiones ni aplicaciones de la Chrome Web Store. Solo fallará si el departamento de informática del colegio ha bloqueado expresamente las impresoras locales por política de red."
+    },
+    {
+      "question": "¿Cómo sé si una impresora nueva es compatible con iPad y Chromebook?",
+      "answer": "Prácticamente todas las impresoras Wi-Fi actuales de marcas como HP, Epson, Canon o Brother incluyen compatibilidad oficial con Apple AirPrint y Mopria/IPP. Antes de comprar, basta con verificar que en la ficha técnica figure el logotipo de AirPrint."
+    },
+    {
+      "question": "¿Qué hago si mi impresora es antigua y solo tiene Wi-Fi sin AirPrint?",
+      "answer": "En un Chromebook puedes probar a conectarla directamente mediante cable USB; ChromeOS reconoce muchos modelos básicos al instante. En un iPad, si no tiene AirPrint ni app compatible en iPadOS, la vía más rápida es guardar el trabajo en PDF en la nube e imprimirlo desde otro ordenador."
+    },
+    {
+      "question": "¿El Chromebook necesita estar encendido para que la impresora termine el trabajo?",
+      "answer": "Mientras envía las páginas por Wi-Fi conviene no cerrar la tapa del Chromebook hasta que la impresora empiece a imprimir la primera hoja. Una vez que el trabajo entra en la memoria de la impresora, puedes cerrar el equipo sin problema."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

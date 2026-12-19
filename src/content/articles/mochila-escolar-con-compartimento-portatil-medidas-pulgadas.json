@@ -1,0 +1,149 @@
+{
+  "id": 240,
+  "slug": "mochila-escolar-con-compartimento-portatil-medidas-pulgadas",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "mochilas-escolares-y-ergonomia",
+  "title": "Cómo Medir tu Laptop para Acertar con el Compartimento de la Mochila",
+  "metaDescription": "Por qué no todas las mochilas de 15 pulgadas admiten un portátil de 15,6\" ancho y cómo comprobar el acolchado inferior.",
+  "primaryKeyword": "medir laptop compartimento mochila",
+  "secondaryKeywords": [
+    "medir laptop compartimento mochila espana",
+    "medir laptop compartimento mochila latinoamerica",
+    "guia medir laptop compartimento padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre medir laptop compartimento mochila en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Fjällräven Kånken Laptop 15"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Guía de tallas gratuita",
+    "compatibility": "Portátiles y Chromebooks de 11,6\" a 16\"",
+    "durability": "Evita roturas y devoluciones de mochila"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-12",
+  "publishedAt": "2027-03-12",
+  "updatedAt": "2027-03-12",
+  "readTime": "6 min de lectura",
+  "wordCount": 1086,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las pulgadas comerciales de un portátil miden únicamente la diagonal de la pantalla y no el tamaño real del chasis. Para acertar con el compartimento de la mochila escolar, mide el largo, ancho y grosor exactos del equipo en centímetros con una cinta métrica (o añade +1,5 cm si va en funda antigolpes), compáralos con las medidas internas del bolsillo y verifica que tenga «falso fondo» acolchado de al menos 2 cm sobre la base.",
+  "sections": [
+    {
+      "id": "por-que-enganan-las-pulgadas",
+      "heading": "Por qué una mochila de «15 pulgadas» puede no cerrar con un portátil de 15,6\"",
+      "level": 2,
+      "paragraphs": [
+        "El error más habitual al comprar una mochila escolar por internet es guiarse únicamente por la etiqueta «apta para 15 pulgadas». En el mercado existen dos realidades muy distintas: un MacBook Pro o ultrabook de 15 pulgadas sin marcos mide unos 34 a 35 cm de largo, mientras que un portátil Windows escolar o Chromebook de 15,6 pulgadas con biseles gruesos puede alcanzar los 36,5 o 38 cm.",
+        "Además, muchas mochilas tienen las esquinas superiores redondeadas. Aunque el fondo de la mochila mida 42 cm de alto, al subir la cremallera en curva las puntas de la tapa del portátil chocan contra la cremallera e impiden cerrarla sin forzar."
+      ],
+      "bullets": [
+        "Las pulgadas son la diagonal de la pantalla, no el ancho total de la carcasa.",
+        "Los portátiles educativos resistentes (rugged) suelen ser hasta 2 cm más anchos y gruesos por sus parachoques de goma.",
+        "Las mochilas de silueta redondeada (tipo clásica) pierden entre 2 y 3 cm útiles en las esquinas superiores."
+      ]
+    },
+    {
+      "id": "como-medir-laptop-en-30-segundos",
+      "heading": "Cómo medir tu portátil y compararlo con la ficha de la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Con el portátil cerrado sobre la mesa, toma tres medidas en centímetros: el largo (de izquierda a derecha), el fondo (de la bisagra al borde delantero) y el grosor. Si vas a usar además una funda antigolpes de neopreno o tipo Tomtoc 360 dentro de la mochila —algo muy recomendable en el colegio—, mide el equipo ya metido dentro de su funda o suma 2 cm a cada dimensión.",
+        "Al revisar la ficha técnica de mochilas populares como la Fjällräven Kånken Laptop 15 (que admite un máximo estricto de 36 x 26 x 3 cm en su compartimento trasero), basta con contrastar esos tres números para saber al 100 % si entrará holgado o forzado."
+      ],
+      "table": {
+        "caption": "Medidas orientativas habituales de portátiles escolares (chasis exterior)",
+        "headers": [
+          "Tamaño comercial",
+          "Dimensiones típicas sin funda",
+          "Mochila mínima recomendada (alto x ancho)"
+        ],
+        "rows": [
+          [
+            "11,6\" Chromebook compacto",
+            "29 × 20 × 2,0 cm",
+            "34 × 24 cm (cabe en casi cualquier mochila)"
+          ],
+          [
+            "13,3\" – 14\" Ultrabook / MacBook Air",
+            "30,5 – 32,5 × 21,5 – 22,5 × 1,6 cm",
+            "37 × 26 cm (ej. Kånken Laptop 15\" o estándar)"
+          ],
+          [
+            "15,6\" Portátil Windows estándar",
+            "36 – 37,5 × 24 – 25,5 × 2,2 cm",
+            "42 × 29 cm (compartimento dedicado 15,6\"–16\")"
+          ],
+          [
+            "15,6\" – 16\" Portátil robusto / Gaming",
+            "36 – 39 × 26 – 28 × 2,8 cm",
+            "45 × 31 cm (mochilas juveniles grandes 26–30 L)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-es-el-falso-fondo-acolchado",
+      "heading": "El detalle que salva pantallas: el «falso fondo» suspendido",
+      "level": 2,
+      "paragraphs": [
+        "Tan importante como el ancho es comprobar cómo está cosido el fondo del bolsillo del portátil. En las mochilas baratas, la funda interior llega hasta la misma costura inferior de la tela exterior: cada vez que el estudiante suelta la mochila en el suelo del patio, el borde del portátil recibe el golpe seco directo contra el pavimento.",
+        "Busca siempre mochilas con «falso fondo» (suspended laptop sleeve), donde la bolsa del portátil queda cosida unos 2 a 4 centímetros por encima de la base de la mochila. Ese hueco actúa como amortiguador natural junto a la espuma del respaldo."
+      ],
+      "callout": {
+        "label": "Prueba del dedo en casa",
+        "text": "Al recibir la mochila nueva, mete la mano dentro del compartimento del portátil y presiona hacia abajo: deberías notar que el bolsillo termina unos dos dedos antes que el fondo exterior de la mochila."
+      }
+    },
+    {
+      "id": "compartimento-separado-vs-integrado",
+      "heading": "Bolsillo trasero independiente vs funda dentro del compartimento principal",
+      "level": 2,
+      "paragraphs": [
+        "Las mochilas escolares con compartimento trasero independiente (con su propia cremallera pegada a la espalda, como en la Kånken Laptop o muchas mochilas de Eastpak/Totto/North Face) ofrecen tres ventajas clave en clase: reparten el peso pesado pegado a la columna vertebral, permiten sacar el portátil sin revolver cuadernos ni estuches, y mantienen el equipo a salvo si se abre la botella de agua en el bolsillo central."
+      ],
+      "bullets": [
+        "Coloca siempre la bisagra del portátil hacia arriba o hacia un lado, nunca apoyando las esquinas de la pantalla directo sobre el suelo.",
+        "Evita meter el cargador de plástico duro apretado contra la tapa de la pantalla dentro del mismo bolsillo plano."
+      ]
+    },
+    {
+      "id": "errores-que-rompen-la-pantalla-en-mochila",
+      "heading": "Tres errores diarios que doblan o rompen la pantalla en la mochila",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con la talla perfecta, la presión excesiva dentro de la mochila acaba marcando el teclado sobre la pantalla LCD. Evita llenar a reventar el bolsillo principal con archivadores de anillas rígidos que empujen contra el portátil, no apoyes la mochila cargada contra la pared presionando el centro, y recuerda no llevar nunca líquidos en el mismo compartimento."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cabe un portátil de 15,6 pulgadas en una mochila Fjällräven Kånken Laptop 15\"?",
+      "answer": "Depende del año del portátil. Los ultrabooks modernos de 15,6\" sin marcos (menos de 36 cm de largo) suelen entrar justos, pero muchos portátiles escolares económicos de 15,6\" miden 36,5–37 cm de ancho y no permiten cerrar la cremallera superior; en ese caso conviene pasar a la Kånken Laptop 17\"."
+    },
+    {
+      "question": "¿Puedo llevar una funda antigolpes y además meterla en el bolsillo de la mochila?",
+      "answer": "Sí, es la protección ideal, pero ten en cuenta que una funda acolchada añade entre 1,5 y 2,5 cm de largo y ancho. Si el compartimento de la mochila ya va justo para el portátil desnudo, no cabrá con la funda puesta."
+    },
+    {
+      "question": "¿De qué lado debe ir la pantalla al guardar el portátil en la mochila?",
+      "answer": "Lo más recomendable es colocar la tapa de la pantalla mirando hacia el respaldo acolchado de la espalda (lejos de objetos duros como estuches o calculadoras en el compartimento principal), siempre que la mochila tenga una placa trasera firme."
+    },
+    {
+      "question": "¿Cuántos litros necesita una mochila escolar para llevar portátil + libros?",
+      "answer": "Para Primaria alta y Secundaria con portátil de 13–14\" más 3–4 libros y lonchera pequeña, el rango óptimo está entre 22 y 28 litros. Por debajo de 18 litros se queda demasiado justa para jornadas completas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-mochilas-escolares-ergonomicas-primaria-secundaria",
+    "mejores-mochilas-escolares-con-ruedas-resistentes",
+    "jansport-superbreak-plus-mochila-escolar-analisis",
+    "mejores-mochilas-escolares-juveniles-instituto-secundaria"
+  ]
+}

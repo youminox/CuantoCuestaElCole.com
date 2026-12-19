@@ -1,0 +1,205 @@
+@import "tailwindcss";
+
+:root {
+  --crimson-bg: #742215;
+  --crimson-deep: #5e190e;
+  --crimson-dark: #25100c;
+  --parchment: #efe3cf;
+  --ivory: #f7f4ee;
+  --surface: #ffffff;
+  --ink: #161311;
+  --ink-muted: #574e48;
+  --line: #e4ddd1;
+  --amber-signal: #eb8228;
+  --amber-deep: #b85d10;
+  --amber-soft: #fae8cf;
+  --display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --body: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+  --mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+  --wrap: 1240px;
+}
+
+@theme inline {
+  --color-crimson: #742215;
+  --color-crimsondeep: #5e190e;
+  --color-parchment: #efe3cf;
+  --color-ivory: #f7f4ee;
+  --color-ink: #161311;
+  --color-inkmuted: #574e48;
+  --color-amberwarm: #eb8228;
+  --color-amberdeep: #b85d10;
+  --color-line: #e4ddd1;
+  --font-display: var(--font-outfit), "Outfit", system-ui, sans-serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 84px;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    margin: 0;
+    font-family: var(--body);
+    color: var(--ink);
+    background: var(--ivory);
+    line-height: 1.68;
+    overflow-x: hidden;
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--display);
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+  }
+  .wrap {
+    width: 100%;
+    max-width: var(--wrap);
+    margin: 0 auto;
+    padding-left: clamp(16px, 4.5vw, 32px);
+    padding-right: clamp(16px, 4.5vw, 32px);
+  }
+  :focus-visible {
+    outline: 2.5px solid var(--amber-signal);
+    outline-offset: 3px;
+  }
+}
+
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+@layer components {
+  /* ===== Logios AI Philosophy Hero Stage (motionsites.ai/design/ai-philosophy) ===== */
+  .logios-hero-stage {
+    position: relative;
+    background: radial-gradient(ellipse 75% 70% at 50% 62%, #842919 0%, #742215 48%, #5e190e 100%);
+    color: #efe3cf;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .logios-grain {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      radial-gradient(rgba(239, 227, 207, 0.08) 1px, transparent 1px);
+    background-size: 22px 22px;
+    opacity: 0.35;
+  }
+
+  .logios-marker-pulse {
+    animation: logiosPulse 3.2s ease-in-out infinite alternate;
+    will-change: opacity, transform;
+  }
+
+  @keyframes logiosPulse {
+    0% { opacity: 0.72; transform: scale(0.92); }
+    100% { opacity: 1; transform: scale(1.08); }
+  }
+
+  /* ===== Internal Dark Academic Header ===== */
+  .academic-stage {
+    position: relative;
+    background-color: #1f0e0a;
+    background-image:
+      radial-gradient(ellipse 68% 58% at 50% 15%, rgba(116, 34, 21, 0.65) 0%, rgba(31, 14, 10, 0.94) 60%, #170a07 100%),
+      radial-gradient(circle 420px at 85% 80%, rgba(235, 130, 40, 0.1), transparent 70%);
+    color: #f8f4ee;
+    overflow: hidden;
+  }
+
+  .academic-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image:
+      linear-gradient(rgba(239, 227, 207, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(239, 227, 207, 0.04) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 75% 70% at 50% 42%, black 25%, transparent 90%);
+  }
+
+  /* ===== Dual-Direction 60fps Marquee (prunex1.com engine) ===== */
+  .marquee {
+    display: flex;
+    overflow: hidden;
+    user-select: none;
+    gap: 2.25rem;
+    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+  }
+  .marquee-track {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 2.25rem;
+    min-width: 100%;
+    animation: marqueeScroll 38s linear infinite;
+    will-change: transform;
+  }
+  .marquee.reverse .marquee-track {
+    animation-direction: reverse;
+    animation-duration: 44s;
+  }
+  .marquee:hover .marquee-track {
+    animation-play-state: paused;
+  }
+  @keyframes marqueeScroll {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(calc(-100% - 2.25rem), 0, 0); }
+  }
+
+  /* ===== Scroll Reveal Micro-Interactions (prunex1.com GPU transforms) ===== */
+  [data-reveal] {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0);
+    transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  [data-reveal].is-visible {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  /* ===== Editorial Cards & Prose ===== */
+  .cole-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  }
+  .cole-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: rgba(116, 34, 21, 0.45);
+    box-shadow: 0 20px 40px -24px rgba(31, 14, 10, 0.28);
+  }
+
+  .prose-cole p {
+    margin-bottom: 1.05rem;
+    color: #3a332e;
+    font-size: 1.02rem;
+    line-height: 1.76;
+  }
+  .prose-cole h2 {
+    margin-top: 2.3rem;
+    margin-bottom: 0.85rem;
+    font-size: clamp(1.38rem, 2.2vw, 1.75rem);
+    font-weight: 800;
+    color: #161311;
+  }
+  .prose-cole h3 {
+    margin-top: 1.6rem;
+    margin-bottom: 0.6rem;
+    font-size: 1.18rem;
+    font-weight: 700;
+    color: #2c241f;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .logios-marker-pulse { animation: none !important; }
+  [data-reveal] { opacity: 1 !important; transform: none !important; transition: none !important; }
+}

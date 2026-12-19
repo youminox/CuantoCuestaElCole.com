@@ -1,0 +1,238 @@
+{
+  "id": 71,
+  "slug": "hp-smart-tank-5105-580-estudiantes-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "HP Smart Tank 5105 / 580: Análisis Escolar y Costo por Página",
+  "metaDescription": "Revisamos la multifunción HP Smart Tank para casa: instalación guiada por app, botellas antiderrame, calidad fotográfica escolar y mantenimiento.",
+  "primaryKeyword": "hp smart tank 5105 580 analisis",
+  "secondaryKeywords": [
+    "hp smart tank 5105 580 analisis espana",
+    "hp smart tank 5105 580 analisis latinoamerica",
+    "comparativa smart tank 5105 amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar HP Smart Tank 5105, HP Smart Tank 580, Epson EcoTank ET-2850 en Amazon.",
+  "amazonBrandsModels": [
+    "HP Smart Tank 5105",
+    "HP Smart Tank 580",
+    "Epson EcoTank ET-2850"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Gama media (ahorro a medio plazo)",
+    "compatibility": "Windows, macOS, Chromebook, iOS y Android",
+    "durability": "3 a 5 años de uso doméstico escolar"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "8 min de lectura",
+  "wordCount": 1488,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las impresoras HP Smart Tank 5105 (España/Europa) y HP Smart Tank 580 (Latinoamérica) eliminan el gasto constante en cartuchos gracias a sus depósitos recargables con botellas antiderrame que rinden hasta 6.000 páginas en negro y 6.000 a color desde la caja. Son muy recomendables para imprimir apuntes, mapas y trabajos escolares a bajo coste, aunque carecen de impresión a doble cara automática y exigen imprimir semanalmente para no resecar cabezales.",
+  "comparisonTable": {
+    "caption": "Comparativa de impresoras de tanque de tinta para tareas escolares",
+    "headers": [
+      "Modelo",
+      "Doble cara automática",
+      "Rendimiento tinta incluida",
+      "Cabezales reemplazables",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "HP Smart Tank 5105 / 580",
+        "No (manual)",
+        "Hasta 6.000 pág. B/N y 6.000 color",
+        "Sí, cabezales intercambiables por usuario",
+        "150–195 € / USD"
+      ],
+      [
+        "Epson EcoTank ET-2850",
+        "Sí (automática)",
+        "Hasta 7.500 pág. B/N y 6.000 color",
+        "No (cabezal MicroPiezo fijo)",
+        "240–290 € / USD"
+      ],
+      [
+        "Canon PIXMA G3170 / G3570",
+        "No (manual)",
+        "Hasta 6.000 pág. B/N y 7.700 color",
+        "Sí, cabezales reemplazables",
+        "160–210 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HP Smart Tank 5105 / HP Smart Tank 580",
+      "badge": "Mejor Precio de Entrada",
+      "bestFor": "Familias con hijos en Primaria o Secundaria que imprimen trabajos, láminas y apuntes cada semana",
+      "gradeLevel": "Primaria, Secundaria y Bachillerato",
+      "priceRange": "150–195 € / USD",
+      "keySpecs": [
+        "Multifunción 3 en 1 (imprime, escanea y copia) sin bandeja ADF",
+        "Botellas de tinta HP GT53XL/GT52 con válvula antiderrame codificada por color",
+        "Wi-Fi de banda única con autorecuperación y Bluetooth LE para configuración",
+        "Cabezales térmicos reemplazables por el propio usuario sin servicio técnico"
+      ],
+      "pros": [
+        "Costo por página ínfimo (menos de un céntimo) con tinta suficiente para 2–3 cursos incluida",
+        "Rellenado limpio y rápido sin mancharse las manos",
+        "Si un cabezal se obstruye tras las vacaciones de verano, se sustituye fácil y barato"
+      ],
+      "cons": [
+        "No tiene impresión a doble cara automática (hay que girar las hojas manualmente)",
+        "Velocidad moderada (~12 ppm en negro y 5 ppm en color) y bandeja de entrada trasera vertical"
+      ],
+      "analysis": "La HP Smart Tank 5105 (comercializada en Europa) y la HP Smart Tank 580 (su equivalente en mercados latinoamericanos) son prácticamente la misma impresora pensada para familias cansadas de pagar cartuchos diminutos cada trimestre. Desde el primer encendido, la aplicación HP Smart guía paso a paso el llenado de los tanques con botellas que solo encajan en su color correspondiente y detienen el flujo al llenarse. Un punto diferencial frente a las Epson EcoTank básicas es que HP utiliza cabezales de impresión extraíbles por el usuario: si el equipo pasa dos meses apagado en verano y se seca un inyector que no recupera con la limpieza automática, cambiar el cabezal cuesta una fracción de lo que valdría una reparación en taller. Para trabajos escolares con gráficos, cartulinas finas y fotografías en papel brillo cumple con nota, siendo su única carencia relevante la falta de dúplex automático para dosieres largos.",
+      "queryES": "hp smart tank 5105",
+      "queryUS": "hp smart tank 580"
+    },
+    {
+      "name": "Epson EcoTank ET-2850 (L4260 en LatAm)",
+      "badge": "Mejor con Doble Cara Automática",
+      "bestFor": "Estudiantes de Bachillerato que imprimen temarios extensos de 50+ páginas y buscan ahorrar papel",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "240–290 € / USD",
+      "keySpecs": [
+        "Impresión automática a doble cara (dúplex)",
+        "Tecnología PrecisionCore Heat-Free sin calentamiento",
+        "Pantalla LCD a color de 3,7 cm integrada en el frontal",
+        "Botellas EcoTank con llave única por color"
+      ],
+      "pros": [
+        "Imprime a doble cara sin intervención manual, ahorrando la mitad de papel",
+        "Texto en negro muy nítido resistente al subrayado con rotulador fluorescente",
+        "Menor consumo eléctrico y gran fiabilidad mecánica"
+      ],
+      "cons": [
+        "Cuesta entre 70 y 100 €/USD más que la HP Smart Tank 5105/580",
+        "El cabezal es fijo: si se obstruye de forma irreversible, la reparación es costosa"
+      ],
+      "analysis": "La Epson EcoTank ET-2850 (equivalente funcional a la L4260 en Latinoamérica) sube un escalón en precio respecto a la HP Smart Tank 5105, pero añade una función que los estudiantes mayores agradecen muchísimo: la impresión automática a doble cara. Cuando hay que imprimir resúmenes de historia o baterías de exámenes de 40 hojas la noche anterior, no tener que dar la vuelta al taco de folios evita errores de orden y ahorra la mitad del gasto en papel.",
+      "queryES": "epson ecotank et 2850",
+      "queryUS": "epson ecotank et 2850"
+    },
+    {
+      "name": "Canon PIXMA G3570 (G3170 en LatAm)",
+      "badge": "Mejor para Gráficos y Manualidades",
+      "bestFor": "Familias que imprimen muchas fotografías escolares, etiquetas y trabajos creativos a color",
+      "gradeLevel": "Primaria y Secundaria",
+      "priceRange": "160–210 € / USD",
+      "keySpecs": [
+        "Tanques recargables MegaTank con pantalla LCD monocroma",
+        "Soporte para papel fotográfico y cartulinas de hasta 265 g/m²",
+        "Cartucho de mantenimiento reemplazable por el usuario",
+        "Cabezales intercambiables de fácil acceso"
+      ],
+      "pros": [
+        "Excelente reproducción de color en fotografías y láminas escolares",
+        "Incluye caja de mantenimiento sustituible (absorbe tinta residual)",
+        "Cabezales y depósitos de fácil mantenimiento doméstico"
+      ],
+      "cons": [
+        "Sin impresión a doble cara automática",
+        "Algo más ruidosa al arrastrar papel desde la bandeja trasera"
+      ],
+      "analysis": "Canon compite directamente en el rango de precio de la HP Smart Tank 5105/580 con su serie MegaTank G3570/G3170. Destaca especialmente en trabajos escolares visuales donde se imprimen fotografías sin bordes o papeles más gruesos de manualidades, y añade el detalle de que las almohadillas de tinta residual vienen en un módulo extraíble que el usuario puede cambiar en dos minutos.",
+      "queryES": "canon pixma g3570",
+      "queryUS": "canon pixma g3170"
+    }
+  ],
+  "sections": [
+    {
+      "id": "calculo-real-ahorro-frente-a-cartuchos",
+      "heading": "Cuánto ahorra realmente frente a una impresora de cartuchos",
+      "level": 2,
+      "paragraphs": [
+        "Una impresora económica de 50 €/USD con cartuchos tradicionales suele incluir cartuchos de cortesía que se agotan en apenas 100 o 150 páginas. Cada juego completo de recambio original cuesta entre 35 y 50 €/USD, por lo que al imprimir 1.500 páginas escolares en un año se habrán gastado más de 250 € solo en tinta.",
+        "Con la HP Smart Tank 5105 o 580, las botellas incluidas en la caja rinden para varios cursos completos. Cuando finalmente toca reponer una botella de tinta negra GT53XL (135 ml), su coste ronda los 12–16 €/USD y vuelve a rendir unas 6.000 páginas."
+      ],
+      "bullets": [
+        "Ahorro estimado de entre 150 y 220 €/USD ya durante el primer curso escolar completo.",
+        "Ideal para imprimir fichas de Primaria, mapas de Geografía y dosieres a color sin miedo al gasto."
+      ]
+    },
+    {
+      "id": "instalacion-app-hp-smart-y-chromebooks",
+      "heading": "Configuración desde el móvil, Windows y Chromebooks escolares",
+      "level": 2,
+      "paragraphs": [
+        "El proceso inicial toma unos 15 minutos siguiendo las animaciones de la app HP Smart en el teléfono móvil. Tras llenar los cuatro tanques e insertar los dos cabezales (negro y tricolor), la impresora realiza una calibración imprimiendo una hoja que luego escaneas sobre el cristal para alinear los inyectores.",
+        "Un punto favorable es que no obliga a suscribirse al plan de pago HP Instant Ink: las botellas de tinta son propiedad del usuario y funcionan sin conexión ni cuotas mensuales. Además, es compatible de forma nativa con Google Chromebook mediante la misma red Wi-Fi."
+      ],
+      "callout": {
+        "label": "Importante sobre la garantía y tinta",
+        "text": "Utiliza siempre botellas originales HP GT53 / GT52 o de marca reconocida. El coste es tan bajo que ahorrar 3 euros con tinta genérica de dudosa densidad puede atascar los inyectores térmicos."
+      }
+    },
+    {
+      "id": "mantenimiento-para-que-no-se-seque-en-vacaciones",
+      "heading": "Mantenimiento básico para evitar cabezales secos en verano",
+      "level": 2,
+      "paragraphs": [
+        "Todas las impresoras de inyección de tinta —sean de tanque o de cartuchos— sufren si permanecen apagadas semanas seguidas en entornos cálidos. La buena práctica escolar consiste en imprimir al menos una hoja de prueba con color cada 10 o 15 días, incluso durante las vacaciones.",
+        "Además, conviene apagar la impresora siempre desde su botón de encendido frontal y nunca desconectarla directamente de la regleta, para que el carro aparque los cabezales en su estación de sellado."
+      ],
+      "table": {
+        "caption": "Coste estimado a 3 años (imprimiendo 1.200 páginas/año)",
+        "headers": [
+          "Concepto",
+          "Impresora cartuchos barata",
+          "HP Smart Tank 5105 / 580"
+        ],
+        "rows": [
+          [
+            "Compra inicial equipo",
+            "55 € / USD",
+            "170 € / USD"
+          ],
+          [
+            "Tinta durante 3 años (3.600 pág.)",
+            "420–540 € / USD",
+            "0 € (incluida en la caja)"
+          ],
+          [
+            "Coste total a 3 años",
+            "475–595 € / USD",
+            "170 € / USD"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "En Amazon España el modelo habitual es el HP Smart Tank 5105 (o su variante 5106/5107 en distinto color de carcasa, exactamente iguales por dentro). En Amazon US y Latinoamérica la referencia equivalente es la HP Smart Tank 580 (o 581/585). Si necesitas bandeja superior automática de escaneo (ADF) para escanear exámenes de 10 hojas del tirón, deberás subir al modelo Smart Tank 7005 / 7305.",
+      "Mide bien el espacio en el escritorio o estantería: al tener la alimentación de papel vertical en la parte trasera y la bandeja de salida delante, requiere algo más de profundidad libre que una impresora con casete inferior."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La HP Smart Tank 5105 / 580 necesita suscripción de pago para funcionar?",
+      "answer": "No. A diferencia de los modelos HP+ con cartuchos que bloquean el uso fuera de suscripción, las HP Smart Tank funcionan libremente con sus botellas de tinta recargables sin pagar cuotas mensuales ni exigir conexión permanente."
+    },
+    {
+      "question": "¿Cuál es la diferencia entre la HP Smart Tank 5105 y la 580?",
+      "answer": "Son esencialmente el mismo equipo multifunción adaptado a distintas regiones comerciales: la 5105 se distribuye en Europa/España y la 580 en Latinoamérica y otros mercados internacionales, utilizando incluso las mismas botellas de tinta GT53 y GT52."
+    },
+    {
+      "question": "¿Sirve para imprimir etiquetas adhesivas escolares y cartulinas?",
+      "answer": "Sí, admite papel adhesivo A4 para etiquetas escolares y cartulinas ligeras de hasta 180–200 g/m² cargadas desde la bandeja trasera vertical, seleccionando el tipo de papel adecuado en el controlador de impresión."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

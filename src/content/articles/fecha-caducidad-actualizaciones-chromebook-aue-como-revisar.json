@@ -1,0 +1,148 @@
+{
+  "id": 123,
+  "slug": "fecha-caducidad-actualizaciones-chromebook-aue-como-revisar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Fecha de Caducidad (AUE) de un Chromebook: Cómo Revisarla Antes",
+  "metaDescription": "Aprende a comprobar la política de 10 años de actualizaciones automáticas de Google para no comprar un Chromebook antiguo en oferta.",
+  "primaryKeyword": "fecha caducidad chromebook aue",
+  "secondaryKeywords": [
+    "fecha caducidad chromebook aue espana",
+    "fecha caducidad chromebook aue latinoamerica",
+    "guia fecha caducidad chromebook padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre fecha caducidad chromebook aue en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Acer Chromebook Spin 511"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria (ESO) y Bachillerato",
+    "budgetTier": "Evita perder 150–300 € en equipos obsoletos",
+    "compatibility": "Google ChromeOS (política oficial de 10 años de soporte)",
+    "durability": "Hasta 10 años desde el lanzamiento de la plataforma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1089,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La fecha de caducidad de actualizaciones automáticas (AUE, Auto Update Expiration) indica el último mes y año en que un Chromebook recibirá parches de seguridad de Google. Desde septiembre de 2023, Google ofrece 10 años de soporte desde el lanzamiento de la plataforma, pero muchas ofertas en Amazon o tiendas liquidan modelos fabricados en 2019 o 2020. Puedes revisarla en segundos desde Ajustes > Información de ChromeOS > Detalles adicionales.",
+  "sections": [
+    {
+      "id": "que-es-la-fecha-aue-y-por-que-importa",
+      "heading": "Qué es la fecha AUE de Google y por qué arruina falsas ofertas",
+      "level": 2,
+      "paragraphs": [
+        "Cuando buscas un portátil barato para el colegio en Amazon o en campañas de vuelta al cole, es habitual encontrar Chromebooks rebajados por debajo de los 180 euros o dólares. El problema oculto detrás de muchos de esos descuentos no es la memoria RAM ni el tamaño de pantalla, sino su fecha AUE (Auto Update Expiration).",
+        "A diferencia de Windows, donde puedes instalar actualizaciones mientras el hardware aguante, cada modelo de Chromebook tiene una fecha límite fijada por Google para recibir actualizaciones de seguridad, nuevas versiones de Chrome y compatibilidad con la consola de administración del colegio (Google Workspace for Education). Si un equipo caduca en dos años, el centro escolar puede bloquear su acceso a los exámenes digitales."
+      ],
+      "table": {
+        "caption": "Ejemplos reales de fecha AUE según año de lanzamiento de plataforma Chromebook",
+        "headers": [
+          "Año de lanzamiento del modelo",
+          "Ejemplo de procesador habitual",
+          "AUE garantizada (10 años)",
+          "Recomendación de compra escolar"
+        ],
+        "rows": [
+          [
+            "2018 o anterior",
+            "Intel Celeron N3350 / N4000 antiguos",
+            "2026–2028 o ya caducados",
+            "No comprar ni aunque cueste 120 €"
+          ],
+          [
+            "2020–2021",
+            "Intel Celeron N4020 / MediaTek MT8183",
+            "Junio 2029 – Junio 2031",
+            "Solo aceptable por debajo de 170 € para Primaria"
+          ],
+          [
+            "2022–2023",
+            "Intel Celeron N4500 / N5100 / N100",
+            "Junio 2032 – Junio 2033",
+            "Buena compra; cubre toda la ESO y Bachillerato"
+          ],
+          [
+            "2024–2026",
+            "Intel N100 / N200 / Core i3-N305 / Kompanio 520",
+            "Junio 2034 – Junio 2036",
+            "Compra óptima a largo plazo (8–10 años útiles)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-revisar-aue-antes-de-comprar",
+      "heading": "Cómo comprobar la fecha AUE antes de hacer clic en comprar",
+      "level": 2,
+      "paragraphs": [
+        "La mayoría de las fichas de producto en tiendas online no muestran la fecha AUE en el título. Para averiguarla antes de pagar, debes localizar el código exacto del modelo (por ejemplo, Acer Chromebook Spin 511 R753T o Lenovo IdeaPad Slim 3 14M868) en las especificaciones técnicas.",
+        "Una vez tengas el nombre completo o el número de pieza del fabricante, entra en la página oficial de ayuda de Google sobre Política de Actualización Automática, busca la marca (Acer, Asus, Dell, HP, Lenovo, Samsung) y localiza la línea exacta. Así sabrás si le quedan 8 años de vida útil o apenas 18 meses."
+      ],
+      "bullets": [
+        "En Amazon: revisa la sección 'Información del producto' -> 'Número de modelo del producto' antes de añadir al carrito.",
+        "En equipos reacondicionados: exige siempre el código exacto de generación; muchos lotes escolares vendidos de segunda mano proceden de colegios que los retiraron precisamente por cercanía del fin de soporte.",
+        "Desconfía de anuncios que solo indican 'Chromebook 11.6 pulgadas Celeron' sin detallar la generación del chip."
+      ]
+    },
+    {
+      "id": "como-mirar-aue-en-chromebook-que-ya-tienes",
+      "heading": "Cómo consultar la fecha exacta si ya tienes el Chromebook en casa",
+      "level": 2,
+      "paragraphs": [
+        "Si ya compraste el equipo (o el colegio te entregó uno en préstamo y quieres verificar su vigencia) puedes comprobar la fecha oficial directamente dentro del sistema operativo en menos de 20 segundos, sin instalar nada externo.",
+        "Esta comprobación también resulta muy útil durante el periodo de devolución de 30 días de Amazon: en cuanto saques el Chromebook de la caja y lo enciendas, sigue esta ruta para confirmar que no te enviaron una unidad antigua de almacén."
+      ],
+      "callout": {
+        "label": "Ruta paso a paso en ChromeOS",
+        "text": "1. Haz clic en el reloj (esquina inferior derecha) y abre el icono de engranaje (Ajustes). 2. En el menú lateral izquierdo, baja hasta 'Información de ChromeOS'. 3. Pulsa en 'Detalles adicionales'. Verás la línea exacta: 'Programa de actualizaciones: Este dispositivo recibirá actualizaciones automáticas de software y seguridad hasta [Mes y Año]'."
+      }
+    },
+    {
+      "id": "que-pasa-cuando-caduca-un-chromebook",
+      "heading": "Qué ocurre el día que un Chromebook alcanza su fecha de caducidad",
+      "level": 2,
+      "paragraphs": [
+        "El equipo no deja de encenderse ni se borran los archivos guardados, pero entra en una situación problemática para el entorno escolar. El navegador Chrome deja de actualizarse, lo que significa que con el paso de los meses páginas modernas como Google Classroom, Canva, plataformas editoriales (BlinkLearning, Santillana, McGraw Hill) o bancos digitales comienzan a mostrar advertencias de seguridad o incompatibilidades.",
+        "Peor aún es el impacto en exámenes controlados: las pruebas estandarizadas y los navegadores seguros (Kiosk mode) requieren versiones recientes de ChromeOS. Si el colegio administra el equipo mediante licencia educativa, es muy probable que restrinja el inicio de sesión de la cuenta escolar en dispositivos que superaron su fecha AUE."
+      ]
+    },
+    {
+      "id": "politica-10-anos-y-extension-soporte",
+      "heading": "La ampliación de Google a 10 años y qué modelos se benefician",
+      "level": 2,
+      "paragraphs": [
+        "Hasta 2023, la vida útil estándar de un Chromebook era de 6,5 a 8 años. En septiembre de 2023, Google anunció que todos los Chromebooks lanzados desde 2021 en adelante recibirían automáticamente 10 años de actualizaciones desde la fecha de lanzamiento de su plataforma de hardware.",
+        "Para los modelos fabricados en 2020 o antes, algunos recibieron ampliaciones opcionales que el usuario puede activar manualmente en 'Información de ChromeOS', aunque a costa de perder ciertas funciones de aplicaciones Android. Por eso, al equipar a un alumno de Primaria o Secundaria hoy, la regla de oro es elegir un modelo cuya fecha AUE supere como mínimo el año 2031."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La fecha AUE cuenta desde que compro el Chromebook o desde que se fabricó?",
+      "answer": "Cuenta desde el lanzamiento oficial de esa plataforma de hardware por parte del fabricante y Google, no desde la fecha de tu factura de compra. Si compras hoy un modelo lanzado en 2021, ya habrá consumido aproximadamente la mitad de sus 10 años de soporte."
+    },
+    {
+      "question": "¿Puedo alargar la vida de un Chromebook caducado instalando ChromeOS Flex?",
+      "answer": "En algunos modelos antiguos es posible desbloquear el firmware para instalar ChromeOS Flex o una distribución ligera de Linux, pero requiere conocimientos técnicos avanzados, anula el modo protegido de fábrica y no permite usar aplicaciones Android ni cuentas escolares gestionadas con políticas estrictas."
+    },
+    {
+      "question": "¿Un Chromebook con 4 GB de RAM y AUE hasta 2033 sirve para Secundaria?",
+      "answer": "En cuanto a seguridad y actualizaciones sí servirá hasta 2033, pero 4 GB de RAM resultan justos si el estudiante abre 15 pestañas, videollamadas y documentos pesados a la vez. Para Secundaria y Bachillerato es mucho más recomendable buscar modelos con 8 GB de RAM y procesador Intel N100 o equivalente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

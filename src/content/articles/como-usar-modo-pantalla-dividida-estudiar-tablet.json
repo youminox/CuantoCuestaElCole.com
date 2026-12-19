@@ -1,0 +1,162 @@
+{
+  "id": 302,
+  "slug": "como-usar-modo-pantalla-dividida-estudiar-tablet",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Cómo Usar Pantalla Dividida en iPad y Galaxy Tab para Estudiar",
+  "metaDescription": "Truco de productividad escolar para leer el libro de texto a la izquierda mientras se redactan apuntes o esquemas a la derecha.",
+  "primaryKeyword": "pantalla dividida ipad galaxy tab estudiar",
+  "secondaryKeywords": [
+    "pantalla dividida ipad galaxy tab estudiar espana",
+    "pantalla dividida ipad galaxy tab estudiar latinoamerica",
+    "guia pantalla dividida ipad padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre pantalla dividida ipad galaxy tab estudiar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Samsung Galaxy Tab S9 FE"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Función integrada gratuita",
+    "compatibility": "iPadOS (Split View) y Android / One UI (Samsung Multi Window)",
+    "durability": "Técnica de estudio aplicable todo el curso"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-10",
+  "publishedAt": "2027-04-10",
+  "updatedAt": "2027-04-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1164,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El modo de pantalla dividida permite abrir dos aplicaciones a la vez en horizontal: el libro digital o PDF escolar a la izquierda y el cuaderno de notas o procesador de textos a la derecha. En iPadOS se activa con el botón de tres puntos superior (Split View) y en equipos como la Samsung Galaxy Tab S9 FE arrastrando desde la barra de tareas o el panel lateral Edge.",
+  "sections": [
+    {
+      "id": "por-que-la-pantalla-dividida-mejora-la-comprension",
+      "heading": "Por qué ver dos aplicaciones a la vez evita distracciones escolares",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un alumno lee un tema en PDF y debe cambiar constantemente de aplicación para copiar definiciones, responder preguntas en Google Classroom o elaborar un mapa conceptual, pierde el hilo cada diez segundos. Ese salto continuo entre ventanas fatiga la memoria de trabajo y abre la puerta a distracciones con notificaciones o pestañas secundarias.",
+        "Al fijar el documento de consulta en la mitad izquierda y la hoja de trabajo en la derecha, la tablet funciona como un escritorio real con libro abierto y cuaderno al lado. En pantallas de 10,9 pulgadas o superiores, como la Samsung Galaxy Tab S9 FE o el iPad de décima generación, ambos paneles conservan un tamaño legible para trabajar en sesiones de cuarenta minutos."
+      ],
+      "bullets": [
+        "Elimina la necesidad de memorizar frases cortas mientras se cambia de pestaña.",
+        "Facilita comparar ejercicios resueltos del profesor con los intentos propios del estudiante.",
+        "Permite arrastrar capturas de gráficos o fórmulas directamente desde el libro hacia los apuntes."
+      ],
+      "callout": {
+        "label": "Orientación obligatoria",
+        "text": "Configura la tablet siempre en horizontal sobre su funda atril o soporte antes de dividir la pantalla; en vertical las columnas quedan demasiado estrechas para leer con comodidad."
+      }
+    },
+    {
+      "id": "pasos-exactos-en-ipad-y-galaxy-tab",
+      "heading": "Cómo activar la pantalla dividida en iPadOS y Samsung Galaxy Tab",
+      "level": 2,
+      "paragraphs": [
+        "Aunque cada fabricante usa nombres distintos, el gesto se aprende en dos minutos y conviene practicarlo junto al estudiante al inicio del trimestre. En iPadOS el menú superior central de tres puntos concentra todas las opciones de multitarea, mientras que en One UI de Samsung destacan la barra de tareas inferior y el gesto de deslizar dos dedos desde el borde lateral.",
+        "Además de repartir el espacio al cincuenta por ciento, ambos sistemas permiten ajustar la barra divisoria central al setenta-treinta. Esta proporción resulta muy útil cuando el libro de texto necesita mayor ancho para mapas o tablas de historia y el cuaderno derecho solo recoge palabras clave."
+      ],
+      "table": {
+        "caption": "Comparativa de activación y funciones multitarea en tablets escolares",
+        "headers": [
+          "Característica",
+          "Apple iPad (iPadOS)",
+          "Samsung Galaxy Tab (One UI)"
+        ],
+        "rows": [
+          [
+            "Nombre de la función",
+            "Split View y Slide Over",
+            "Multi Window (Pantalla dividida)"
+          ],
+          [
+            "Activación principal",
+            "Tocar los 3 puntos arriba > Split View",
+            "Arrastrar app desde barra inferior o panel Edge"
+          ],
+          [
+            "Proporciones disponibles",
+            "50/50 o 66/33 arrastrando el divisor",
+            "50/50, 70/30 y hasta 3 ventanas en modelos FE"
+          ],
+          [
+            "Guardar parejas de apps",
+            "No de forma nativa directa en inicio",
+            "Sí, mediante pares de aplicaciones en barra Edge"
+          ],
+          [
+            "Ventana flotante extra",
+            "Slide Over para calculadora o diccionario",
+            "Vista emergente redimensionable"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "combinaciones-de-apps-mas-utiles-por-asignatura",
+      "heading": "Combinaciones prácticas de aplicaciones según la asignatura",
+      "level": 2,
+      "paragraphs": [
+        "El verdadero provecho aparece al emparejar herramientas pensadas para cada materia. En Ciencias o Matemáticas, abrir el libro digital o los apuntes del aula virtual a la izquierda junto a Samsung Notes, Goodnotes o Notability a la derecha permite resolver problemas a mano con el lápiz óptico sin gastar hojas en borradores desordenados.",
+        "En asignaturas bilingües de España y Latinoamérica, resulta muy eficaz combinar una lectura en inglés a la izquierda con un diccionario bilingüe o un documento de vocabulario propio a la derecha. Así el estudiante anota términos nuevos en contexto sin abandonar el párrafo que está analizando."
+      ],
+      "bullets": [
+        "Lengua e Historia: PDF del tema a la izquierda + esquema en documento o app de notas a la derecha.",
+        "Matemáticas y Física: guía de ejercicios a la izquierda + pizarra digital con cuadrícula y calculadora flotante.",
+        "Idiomas: audio o transcripción en navegador a la izquierda + ficha de respuestas en Google Docs a la derecha."
+      ]
+    },
+    {
+      "id": "ajustes-de-ergonomia-y-teclado-para-no-forzar-la-vista",
+      "heading": "Ajustes visuales y accesorios para aprovechar las dos mitades",
+      "level": 2,
+      "paragraphs": [
+        "Al dividir una pantalla de 11 pulgadas en dos zonas, los menús de las aplicaciones se comprimen y las barras de herramientas pueden restar espacio útil al texto. Conviene activar el modo de lectura o vista compacta dentro del visor de PDF y subir ligeramente el tamaño de fuente en el procesador de textos para no acercar la cara al cristal.",
+        "Si el estudiante va a redactar resúmenes largos en la mitad derecha, acoplar un teclado Bluetooth ligero libera la parte inferior de la pantalla que normalmente ocupa el teclado táctil en pantalla. Sin ese teclado virtual tapando media tablet, ambas ventanas conservan casi toda su altura visible."
+      ],
+      "callout": {
+        "label": "Truco con el lápiz óptico",
+        "text": "Tanto con el S Pen en Galaxy Tab como con Apple Pencil en iPad, puedes seleccionar una gráfica del libro izquierdo, mantener pulsado y soltarla directamente dentro de la nota abierta a la derecha."
+      }
+    },
+    {
+      "id": "limites-de-la-multitarea-y-control-parental",
+      "heading": "Cuándo conviene limitar ventanas y activar modos de concentración",
+      "level": 2,
+      "paragraphs": [
+        "Tener capacidad multitarea no significa abrir tres ventanas a la vez con música, mensajería y deberes. En alumnos de primaria alta y primeros cursos de secundaria, la regla saludable es trabajar máximo con dos aplicaciones estrictamente académicas mientras dura el bloque de estudio.",
+        "Configurar un modo de concentración en iPadOS o un modo Estudio en Samsung bloquea notificaciones entrantes y oculta aplicaciones de ocio en la pantalla de inicio durante la tarde. De esta manera, la pantalla dividida cumple su función de herramienta ordenada sin convertirse en una fuente de interrupciones."
+      ],
+      "bullets": [
+        "Desactivar las ventanas emergentes de mensajería mientras el modo Estudio esté activo.",
+        "Cerrar todas las pestañas de juegos o vídeo antes de iniciar los deberes.",
+        "Guardar pares de estudio frecuentes en la barra Edge de Samsung para abrir el entorno con un solo toque."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las aplicaciones educativas funcionan en pantalla dividida?",
+      "answer": "La gran mayoría sí, incluidos navegadores, Google Classroom, Docs, Word, lectores de PDF, Goodnotes y Samsung Notes. Algunas plataformas editoriales muy antiguas o juegos educativos fuerzan la pantalla completa y bloquean la división, aunque en One UI suele existir un ajuste en Labs para forzar múltiples ventanas."
+    },
+    {
+      "question": "¿Hace falta una tablet muy cara para usar Split View o Multi Window sin tirones?",
+      "answer": "No hace falta un modelo profesional, pero sí al menos 4 GB o preferiblemente 6 GB de memoria RAM para que el sistema no recargue la aplicación izquierda cada vez que escribes en la derecha. Equipos de gama media como el iPad de 10ª generación o la Galaxy Tab S9 FE manejan dos apps escolares con soltura."
+    },
+    {
+      "question": "¿Es mejor estudiar con pantalla dividida en tablet o en portátil?",
+      "answer": "Para leer libros digitales, subrayar PDF y resolver ejercicios a mano con lápiz óptico, la tablet dividida resulta muy cómoda y ligera. En cambio, para redactar monografías largas con varias pestañas de investigación y tablas complejas, un portátil o Chromebook de 14 pulgadas ofrece mayor amplitud visual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

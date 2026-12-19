@@ -1,0 +1,143 @@
+{
+  "id": 74,
+  "slug": "como-usar-google-family-link-en-tablet-android-escolar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Cómo Configurar Google Family Link en una Tablet Android Escolar",
+  "metaDescription": "Tutorial paso a paso para crear una cuenta infantil supervisada, establecer horarios de descanso y aprobar descargas educativas.",
+  "primaryKeyword": "google family link tablet escolar",
+  "secondaryKeywords": [
+    "google family link tablet escolar espana",
+    "google family link tablet escolar latinoamerica",
+    "guia google family link padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre google family link tablet escolar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Lenovo Tab M11"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria (6 a 14 años)",
+    "budgetTier": "Herramienta oficial gratuita de Google",
+    "compatibility": "Tablets Android (Lenovo, Samsung, Xiaomi, etc.)",
+    "durability": "Control parental permanente hasta mayoría de edad digital"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-24",
+  "publishedAt": "2026-12-24",
+  "updatedAt": "2026-12-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 958,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Configurar Google Family Link en una tablet Android escolar requiere crear una cuenta de Google infantil durante el encendido inicial del dispositivo y vincularla al grupo familiar del padre o madre. De este modo podrás aprobar cada aplicación descargada desde Play Store, fijar límites diarios de tiempo, programar la hora de dormir y bloquear juegos durante el horario de estudio sin gastar dinero en apps de terceros.",
+  "sections": [
+    {
+      "id": "requisitos-previos-antes-de-encender-tablet",
+      "heading": "Qué necesitas antes de encender la tablet Android por primera vez",
+      "level": 2,
+      "paragraphs": [
+        "El error más común al regalar o estrenar una tablet escolar como la Lenovo Tab M11 o una Samsung Galaxy Tab es configurarla con la cuenta Gmail del padre o de la madre para salir del paso. Si haces eso, el menor tendrá acceso libre a tu correo, a tus tarjetas guardadas en Google Pay y no podrás aplicar restricciones reales de Family Link.",
+        "Antes de empezar, ten a mano tu propio teléfono móvil (Android o iPhone) con la aplicación gratuita Google Family Link instalada y una conexión Wi-Fi estable. Si la tablet ya fue configurada con una cuenta de adulto, lo más limpio es restablecerla de fábrica desde Ajustes antes de empezar."
+      ],
+      "bullets": [
+        "Teléfono del padre/madre con cuenta de Google propia y app Family Link descargada.",
+        "La tablet Android recién sacada de la caja o restablecida de fábrica.",
+        "Si el colegio asigna una cuenta corporativa (@colegio.edu), consúltalo antes porque las cuentas educativas tienen su propia gestión."
+      ]
+    },
+    {
+      "id": "pasos-vinculacion-cuenta-infantil",
+      "heading": "Paso a paso para crear la cuenta supervisada en la tablet",
+      "level": 2,
+      "paragraphs": [
+        "Enciende la tablet, conéctala al Wi-Fi y, cuando pida iniciar sesión con Google, pulsa en 'Crear cuenta > Para mi hijo'. Introduce el nombre y la fecha de nacimiento real del estudiante. Al ser menor de la edad mínima legal (14 años en España, 13 en muchos países de Latinoamérica y EE. UU.), el sistema pedirá obligatoriamente el correo y contraseña del adulto responsable.",
+        "Durante el asistente deberás confirmar el consentimiento parental (a veces mediante un código o verificación simbólica sin coste) y elegir qué aplicaciones preinstaladas permanecerán activas. Al finalizar, la tablet quedará vinculada automáticamente al panel de Family Link de tu teléfono."
+      ],
+      "callout": {
+        "label": "Compatibilidad con cuentas del colegio",
+        "text": "En tablets supervisadas con Family Link, Google permite añadir una cuenta escolar de Google Workspace for Education como perfil secundario si activas esa opción en el panel parental, pero algunas apps escolares funcionan mejor manteniendo un perfil separado si el centro usa MDM."
+      }
+    },
+    {
+      "id": "limites-tiempo-y-aplicaciones-ilimitadas",
+      "heading": "Cómo configurar horarios de estudio, descanso y apps siempre activas",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la app Family Link en tu móvil, entra en la pestaña 'Controles > Límites diarios' para establecer cuántas horas totales puede usarse la tablet entre semana y los fines de semana, y activa 'Hora de dormir' (por ejemplo, de 21:00 a 07:30) para que la pantalla se bloquee automáticamente por la noche.",
+        "Un truco imprescindible para estudiantes es marcar las aplicaciones escolares como 'Siempre permitidas' (como la calculadora, el diccionario, el lector de PDFs o Google Classroom). Así, aunque el niño agote sus 45 minutos diarios de ocio, podrá seguir consultando los deberes sin pedirte desbloqueos constantes."
+      ],
+      "table": {
+        "caption": "Configuración recomendada de Family Link por etapa escolar",
+        "headers": [
+          "Ajuste en Family Link",
+          "Primaria (6–11 años)",
+          "Secundaria (12–14 años)"
+        ],
+        "rows": [
+          [
+            "Aprobación de Play Store",
+            "Todo el contenido (incluidas apps gratis)",
+            "Solo compras o apps mayores de 12 años"
+          ],
+          [
+            "Límite diario de pantalla",
+            "45 a 60 min (excluyendo apps de estudio)",
+            "90 min + apps escolares siempre permitidas"
+          ],
+          [
+            "Hora de dormir (bloqueo)",
+            "20:30 a 07:30",
+            "21:30 a 07:00"
+          ],
+          [
+            "Filtros en Chrome y YouTube",
+            "Sitios aprobados o filtro SafeSearch + YouTube Kids",
+            "SafeSearch activado + YouTube supervisado"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control-de-descargas-y-navegacion-segura",
+      "heading": "Aprobar descargas desde tu móvil y filtrar búsquedas escolares",
+      "level": 2,
+      "paragraphs": [
+        "Cada vez que el estudiante intente instalar una aplicación desde Google Play Store —incluso si es gratuita como Duolingo o Kahoot—, aparecerá una notificación en tu teléfono móvil para que la apruebes o rechaces con un toque.",
+        "En el apartado 'Restricciones de contenido > Google Chrome', recomendamos activar la opción 'Intentar bloquear sitios explícitos' y habilitar SafeSearch en las búsquedas. Esto protege al alumno cuando investiga trabajos de Ciencias o Historia sin bloquear páginas educativas legítimas como Wikipedia o enciclopedias escolares."
+      ]
+    },
+    {
+      "id": "que-pasa-cuando-el-nino-cumple-la-edad-minima",
+      "heading": "Qué ocurre cuando el alumno cumple 13 o 14 años",
+      "level": 2,
+      "paragraphs": [
+        "Según la legislación de protección de datos de cada país (14 años en España, 13 años en México, Colombia, Argentina o EE. UU.), Google envía un aviso cuando el menor alcanza la edad mínima legal permitida para gestionar su propia cuenta.",
+        "En ese momento el adolescente puede optar por asumir el control de su cuenta o mantener la supervisión de Family Link de mutuo acuerdo con sus padres. Si desactiva la supervisión sin permiso, recibirás una notificación inmediata en tu teléfono para poder hablarlo en casa y establecer normas pactadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo supervisar una tablet Android de mi hijo desde mi iPhone?",
+      "answer": "Sí. La aplicación Google Family Link para padres está disponible gratuitamente tanto en Google Play Store (Android) como en la App Store (iPhone e iPad), con exactamente las mismas funciones de bloqueo y aprobación."
+    },
+    {
+      "question": "¿Family Link funciona si la tablet está sin conexión a internet?",
+      "answer": "Sí, los límites diarios de tiempo y la hora de dormir se guardan localmente en la tablet, por lo que seguirá bloqueándose aunque el niño desconecte el Wi-Fi. Solo necesitarás internet para enviar cambios nuevos desde tu móvil o aprobar descargas."
+    },
+    {
+      "question": "¿Se puede usar la misma tablet para dos hermanos con perfiles distintos?",
+      "answer": "Algunas tablets Android permiten múltiples usuarios, pero Google Family Link tiene restricciones cuando conviven varias cuentas infantiles supervisadas en un mismo dispositivo. Lo más estable para evitar conflictos de permisos es mantener una cuenta infantil principal por tablet."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

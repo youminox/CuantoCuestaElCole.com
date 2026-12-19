@@ -1,0 +1,162 @@
+{
+  "id": 201,
+  "slug": "seguro-escolar-para-portatil-o-tablet-cuando-conviene",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Seguro para Laptop o Tablet Escolar: Cuándo Conviene Contratarlo",
+  "metaDescription": "Comparativa entre seguros del colegio, póliza de hogar y garantías ampliadas frente a rotura de pantalla y robo en trayectos.",
+  "primaryKeyword": "seguro portatil escolar cuando conviene",
+  "secondaryKeywords": [
+    "seguro portatil escolar cuando conviene espana",
+    "seguro portatil escolar cuando conviene latinoamerica",
+    "guia seguro portatil escolar padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre seguro portatil escolar cuando conviene en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Apple MacBook Air M3"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Equipos desde 350 € / USD",
+    "compatibility": "AppleCare+, póliza de hogar, seguro escolar",
+    "durability": "Cobertura de 2 a 4 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-21",
+  "publishedAt": "2027-02-21",
+  "updatedAt": "2027-02-21",
+  "readTime": "7 min de lectura",
+  "wordCount": 1288,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Contratar un seguro específico para el portátil o tablet escolar solo compensa cuando el equipo supera los 450–500 € o USD, viaja a diario en transporte público o pertenece a alumnos menores de 13 años con alto riesgo de caídas. Para Chromebooks básicos de menos de 300 €, suele ser más rentable invertir en una funda rígida y revisar si el seguro de hogar ya cubre daños accidentales.",
+  "sections": [
+    {
+      "id": "riesgos-reales-entorno-escolar",
+      "heading": "Qué siniestros ocurren de verdad en el aula y los trayectos",
+      "level": 2,
+      "paragraphs": [
+        "La garantía legal del fabricante cubre exclusivamente defectos de fabricación, nunca caídas desde el pupitre, golpes dentro de la mochila ni derrames de agua de la botella térmica. En colegios bilingües e institutos con programa BYOD (Bring Your Own Device), la rotura de pantalla y las bisagras forzadas concentran más del 70 % de las incidencias técnicas durante el curso.",
+        "Antes de pagar una prima anual, conviene distinguir el perfil de uso. Un adolescente de Bachillerato que cuida su portátil y va en coche al centro corre un riesgo muy distinto al de un alumno de quinto de Primaria que cambia de aula cuatro veces al día cargando la mochila entre empujones en el pasillo o en el autobús escolar."
+      ],
+      "bullets": [
+        "Rotura de panel LCD o OLED: la reparación de un MacBook Air o iPad moderno oscila entre 220 € y 550 € / USD fuera de garantía.",
+        "Derrames de líquidos: el agua o el zumo en el teclado suelen dañar la placa base, haciendo inviable la reparación en equipos económicos.",
+        "Hurto sin violencia vs. robo con intimidación: la mayoría de pólizas excluyen el extravío o el hurto por descuido en el patio o la biblioteca."
+      ]
+    },
+    {
+      "id": "comparativa-tipos-cobertura",
+      "heading": "Seguro del colegio, póliza de hogar o AppleCare+: qué cubre cada opción",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias pagan dos veces por la misma cobertura sin saberlo. En España y varios países de Latinoamérica, las pólizas multirriesgo de hogar de gama media y alta incluyen una cláusula de desplazamiento temporal o daño accidental de equipos portátiles, aunque casi siempre aplican una franquicia de entre 60 € y 150 € por siniestro.",
+        "Por otro lado, los seguros ofrecidos directamente por el colegio o por aseguradoras especializadas en tecnología educativa (como Garante, Protege tu Tablet o coberturas de Amazon Protect y AppleCare+) eliminan o reducen la franquicia y ofrecen equipo de sustitución para que el estudiante no pierda días de clase."
+      ],
+      "table": {
+        "caption": "Comparativa de coberturas habituales para portátiles y tablets escolares",
+        "headers": [
+          "Tipo de cobertura",
+          "Coste anual orientativo",
+          "Cubre rotura accidental",
+          "Cubre robo fuera de casa",
+          "Franquicia habitual"
+        ],
+        "rows": [
+          [
+            "Seguro de hogar ampliado",
+            "0–45 € extra al año",
+            "Solo si incluye todo riesgo",
+            "Sí, robo con fuerza o violencia",
+            "60–150 € / USD"
+          ],
+          [
+            "Póliza del colegio / AMPA",
+            "35–75 € / USD al año",
+            "Sí, pantalla y líquidos",
+            "Según póliza (a veces solo en centro)",
+            "0–50 € / USD"
+          ],
+          [
+            "AppleCare+ (iPad / MacBook)",
+            "40–100 € / USD al año",
+            "Sí, ilimitados incidentes",
+            "No (salvo plan Robo y Pérdida)",
+            "29–99 € / USD según daño"
+          ],
+          [
+            "Seguro tienda / Amazon Protect",
+            "30–85 € / USD (2–3 años)",
+            "Sí, caída y líquidos",
+            "Opcional en planes superiores",
+            "0–40 € / USD"
+          ]
+        ]
+      },
+      "callout": {
+        "label": "Revisa la letra pequeña",
+        "text": "Si tu póliza de hogar exige factura a nombre del tomador y número de serie registrado, guarda el PDF de compra de Amazon y anota el serial del portátil el mismo día que llega a casa."
+      }
+    },
+    {
+      "id": "calculo-rentabilidad-segun-equipo",
+      "heading": "La regla del 20 %: cuándo compensa pagar un seguro y cuándo no",
+      "level": 2,
+      "paragraphs": [
+        "Desde el punto de vista financiero, asegurar un Chromebook de 240 € pagando 60 € anuales más 40 € de franquicia carece de sentido: en dos años habrás desembolsado casi la mitad del valor de un equipo nuevo. En ese rango de precio, el dinero se aprovecha mucho mejor comprando una funda semirrígida EVA de 20 € y un protector de pantalla de cristal templado.",
+        "La ecuación cambia radicalmente con equipos de 700 € a 1.300 € como un Apple MacBook Air M3, un iPad con teclado Logitech o un portátil de arquitectura ligera exigido en Bachillerato Internacional. En estos casos, una sola caída en el recreo puede suponer una factura de reparación equivalente al 40 % del ordenador, por lo que una cobertura de 70–90 € al año actúa como un cortafuegos real para el presupuesto familiar."
+      ],
+      "bullets": [
+        "Equipo menor de 350 € / USD: no asegurar; priorizar funda acolchada con bordes reforzados y copia de seguridad en la nube.",
+        "Equipo entre 350 € y 700 € / USD: asegurar solo el primer año si el alumno cursa Primaria o 1.º de Secundaria.",
+        "Equipo superior a 700 € / USD: contratar cobertura accidental (como AppleCare+ o extensión del fabricante) durante al menos dos cursos."
+      ]
+    },
+    {
+      "id": "requisitos-colegios-latam-espana",
+      "heading": "Particularidades en colegios privados de España y Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "En colegios privados de Madrid, Barcelona, Bogotá, Ciudad de México o Santiago que trabajan con flotas gestionadas bajo MDM (Mobile Device Management), el centro suele ofrecer un seguro colectivo obligatorio o altamente recomendado incluido en la matrícula anual. Suele tener mejores condiciones que una póliza individual porque negocian volumen y gestionan directamente el dispositivo de préstamo mientras dura la reparación.",
+        "En cambio, cuando la familia compra el portátil libremente en Amazon o grandes superficies, conviene verificar si la escuela exige certificado de cobertura para autorizar el uso en excursiones o campamentos académicos. En muchos centros bilingües de Latinoamérica, la póliza de accidentes escolares no cubre bienes materiales del alumno, por lo que el portátil queda totalmente descubierto salvo que se contrate un anexo específico."
+      ]
+    },
+    {
+      "id": "medidas-preventivas-sin-coste",
+      "heading": "Hábitos que reducen el riesgo de avería sin gastar en primas",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la póliza, la mayoría de roturas escolares son evitables con tres reglas sencillas en casa. La primera es prohibir llevar la botella de agua en el mismo compartimento principal donde viaja el portátil o la tablet: incluso las botellas térmicas con tapón de rosca pueden quedar mal cerradas tras el recreo.",
+        "La segunda es exigir que el estudiante cierre siempre la tapa del portátil sin dejar lápices, auriculares o reglas sobre el teclado, un descuido clásico que parte la pantalla al instante al meter el equipo en la mochila. Por último, activar el cifrado de disco y el rastreo ('Buscar mi Mac/iPad' o 'Encontrar mi dispositivo') permite bloquear el equipo de forma remota si se olvida en una ruta escolar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El seguro de hogar cubre el portátil de mi hijo si se rompe en el colegio?",
+      "answer": "Depende de la póliza contratada. Los seguros de hogar básicos solo cubren daños dentro de la vivienda por incendio, agua o robo. Para que cubra una caída en el instituto o en el autobús escolar necesitas tener contratada explícitamente la cobertura de 'daños accidentales fuera del hogar' o 'objetos portátiles', y asumir la franquicia estipulada."
+    },
+    {
+      "question": "¿Conviene contratar AppleCare+ para un iPad o MacBook escolar?",
+      "answer": "Sí resulta recomendable en iPads de Primaria sin funda teclado robusta y en portátiles MacBook Air para Secundaria o Bachillerato. Aunque tiene franquicia por reparación (29 € en iPad y 99 € en pantalla de MacBook aproximadamente), el reemplazo de un panel roto fuera de garantía triplica ese importe."
+    },
+    {
+      "question": "¿Qué diferencia hay entre hurto y robo en un seguro para portátil?",
+      "answer": "El robo implica fuerza en las cosas (por ejemplo, forzar una taquilla cerrada con candado) o intimidación sobre el estudiante. El hurto es la sustracción sin violencia ni fuerza cuando el alumno deja la mochila desatendida en el patio o la biblioteca. Casi ningún seguro escolar básico cubre el hurto por descuido."
+    },
+    {
+      "question": "¿Puedo asegurar un portátil escolar comprado de segunda mano o reacondicionado?",
+      "answer": "Las aseguradoras tecnológicas y las garantías ampliadas de Amazon suelen exigir que el producto sea nuevo o reacondicionado certificado con factura reciente (normalmente dentro de los primeros 30 a 60 días desde la compra). Si lo compras entre particulares, solo podrás ampararlo bajo una póliza de hogar declarando su valor."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

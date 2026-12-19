@@ -1,0 +1,165 @@
+{
+  "id": 43,
+  "slug": "como-configurar-control-parental-windows-chromebook-escolar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Cómo Configurar Control Parental en Chromebook y Windows Escolar",
+  "metaDescription": "Paso a paso con Google Family Link y Microsoft Family Safety para limitar horarios, filtrar webs y evitar distracciones durante el estudio.",
+  "primaryKeyword": "control parental chromebook windows escolar",
+  "secondaryKeywords": [
+    "control parental chromebook windows escolar espana",
+    "control parental chromebook windows escolar latinoamerica",
+    "guia control parental chromebook padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre control parental chromebook windows escolar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Lenovo IdeaPad Slim 3 Chromebook"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Familias con hijos de 7 a 15 años en Primaria y ESO",
+    "budgetTier": "Gratuito (Google Family Link y Microsoft Family Safety)",
+    "compatibility": "Chromebooks (ChromeOS) y portátiles Windows 10/11",
+    "durability": "Acompañamiento digital gradual hasta Bachillerato"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "6 min de lectura",
+  "wordCount": 1124,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para configurar el control parental en un Chromebook se utiliza Google Family Link vinculando la cuenta personal del menor con la del padre/madre, mientras que en Windows 11 se emplea Microsoft Family Safety creando una cuenta infantil de Microsoft sin permisos de administrador. Ambos sistemas gratuitos permiten fijar horarios de descanso nocturno, aprobar aplicaciones y filtrar sitios web desde el móvil.",
+  "sections": [
+    {
+      "id": "regla-oro-cuenta-administrador-vs-cuenta-menor",
+      "heading": "El primer paso imprescindible: separar la cuenta del padre de la del estudiante",
+      "level": 2,
+      "paragraphs": [
+        "El fallo más común al estrenar un portátil escolar es configurarlo con la cuenta del propio niño como 'Administrador' del equipo o dejar la sesión abierta con la cuenta del adulto. Si el menor tiene privilegios de administrador en Windows, podrá desinstalar programas, cambiar la hora del sistema o crear un usuario paralelo sin restricciones en cuestión de minutos.",
+        "La regla básica funciona igual en ChromeOS y en Windows: primero inicia el equipo con la cuenta del padre o madre como administrador principal, y después añade al estudiante como usuario estándar supervisado."
+      ],
+      "bullets": [
+        "Nunca entregues al menor la contraseña de la cuenta administradora.",
+        "Desactiva la cuenta de 'Invitado' en la configuración del sistema para que no pueda navegar sin registro.",
+        "En colegios con cuenta escolar (@colegio.edu), recuerda que Family Link gestiona la cuenta personal, mientras que el colegio controla las políticas de su propia cuenta educativa."
+      ]
+    },
+    {
+      "id": "paso-a-paso-google-family-link-en-chromebook",
+      "heading": "Cómo activar Google Family Link en un Chromebook paso a paso",
+      "level": 2,
+      "paragraphs": [
+        "Los Chromebooks (como el Lenovo IdeaPad Slim 3 Chromebook) se integran de forma nativa con Google Family Link, una aplicación gratuita que los padres manejan cómodamente desde su propio teléfono Android o iPhone.",
+        "Para que funcione, la cuenta principal del Chromebook debe ser la cuenta supervisada de Google del menor, vinculada al grupo familiar de los padres."
+      ],
+      "bullets": [
+        "Paso 1: Instala la app Google Family Link en tu móvil y crea un grupo familiar con una cuenta Google supervisada para tu hijo.",
+        "Paso 2: Enciende el Chromebook e inicia sesión con la cuenta Google del menor (o añádela desde Ajustes > Cuentas).",
+        "Paso 3: En el móvil del padre/madre, entra en Family Link > Controles > Límites diarios para fijar las horas máximas de uso o el bloqueo nocturno automático (por ejemplo, de 21:30 a 07:30).",
+        "Paso 4: En 'Restricciones de contenido > Google Chrome', elige 'Intentar bloquear sitios explícitos' o configura una lista blanca de páginas educativas en niños pequeños.",
+        "Paso 5: En Ajustes del Chromebook (como propietario), desactiva la navegación en modo Invitado para cerrar ese atajo."
+      ],
+      "callout": {
+        "label": "Qué pasa si el colegio usa su propia cuenta Google",
+        "text": "Si el centro educativo obliga a iniciar sesión en el Chromebook directamente con la cuenta corporativa del colegio, el administrador informático del colegio ya bloquea juegos y YouTube durante la jornada, pero no suele aplicar límites de horario nocturno en casa. En ese caso, configura el control horario directamente en el router Wi-Fi de casa."
+      }
+    },
+    {
+      "id": "paso-a-paso-microsoft-family-safety-en-windows",
+      "heading": "Cómo configurar Microsoft Family Safety en un portátil con Windows 11",
+      "level": 2,
+      "paragraphs": [
+        "Windows 11 incluye de serie el panel de Microsoft Family Safety, que permite controlar tanto el tiempo frente a la pantalla como las aplicaciones permitidas (por ejemplo, limitar videojuegos mientras se deja abierto Word, Chrome o Teams para hacer deberes).",
+        "Asegúrate de que tu hijo no conoce el PIN ni la contraseña de tu usuario administrador de Windows."
+      ],
+      "bullets": [
+        "Paso 1: Entra en account.microsoft.com/family con tu cuenta Microsoft y pulsa 'Agregar a un miembro de la familia' eligiendo la opción 'Miembro' (menor).",
+        "Paso 2: En el portátil Windows, ve a Configuración > Cuentas > Familia y añade la cuenta de tu hijo para que inicie sesión en el equipo.",
+        "Paso 3: Desde la web o app móvil de Microsoft Family Safety, activa 'Filtros web y de búsqueda' (bloquea automáticamente navegadores alternativos no supervisados como Firefox o Opera si quieres que use Edge filtrado).",
+        "Paso 4: Configura 'Límites de aplicaciones y juegos' y el 'Horario de pantalla' para bloquear el inicio de sesión a la hora de dormir."
+      ]
+    },
+    {
+      "id": "comparativa-family-link-vs-family-safety",
+      "heading": "Comparativa rápida: Google Family Link vs Microsoft Family Safety",
+      "level": 2,
+      "paragraphs": [
+        "Ambos ecosistemas gratuitos cubren muy bien las necesidades escolares básicas sin tener que pagar suscripciones de terceros. La tabla siguiente resume sus capacidades principales."
+      ],
+      "table": {
+        "caption": "Funciones de control parental integradas en Chromebook y Windows 11",
+        "headers": [
+          "Función de control",
+          "Google Family Link (Chromebook)",
+          "Microsoft Family Safety (Windows 11)"
+        ],
+        "rows": [
+          [
+            "Coste de la herramienta",
+            "100 % gratuita",
+            "Gratuita (funciones básicas completas)"
+          ],
+          [
+            "Bloqueo horario nocturno",
+            "Sí, desde la app móvil",
+            "Sí, por días de la semana y franjas"
+          ],
+          [
+            "Filtro de páginas web",
+            "Sí, en Chrome",
+            "Sí, en Microsoft Edge (bloquea otros navegadores)"
+          ],
+          [
+            "Aprobación para instalar apps",
+            "Sí (Play Store y extensiones)",
+            "Sí (Microsoft Store y bloqueo de .exe sin admin)"
+          ],
+          [
+            "Informes semanales de actividad",
+            "Sí, por aplicación y tiempo",
+            "Sí, por correo semanal y en la app"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "acompanamiento-mas-alla-del-filtro",
+      "heading": "Más allá del filtro: hábitos digitales que funcionan mejor a partir de los 13 años",
+      "level": 2,
+      "paragraphs": [
+        "Las herramientas técnicas son un apoyo imprescindible entre los 7 y los 12 años, pero a partir de Secundaria los adolescentes aprenden rápido a buscar alternativas si perciben la supervisión como una vigilancia policial. En esa etapa funciona mejor combinar límites claros (como dejar los portátiles cargando fuera del dormitorio por la noche) con acuerdos transparentes sobre el tiempo de estudio frente al ocio.",
+        "Revisar juntos de vez en cuando las extensiones instaladas en el navegador y colocar el escritorio de estudio en una zona común o con la puerta abierta reduce mucho más las distracciones que cualquier bloqueo agresivo que impida cargar una web de trabajo escolar."
+      ],
+      "bullets": [
+        "Evita que el portátil duerma dentro de la habitación del estudiante.",
+        "Usa extensiones de enfoque (modo concentración) durante bloques de 25 minutos de estudio.",
+        "Asegúrate de no bloquear por error dominios educativos que necesite para entregar tareas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Puedo usar Google Family Link en un portátil con Windows 11?",
+      "answer": "No de forma nativa a nivel de sistema operativo. Family Link controla Android y Chromebooks (ChromeOS). Para supervisar un ordenador con Windows 11 debes utilizar Microsoft Family Safety, que también es gratuito y tiene app para móvil."
+    },
+    {
+      "question": "¿El control parental bloquea también las tareas escolares si se acaba el tiempo?",
+      "answer": "Si fijas un límite de horas globales, al cumplirse el tope el equipo se bloqueará aunque esté redactando un trabajo. En esos casos, puedes conceder 15 o 30 minutos extra al instante desde la app móvil de Family Link o Family Safety sin levantarte del sofá."
+    },
+    {
+      "question": "¿Conviene pagar un antivirus con control parental aparte?",
+      "answer": "Para la mayoría de familias no hace falta. Windows Defender junto con Microsoft Family Safety, o la seguridad nativa de ChromeOS con Family Link, ofrecen protección sólida sin ralentizar portátiles escolares de gama básica o media."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "id": 139,
+  "slug": "distribucion-normal-y-binomial-en-calculadora-cientifica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Calcular Distribución Normal y Binomial en Calculadora Escolar",
+  "metaDescription": "Paso a paso de probabilidad y estadística en Casio ClassWiz y TI-Nspire para bachillerato de ciencias y ciencias sociales.",
+  "primaryKeyword": "distribucion normal binomial calculadora",
+  "secondaryKeywords": [
+    "distribucion normal binomial calculadora espana",
+    "distribucion normal binomial calculadora latinoamerica",
+    "guia distribucion normal binomial padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre distribucion normal binomial calculadora en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-991SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "2.º de Bachillerato (Ciencias y CC.SS.), EvAU / Selectividad e IB",
+    "budgetTier": "Disponible en calculadoras desde 28–38 € (Casio fx-991SP CW)",
+    "compatibility": "Casio ClassWiz (fx-991SP X / CW) y Texas Instruments TI-Nspire CX II-T",
+    "durability": "Ahorra hasta 15 minutos en exámenes de Matemáticas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-23",
+  "publishedAt": "2027-01-23",
+  "updatedAt": "2027-01-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 1035,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Las calculadoras científicas avanzadas aprobadas para EvAU como la Casio fx-991SP CW (y gráficas como la TI-Nspire CX II-T) calculan directamente probabilidades de distribución Binomial y Normal sin usar tablas impresas. En Casio ClassWiz entra en el menú 'Distribución' (HOME > Distribución) y elige 'Binomial PD' para valores puntuales P(X=k), 'Binomial CD' para acumulados P(X≤k) o 'Normal CD' especificando límite inferior, superior, desviación típica (σ) y media (μ).",
+  "sections": [
+    {
+      "id": "modelos-que-si-tienen-distribuciones-y-modelos-que-no",
+      "heading": "Qué calculadoras escolares tienen el menú de Distribuciones (y cuáles no)",
+      "level": 2,
+      "paragraphs": [
+        "Antes de buscar el menú antes de un examen, conviene saber que no todas las calculadoras científicas escolares incluyen cálculos de probabilidad avanzada. Modelos básicos de Secundaria como la Casio fx-82SP CW o fx-82MS calculan media y desviación típica, pero no tienen distribuciones Binomial ni Normal integradas.",
+        "Para Bachillerato de Ciencias y Ciencias Sociales (especialmente de cara a la EvAU/PAU o pruebas IB), necesitas como mínimo una Casio fx-991SP CW (o la generación anterior fx-991SP X II Iberia) o una calculadora gráfica como la TI-Nspire CX II-T o NumWorks. Comprobar esto a principio de 2.º de Bachillerato evita sorpresas desagradables."
+      ],
+      "table": {
+        "caption": "Equivalencia de funciones de probabilidad en Casio ClassWiz y TI-Nspire",
+        "headers": [
+          "Cálculo matemático",
+          "Nombre en Casio fx-991SP CW",
+          "Nombre en TI-Nspire CX II-T",
+          "Parámetros que pide"
+        ],
+        "rows": [
+          [
+            "Binomial puntual P(X = k)",
+            "Binomial PD",
+            "binomPdf(n, p, k)",
+            "k (o x), N (ensayos), p (prob. éxito)"
+          ],
+          [
+            "Binomial acumulada P(X ≤ k)",
+            "Binomial CD",
+            "binomCdf(n, p, 0, k)",
+            "x (hasta k), N, p"
+          ],
+          [
+            "Normal entre a y b: P(a ≤ X ≤ b)",
+            "Normal CD",
+            "normCdf(a, b, μ, σ)",
+            "Lower (a), Upper (b), σ (desv. típica), μ (media)"
+          ],
+          [
+            "Normal inversa (hallar k dado P)",
+            "Normal inversa",
+            "invNorm(Area, μ, σ)",
+            "Área a la izquierda, σ, μ"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-distribucion-binomial-casio-classwiz",
+      "heading": "Cómo calcular la distribución Binomial en Casio fx-991SP CW",
+      "level": 2,
+      "paragraphs": [
+        "Supongamos un problema clásico de examen: lanzamos una moneda trucada con probabilidad de cara p = 0,6 un total de N = 10 veces, y queremos saber la probabilidad de obtener exactamente 4 caras, es decir, P(X = 4). En la Casio fx-991SP CW pulsa la tecla HOME, selecciona el icono 'Distribución' y pulsa OK.",
+        "Elige 'Binomial PD' (la P es de Puntual) > 'Variable'. Introduce x = 4, N = 10 y p = 0.6, baja hasta 'Ejecutar' y pulsa EXE: obtendrás 0,11147. Si en cambio el ejercicio pide 'como máximo 4 caras', P(X ≤ 4), debes elegir 'Binomial CD' (C de Acumulada) con los mismos valores, obteniendo 0,1662."
+      ],
+      "bullets": [
+        "Si el examen pide P(X ≥ 4), recuerda calcular 1 − P(X ≤ 3) en Casio (usando x = 3 en Binomial CD).",
+        "La opción 'Lista' dentro de Binomial PD/CD permite calcular varios valores de k a la vez en una tabla."
+      ]
+    },
+    {
+      "id": "paso-a-paso-distribucion-normal-casio-classwiz",
+      "heading": "Cómo calcular la distribución Normal en Casio fx-991SP CW sin tipificar",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes ventajas de las calculadoras modernas en clase es que permiten comprobar resultados de la Normal N(μ, σ) directamente sin tener que tipificar manualmente a Z y buscar en la tabla de papel (aunque en muchos exámenes de Selectividad te pedirán escribir el paso de tipificación en el folio y luego usar la calculadora para verificar el decimal exacto).",
+        "Entra en HOME > Distribución > 'Normal CD'. Introduce Lower (límite inferior), Upper (límite superior), σ (desviación típica —cuidado: ¡no introduzcas la varianza σ²!—) y μ (media). Si buscas una cola infinita hacia la izquierda como P(X ≤ 175), escribe en Lower un número muy negativo como -1E99 (o -999999); si buscas P(X ≥ 180), pon 180 en Lower y 1E99 en Upper."
+      ],
+      "callout": {
+        "label": "Error número 1 en exámenes: orden de σ y μ en Casio",
+        "text": "Presta mucha atención en la pantalla de la Casio fx-991SP CW: primero pide la desviación típica (σ) y debajo la media (μ). En los libros de texto se escribe N(μ, σ) al revés, así que muchos alumnos intercambian los datos por las prisas."
+      }
+    },
+    {
+      "id": "como-hacerlo-en-ti-nspire-cx-ii-t",
+      "heading": "Cómo calcular Binomial y Normal en Texas Instruments TI-Nspire CX II-T",
+      "level": 2,
+      "paragraphs": [
+        "En la TI-Nspire CX II-T (muy habitual en colegios de Bachillerato Internacional), abre una página de 'Calculadora' y pulsa la tecla 'menu' > 5 (Probabilidad) > 5 (Distribuciones). Verás un asistente gráfico muy claro con todas las opciones: 'Normal Cdf', 'Normal Inversa', 'Binomial Pdf' y 'Binomial Cdf'.",
+        "La ventaja de la TI-Nspire frente a la Casio científica es que en 'Binomial Cdf' y 'Normal Cdf' puedes indicar directamente tanto el límite inferior como el superior (por ejemplo, calcular directamente P(3 ≤ X ≤ 7) en una Binomial sin hacer restas manuales)."
+      ]
+    },
+    {
+      "id": "normal-inversa-para-intervalos-de-confianza",
+      "heading": "Uso de Normal Inversa para hallar valores críticos e intervalos de confianza",
+      "level": 2,
+      "paragraphs": [
+        "En 2.º de Bachillerato de Ciencias Sociales es constante tener que hallar el valor crítico zα/2 para intervalos de confianza al 90 %, 95 % o 99 %. Con la función 'Normal inversa' ahorras tiempo y evitas equivocarte leyendo la tabla al revés.",
+        "Tanto en Casio como en TI-Nspire, 'Área' representa siempre la probabilidad acumulada a la izquierda del punto buscado. Por ejemplo, para un nivel de confianza del 95 % en una Normal estándar (σ = 1, μ = 0), el área a la izquierda es 0,975 (0,95 + 0,025 de la cola izquierda), lo que devuelve inmediatamente el famoso 1,95996 (≈ 1,96)."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Está permitida la Casio fx-991SP CW con menú de Distribución en la EvAU / Selectividad?",
+      "answer": "Sí. Aunque incluye cálculo de distribuciones Binomial y Normal, matrices y resolución numérica de ecuaciones, la Casio fx-991SP CW no es programable, no almacena texto ni grafica funciones, por lo que está expresamente autorizada en la EvAU/PAU de todas las comunidades autónomas españolas."
+    },
+    {
+      "question": "¿Por qué la calculadora me da 'Math ERROR' al calcular Normal CD?",
+      "answer": "Ocurre por dos motivos habituales: introducir una desviación típica (σ) igual o menor que cero, o poner un límite inferior (Lower) mayor que el límite superior (Upper)."
+    },
+    {
+      "question": "¿Necesito escribir la tipificación en el examen si mi calculadora ya saca el resultado?",
+      "answer": "Sí. En exámenes de Bachillerato y acceso universitario los correctores exigen ver el planteamiento, la tipificación Z = (X − μ)/σ y el uso de propiedades de simetría. La calculadora sirve para obtener el decimal exacto al instante y confirmar que no has cometido errores aritméticos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

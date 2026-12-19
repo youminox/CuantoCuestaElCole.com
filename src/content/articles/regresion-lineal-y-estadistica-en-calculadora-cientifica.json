@@ -1,0 +1,160 @@
+{
+  "id": 153,
+  "slug": "regresion-lineal-y-estadistica-en-calculadora-cientifica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Hacer Regresión Lineal y Desviación Estándar en Calculadora",
+  "metaDescription": "Tutorial rápido para ingresar tablas de datos bivariantes y obtener coeficiente r, pendiente y media en exámenes de física y matemáticas.",
+  "primaryKeyword": "regresion lineal calculadora cientifica",
+  "secondaryKeywords": [
+    "regresion lineal calculadora cientifica espana",
+    "regresion lineal calculadora cientifica latinoamerica",
+    "guia regresion lineal calculadora padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre regresion lineal calculadora cientifica en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-82SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria (4.º ESO) y Bachillerato / IB",
+    "budgetTier": "Aplica a calculadoras desde 15–35 € / USD",
+    "compatibility": "Casio fx-82SP CW / fx-991SP CW / fx-82MS / TI-30X Pro",
+    "durability": "Habilidad esencial para exámenes de Física y Matemáticas"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-30",
+  "publishedAt": "2027-01-30",
+  "updatedAt": "2027-01-30",
+  "readTime": "6 min de lectura",
+  "wordCount": 1079,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para calcular una regresión lineal (y = a + bx) y la desviación estándar en una calculadora científica moderna como la Casio fx-82SP CW o fx-991SP CW, entra en MENU > Estadística, selecciona '2 variables (y = a + bx)', introduce los pares de datos en las columnas X e Y, pulsa TOOLS o OPTN y elige 'Resultados regresión' para leer al instante la ordenada en el origen (a), la pendiente (b) y el coeficiente de correlación (r).",
+  "sections": [
+    {
+      "id": "activar-modo-estadistica-bivariante",
+      "heading": "Paso 1: Activar el modo Estadística de 2 variables y la columna de frecuencias",
+      "level": 2,
+      "paragraphs": [
+        "Tanto en Matemáticas Aplicadas como en prácticas de laboratorio de Física y Química (por ejemplo, al comprobar la Ley de Hooke o el movimiento rectilíneo), los ejercicios piden hallar la recta de regresión y el coeficiente de correlación lineal de Pearson (r) sin perder quince minutos haciendo sumatorios a mano.",
+        "Antes de introducir números, conviene comprobar si la tabla del examen incluye frecuencias repetidas o solo pares simples (x, y). En las calculadoras Casio recientes (ClassWiz X II y CW), puedes activar o desactivar la columna FREQ desde Configuración (SHIFT + SETUP o SETTINGS > Estadística > Frecuencia)."
+      ],
+      "bullets": [
+        "En Casio fx-82SP CW / fx-991SP CW: pulsa HOME > Estadística > 2 variables.",
+        "En Casio fx-82MS / fx-991ES Plus (modelos anteriores): pulsa MODE > STAT (3) > A+BX (2).",
+        "En Texas Instruments TI-30X Pro MathPrint: pulsa DATA para abrir las listas L1 (X) y L2 (Y), y luego 2nd + STAT > 2-Var Stats o LinReg."
+      ],
+      "callout": {
+        "label": "Atención a la notación a y b",
+        "text": "Comprueba siempre en la pantalla de tu calculadora si la recta se expresa como y = a + bx (habitual en Casio España) o y = ax + b (habitual en algunos modelos de Texas Instruments). Confundir pendiente y ordenada es el error número uno en Selectividad."
+      }
+    },
+    {
+      "id": "tabla-equivalencias-simbolos-calculadora",
+      "heading": "Qué significa cada símbolo que aparece en pantalla (x̄, σx, sx, r, a, b)",
+      "level": 2,
+      "paragraphs": [
+        "Un problema frecuente al terminar de meter los datos es no saber qué letra corresponde a la desviación típica poblacional usada en el temario de Secundaria y Bachillerato frente a la cuasidesviación muestral.",
+        "Esta tabla resume la lectura exacta de los parámetros más pedidos en exámenes de España y Latinoamérica."
+      ],
+      "table": {
+        "caption": "Diccionario rápido de resultados estadísticos en calculadora científica",
+        "headers": [
+          "Símbolo en pantalla",
+          "Nombre matemático",
+          "Cuándo se usa en el colegio / examen"
+        ],
+        "rows": [
+          [
+            "x̄  y  ȳ",
+            "Medias aritméticas de X e Y",
+            "Centro de gravedad de la nube de puntos"
+          ],
+          [
+            "σx  y  σy",
+            "Desviación típica poblacional (divide entre N)",
+            "Estándar en Matemáticas de ESO y Bachillerato"
+          ],
+          [
+            "sx  y  sy",
+            "Desviación estándar muestral (divide entre N-1)",
+            "Estándar en Estadística avanzada / IB / Universidad"
+          ],
+          [
+            "a  y  b",
+            "Términos de y = a + bx (en Casio)",
+            "a = ordenada en el origen; b = pendiente de la recta"
+          ],
+          [
+            "r  y  r²",
+            "Coeficiente de correlación y determinación",
+            "Mide la fuerza lineal (cercano a ±1 = ajuste muy bueno)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-introducir-datos-y-corregir-errores",
+      "heading": "Cómo introducir la tabla de datos rápido y corregir un número mal metido",
+      "level": 2,
+      "paragraphs": [
+        "Para no equivocarte tecleando veinte pares de datos bajo presión, introduce primero toda la columna X pulsando '=' o 'EXE' tras cada valor. El cursor bajará automáticamente por la columna X y luego podrás subir a la primera fila de la columna Y con las flechas de dirección.",
+        "Si detectas un error al revisar la lista antes de calcular, desplázate hasta la celda equivocada, teclea el número correcto encima y pulsa '='. Si olvidaste una fila entera, puedes añadirla al final de la tabla porque el orden de los pares (x, y) no altera la regresión ni la desviación estándar."
+      ],
+      "bullets": [
+        "En Casio ClassWiz (CW): tras llenar la tabla, pulsa OK o TOOLS > Resultados estadísticas (para x̄ y σx) o Resultados regresión (para a, b y r).",
+        "Para estimar un valor concreto de Y dado un nuevo X (interpolación): en el menú de regresión puedes usar la función ŷ escribiendo el valor antes (ej. 15ŷ) para que la calculadora sustituya automáticamente."
+      ]
+    },
+    {
+      "id": "ejemplo-practico-paso-a-paso",
+      "heading": "Ejemplo resuelto para comprobar si tu calculadora está bien configurada",
+      "level": 2,
+      "paragraphs": [
+        "Para verificar que dominas tu calculadora antes del examen, introduce estos cuatro pares sencillos: (1, 2), (2, 4), (3, 5) y (4, 8). Es una prueba rápida de 40 segundos que confirma que entiendes los menús.",
+        "Si todo está bien configurado en modo 2 variables (y = a + bx), la calculadora debe mostrarte exactamente: media x̄ = 2,5; media ȳ = 4,75; desviación típica poblacional σx ≈ 1,118; pendiente b = 1,9; ordenada en el origen a = 0 y coeficiente de correlación r ≈ 0,9827."
+      ],
+      "bullets": [
+        "Si te da un error de dimensión ('Dim ERROR'), revisa que no haya quedado ninguna celda vacía en X sin su pareja en Y.",
+        "Al terminar el ejercicio, recuerda volver al modo Cálculo normal (HOME > Calcular) para que no se queden guardados datos viejos."
+      ]
+    },
+    {
+      "id": "calculadoras-recomendadas-para-estadistica",
+      "heading": "Qué calculadoras escolares facilitan más este proceso",
+      "level": 2,
+      "paragraphs": [
+        "Desde 3.º de ESO hasta Selectividad o Bachillerato Internacional, trabajar con una calculadora de pantalla multilínea tipo tabla ahorra muchísimos fallos frente a las antiguas de una sola línea donde había que usar teclas como DT o M+ a ciegas.",
+        "Modelos económicos y aprobados en examen como la Casio fx-82SP CW (para ESO y Bachillerato sin matrices) o la Casio fx-991SP CW y Texas Instruments TI-30X Pro MathPrint muestran las dos columnas lado a lado igual que en el cuaderno."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre σx y sx en la calculadora científica?",
+      "answer": "La σx (sigma) calcula la desviación típica poblacional dividiendo entre N (el número total de datos), que es la fórmula estándar en ESO y Bachillerato español. La sx divide entre N-1 (cuasidesviación muestral) y se usa en estadística inferencial universitaria o Bachillerato Internacional."
+    },
+    {
+      "question": "¿Cómo se calcula la covarianza en una calculadora Casio?",
+      "answer": "La mayoría de calculadoras científicas Casio no muestran directamente la covarianza Sxy con una sola tecla, pero puedes obtenerla en diez segundos usando los sumatorios del menú estadística: Covarianza = (Σxy / N) − (x̄ · ȳ)."
+    },
+    {
+      "question": "¿Por qué me sale r = 0,98 si los puntos parecen negativos?",
+      "answer": "Revisa si invertiste el signo de algún número o si intercambiaste las columnas X e Y. También puede ocurrir que hayas seleccionado por error una regresión cuadrática o logarítmica en lugar de la lineal (a + bx)."
+    },
+    {
+      "question": "¿Se borran los datos de la tabla al apagar la calculadora?",
+      "answer": "En la mayoría de calculadoras modernas al apagar normalmente se conservan, pero cambiar de modo estadístico a cálculo normal o reiniciar la memoria sí borra la tabla anterior, por lo que conviene anotar los resultados intermedios en el examen."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": 253,
+  "slug": "guia-calculadora-ib-matematicas-aa-vs-ai",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Calculadora para IB Matemáticas AA vs AI: Qué Funciones Usarás Más",
+  "metaDescription": "Diferencias entre Análisis y Enfoques (AA) y Aplicaciones e Interpretación (AI) y cómo configurar tu calculadora gráfica para cada asignatura.",
+  "primaryKeyword": "calculadora ib matematicas aa vs ai",
+  "secondaryKeywords": [
+    "calculadora ib matematicas aa vs ai espana",
+    "calculadora ib matematicas aa vs ai latinoamerica",
+    "guia calculadora matematicas padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre calculadora ib matematicas aa vs ai en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TI-Nspire CX II-T"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (DP años 1 y 2)",
+    "budgetTier": "Guía académica IB",
+    "compatibility": "Casio fx-CG50, TI-Nspire CX II-T, TI-84 Plus CE-T",
+    "durability": "Los dos años del Programa del Diploma"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-18",
+  "publishedAt": "2027-03-18",
+  "updatedAt": "2027-03-18",
+  "readTime": "5 min de lectura",
+  "wordCount": 933,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En el Bachillerato Internacional (IB), Matemáticas AA (Análisis y Enfoques) tiene una prueba sin calculadora (Paper 1) y exige en el Paper 2 dominar raíces, intersecciones, áreas bajo curvas y ecuaciones numéricas. Matemáticas AI (Aplicaciones e Interpretación), en cambio, permite calculadora en todos los exámenes y depende intensivamente de distribuciones estadísticas, regresiones, matrices y pruebas de hipótesis.",
+  "sections": [
+    {
+      "id": "diferencia-ib-aa-vs-ai",
+      "heading": "Matemáticas AA vs AI: por qué cambia tanto el uso de la calculadora",
+      "level": 2,
+      "paragraphs": [
+        "Desde la reforma del currículo del Bachillerato Internacional, los alumnos eligen entre dos rutas matemáticas (ambas disponibles en Nivel Medio SL y Nivel Superior HL): Análisis y Enfoques (AA), orientada a futuros ingenieros, físicos y matemáticos puros, y Aplicaciones e Interpretación (AI), pensada para economía, ciencias sociales, biología, diseño y negocios.",
+        "En Matemáticas AA, el Paper 1 se realiza completamente sin calculadora, por lo que el alumno necesita agilidad algebraica a mano; la calculadora gráfica (GDC) entra en el Paper 2 y el Paper 3 HL. En Matemáticas AI, todas las pruebas (Paper 1, 2 y 3) permiten el uso continuo de la GDC desde el minuto uno."
+      ],
+      "bullets": [
+        "AA (Analysis & Approaches): más cálculo analítico, funciones, trigonometría y demostraciones.",
+        "AI (Applications & Interpretation): más modelización real, estadística inferencial, diagramas de Voronoi y finanzas."
+      ]
+    },
+    {
+      "id": "funciones-que-mas-usaras-en-cada-ruta",
+      "heading": "Qué menús de la calculadora gráfica dominar en AA frente a AI",
+      "level": 2,
+      "paragraphs": [
+        "Comprar una TI-Nspire CX II-T o una Casio fx-CG50 no sirve de nada si el estudiante solo la usa para sumar y hacer senos y cosenos. En el IB, los enunciados del examen están diseñados sabiendo que el alumno dispone de un solucionador gráfico rápido y suelen penalizar en tiempo a quien intenta resolverlo todo a mano.",
+        "Identificar las funciones exactas de cada asignatura desde el primer trimestre ahorra errores tontos de redondeo y minutos críticos en el examen final."
+      ],
+      "table": {
+        "caption": "Funciones de la calculadora gráfica (GDC) más utilizadas en IB AA vs IB AI",
+        "headers": [
+          "Área matemática",
+          "Uso clave en IB AA",
+          "Uso clave en IB AI"
+        ],
+        "rows": [
+          [
+            "Ecuaciones y gráficas",
+            "Ceros/raíces, máximos, mínimos e intersección de dos funciones",
+            "Ajuste de modelos reales y lectura de puntos de corte"
+          ],
+          [
+            "Cálculo",
+            "Derivada numérica en un punto e integral definida (área entre curvas)",
+            "Regla del trapecio e integrales numéricas aplicadas"
+          ],
+          [
+            "Estadística y probabilidad",
+            "Distribución normal (NormalCDF / InvNorm) y binomial",
+            "Test Chi-cuadrado, t-Student, regresión lineal y Spearman"
+          ],
+          [
+            "Finanzas y matrices",
+            "Uso puntual (sucesiones geométricas)",
+            "TVM Solver (interés compuesto/préstamos) y matrices (HL)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "reglas-cas-y-modo-examen-ib",
+      "heading": "El filtro obligatorio del IB: prohibición de CAS y Modo Examen",
+      "level": 2,
+      "paragraphs": [
+        "El reglamento oficial de la Organización del Bachillerato Internacional (IBO) prohíbe taxativamente las calculadoras con sistema de álgebra computacional (CAS) activado —es decir, aquellas capaces de derivar o factorizar simbólicamente con letras—. Por eso, la TI-Nspire CX II-T (no CAS) y la Casio fx-CG50 están aprobadas, mientras que la versión TI-Nspire CX II-T CAS debe llevar la función CAS bloqueada en modo examen o directamente evitarse.",
+        "Además, antes de entrar al aula de examen oficial en mayo o noviembre, los coordinadores revisan que cada calculadora tenga activado el «Press-to-Test» o Modo Examen, indicado por un LED parpadeante o un marco de color en pantalla que impide acceder a apuntes o programas guardados."
+      ],
+      "callout": {
+        "label": "Advertencia para padres",
+        "text": "Si compras una calculadora de segunda mano para el IB, asegúrate de que sea la versión sin CAS y practica con tu hijo cómo entrar y salir del Modo Examen antes del simulacro."
+      }
+    },
+    {
+      "id": "configuracion-inicial-radianes-decimales",
+      "heading": "Configuración previa al examen que evita perder puntos",
+      "level": 2,
+      "paragraphs": [
+        "Un porcentaje altísimo de errores en los primeros simulacros del IB no se debe a no saber matemáticas, sino a una mala configuración de la calculadora al reiniciar el Modo Examen. Al activarse el bloqueo, la mayoría de modelos vuelve a valores de fábrica.",
+        "El alumno debe acostumbrarse a comprobar tres parámetros nada más empezar el examen: unidades angulares (Radianes o Grados según pida el problema), número de cifras significativas visibles (el IB exige al menos 3 cifras significativas en las respuestas finales, por lo que conviene mostrar 5 o 6 en pantalla para no arrastrar errores) y activar el diagnóstico estadístico (valor r en regresiones)."
+      ]
+    },
+    {
+      "id": "casio-vs-ti-segun-colegio",
+      "heading": "Casio fx-CG50 vs TI-Nspire CX II-T: cuál encaja mejor con tu hijo",
+      "level": 2,
+      "paragraphs": [
+        "En rendimiento matemático ambas cubren el 100 % del programa AA y AI. La regla de oro es elegir exactamente el modelo que utiliza el profesor en la pizarra digital del colegio, porque seguir las secuencias de teclas en clase resulta mucho más fluido.",
+        "Si el centro da libertad de elección, los alumnos de AI suelen disfrutar mucho la interfaz tipo hoja de cálculo y el TVM Solver de la TI-Nspire CX II-T, mientras que muchos estudiantes de AA prefieren la rapidez directa de los botones físicos y el menor precio de la Casio fx-CG50."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una calculadora científica normal (como Casio fx-991) para IB Matemáticas?",
+      "answer": "No es suficiente. El currículo oficial del IB exige una calculadora con pantalla gráfica (GDC) capaz de representar funciones, hallar intersecciones visualmente y calcular distribuciones estadísticas inversas y pruebas de hipótesis."
+    },
+    {
+      "question": "¿Puedo llevar dos calculadoras al examen del IB?",
+      "answer": "Sí, el IBO permite llevar una calculadora gráfica de repuesto (previamente revisada y puesta en Modo Examen) por si la principal falla o se queda sin batería durante la prueba."
+    },
+    {
+      "question": "¿Qué pasa si mi hijo empieza en AA y luego se cambia a AI?",
+      "answer": "No tendrá que comprar otra calculadora. Tanto la Casio fx-CG50 como la TI-Nspire CX II-T y la TI-84 Plus CE-T están aprobadas y cubren por completo las cuatro variantes (AA SL, AA HL, AI SL y AI HL)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

@@ -1,0 +1,225 @@
+{
+  "id": 151,
+  "slug": "finocam-agenda-escolar-semana-vista-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Agenda Escolar Finocam Semana Vista: Análisis y Papel",
+  "metaDescription": "Análisis de la agenda académica Finocam semana vista con espiral: gramaje de papel, planificación de exámenes y durabilidad durante 10 meses.",
+  "primaryKeyword": "agenda escolar finocam",
+  "secondaryKeywords": [
+    "agenda escolar finocam espana",
+    "agenda escolar finocam latinoamerica",
+    "comparativa agenda escolar finocam amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Finocam Agenda Escolar Espiral, Oxford Agenda Escolar en Amazon.",
+  "amazonBrandsModels": [
+    "Finocam Agenda Escolar Espiral",
+    "Oxford Agenda Escolar"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Gama media (12–19 € / USD)",
+    "compatibility": "Curso escolar completo (septiembre a junio/agosto)",
+    "durability": "10–12 meses de uso diario en mochila"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-29",
+  "publishedAt": "2027-01-29",
+  "updatedAt": "2027-01-29",
+  "readTime": "8 min de lectura",
+  "wordCount": 1576,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La agenda escolar Finocam Espiral Semana Vista (formato A5 / 155x212 mm) es la mejor opción para alumnos de ESO y Bachillerato que necesitan visualizar de un vistazo todos los exámenes y entregas de la semana. Destaca por sus tapas de polipropileno resistentes, goma elástica de cierre, papel de 80 g/m² agradable y anexos académicos útiles frente a las agendas Oxford, que brillan más por su papel de 90 g/m².",
+  "comparisonTable": {
+    "caption": "Comparativa de agendas escolares semana vista más duraderas para el curso",
+    "headers": [
+      "Modelo",
+      "Formato y papel",
+      "Encuadernación y tapa",
+      "Extras escolares",
+      "Precio aprox."
+    ],
+    "rows": [
+      [
+        "Finocam Espiral Semana Vista",
+        "155x212 mm (A5+) / 80 g/m²",
+        "Espiral simple + polipropileno + goma",
+        "Horarios, seguimiento notas, mapas, pegatinas",
+        "13–18 € / USD"
+      ],
+      [
+        "Oxford School Semana Vista",
+        "A5 / 90 g/m² Optik Paper",
+        "Espiral doble + tapa cartón plastificado",
+        "Compatible app Scribzee, horarios",
+        "12–17 € / USD"
+      ],
+      [
+        "Miquelrius Espiral Semana Vista",
+        "A5 / 70–80 g/m²",
+        "Espiral simple + polipropileno",
+        "Planificador mensual y festivos",
+        "11–16 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Finocam Agenda Escolar Espiral Semana Vista",
+      "badge": "Mejor Organización Semanal",
+      "bestFor": "Estudiantes de 6.º de Primaria, ESO y Bachillerato que planifican por semanas",
+      "gradeLevel": "Primaria, Secundaria y Bachillerato",
+      "priceRange": "13–18 € / USD",
+      "keySpecs": [
+        "Formato Semana Vista vertical u horizontal (10–12 meses escolares)",
+        "Tapas de polipropileno opaco muy flexibles e impermeables",
+        "Papel ecológico de 80 g/m² con esquinas microperforadas",
+        "Goma elástica de cierre y regla/marcapáginas móvil"
+      ],
+      "pros": [
+        "Las tapas de polipropileno no se deshacen ni se abren las esquinas en la mochila",
+        "Incluye páginas específicas de seguimiento de exámenes y notas por trimestre",
+        "Esquinas microperforadas para localizar la semana actual al instante"
+      ],
+      "cons": [
+        "El papel de 80 g/m² transparenta ligeramente con rotuladores muy húmedos",
+        "En Primaria baja el formato Semana Vista deja poco espacio por día"
+      ],
+      "analysis": "Finocam diseña sus agendas escolares pensando en lo que realmente ocurre dentro de una mochila durante diez meses de roces constantes. Su combinación de tapas de polipropileno con cierre de goma elástica evita que las hojas se doblen o se enganchen con libros de texto, un fallo habitual en agendas de cartón blando al llegar marzo. En el interior, el formato Semana Vista (toda la semana repartida entre las dos páginas abiertas) permite al alumno de ESO y Bachillerato ver de golpe cuándo coinciden tres exámenes o entregas de trabajos y adelantar el estudio el fin de semana. El papel de 80 g/m² ofrece buena suavidad para bolígrafo y lápiz, las esquinas microperforadas ahorran tiempo cada lunes, y los anexos finales incluyen horarios, seguimiento de calificaciones y verbos irregulares en inglés.",
+      "queryES": "finocam agenda escolar semana vista",
+      "queryUS": "finocam academic planner week to view"
+    },
+    {
+      "name": "Oxford Agenda Escolar Semana Vista",
+      "badge": "Mejor Papel (90 g/m²)",
+      "bestFor": "Alumnos que subrayan mucho la agenda con Stabilo o escriben con pluma/tinta líquida",
+      "gradeLevel": "Primaria, Secundaria y Bachillerato",
+      "priceRange": "12–17 € / USD",
+      "keySpecs": [
+        "Papel Optik Paper de 90 g/m² extra blanco que no traspasa",
+        "Compatible con la app gratuita Scribzee para escanear páginas",
+        "Espiral doble resistente con tapas rígidas o semirrígidas",
+        "Disponible en Día por Página y Semana Vista"
+      ],
+      "pros": [
+        "El mejor gramaje de papel de su categoría (cero traspaso de subrayadores)",
+        "Espiral doble muy estable que permite abrir 360 grados",
+        "Digitalización de fechas importantes con Scribzee"
+      ],
+      "cons": [
+        "Las tapas de cartón plastificado sufren más en las esquinas que el polipropileno",
+        "Muchos modelos no incluyen goma elástica de cierre"
+      ],
+      "analysis": "La agenda Oxford es la gran competidora directa de Finocam en papelerías y listas escolares. Su punto fuerte indiscutible es el papel Optik Paper de 90 g/m²: si tu hijo utiliza códigos de colores con subrayadores gruesos o rotuladores punta fina de colores en la agenda, las páginas de Oxford aguantan mejor sin calar a la semana siguiente. Además, la compatibilidad con Scribzee permite fotografiar el planning semanal desde el móvil para tenerlo siempre a mano. Como punto débil frente a Finocam, muchas ediciones de Oxford carecen de goma elástica de cierre y sus cubiertas de cartón suelen pelarse por los cantos hacia final de curso si viajan sin cuidado.",
+      "queryES": "oxford agenda escolar semana vista",
+      "queryUS": "oxford academic planner weekly"
+    },
+    {
+      "name": "Miquelrius Agenda Escolar Semana Vista",
+      "badge": "Mejor Diseño Juvenil",
+      "bestFor": "Estudiantes que buscan portadas modernas con buen equilibrio calidad-precio",
+      "gradeLevel": "Secundaria y Bachillerato",
+      "priceRange": "11–16 € / USD",
+      "keySpecs": [
+        "Diseño limpio con cuadrícula suave o líneas por día",
+        "Tapas de polipropileno o cartón forrado según colección",
+        "Papel FSC de 80 g/m² en mayoría de referencias escolares",
+        "Calendario anual, horarios y espacio para notas"
+      ],
+      "pros": [
+        "Gran variedad de portadas lisas y estampadas juveniles",
+        "Interior muy despejado sin elementos infantiles",
+        "Buena relación calidad-precio en Amazon"
+      ],
+      "cons": [
+        "Algunas ediciones económicas bajan a papel de 70 g/m²",
+        "Menos secciones de seguimiento académico que Finocam"
+      ],
+      "analysis": "Miquelrius ofrece un término medio atractivo para adolescentes que rechazan las agendas de aspecto infantil pero quieren un interior bien estructurado. Sus modelos con tapa de polipropileno y espiral aguantan bien el trote escolar y presentan una tipografía muy limpia. Antes de elegir una referencia concreta en Amazon conviene verificar en la ficha técnica si el modelo lleva papel de 80 g/m² o de 70 g/m², ya que este último resulta algo fino si se escribe con tinta gel.",
+      "queryES": "miquelrius agenda escolar semana vista",
+      "queryUS": "miquelrius school planner"
+    }
+  ],
+  "sections": [
+    {
+      "id": "semana-vista-vs-dia-por-pagina",
+      "heading": "Semana Vista frente a Día por Página: cuál conviene según la edad",
+      "level": 2,
+      "paragraphs": [
+        "Elegir entre semana vista y día por página es la decisión más importante al comprar una agenda escolar. En Primaria (de 1.º a 5.º), los niños tienen letra grande y necesitan anotar tareas detalladas con recordatorios de material, por lo que el formato Día por Página suele funcionar mejor.",
+        "A partir de 6.º de Primaria, Secundaria y Bachillerato, la carga de trabajo cambia: el alumno necesita visión panorámica de lunes a domingo para anticipar exámenes de evaluación y repartir proyectos largos. La estructura Semana Vista de Finocam muestra los siete días en una sola apertura, evitando que el examen del lunes siguiente quede oculto tras pasar la hoja."
+      ],
+      "bullets": [
+        "Semana Vista horizontal: ideal para listas de deberes por asignatura.",
+        "Semana Vista vertical (con tramos horarios): perfecta si el estudiante combina instituto con conservatorio, idiomas o entrenamientos."
+      ],
+      "callout": {
+        "label": "Regla rápida de tamaño",
+        "text": "En tamaño A5 (15x21 cm) la agenda cabe en cualquier mochila junto a las carpetas sin pesar apenas 320 gramos, mientras que el tamaño A4 resulta cómodo solo para dejarlo fijo sobre el escritorio de casa."
+      }
+    },
+    {
+      "id": "papel-80g-y-encuadernacion-finocam",
+      "heading": "Calidad del papel (80 g/m²), espiral y durabilidad de las tapas",
+      "level": 2,
+      "paragraphs": [
+        "El papel de 80 g/m² que emplea Finocam en sus agendas escolares estándar tiene un satinado equilibrado: el bolígrafo se desliza sin rascar y el grafito del lápiz se borra limpio sin levantar fibra. Aunque es algo más fino que los 90 g/m² de Oxford, resiste perfectamente bolígrafos BIC, Pilot G2 o SuperGrip y subrayado moderado.",
+        "La verdadera ventaja mecánica de la serie Finocam Espiral está en sus tapas de polipropileno combinadas con la goma elástica exterior. A diferencia de las cubiertas de cartón rígido que se abren por los cantos al primer golpe contra la taquilla, el polipropileno se limpia con un paño húmedo y conserva la espiral alineada hasta junio."
+      ]
+    },
+    {
+      "id": "anexos-y-herramientas-estudio",
+      "heading": "Anexos prácticos de seguimiento de notas, horarios y pegatinas",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de las páginas fechadas, Finocam incluye herramientas pensadas para enseñar autonomía organizativa: dos parrillas de horario (por si cambia en el segundo cuatrimestre), tabla de seguimiento de exámenes y calificaciones, planificador mensual y hojas finales de apuntes rápidos.",
+        "Las esquinas microperforadas para arrancar cada semana vencida permiten abrir la agenda exactamente por el día actual con un solo dedo, evitando perder tiempo pasando páginas en clase."
+      ]
+    },
+    {
+      "id": "idiomas-y-calendario-escolar",
+      "heading": "Idiomas disponibles y calendario septiembre-agosto vs calendario anual",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon España es importante revisar el idioma interior antes de hacer clic: Finocam comercializa exactamente el mismo modelo en castellano, catalán, gallego, euskera e inglés/bilingüe. También conviene comprobar que el rango de fechas corresponda al curso escolar (habitualmente de septiembre a junio o de septiembre a agosto del año siguiente).",
+        "Para familias de Latinoamérica cuyo ciclo escolar comienza en febrero o marzo (calendario sur), conviene revisar si el curso escolar del colegio coincide con la edición de septiembre o si resulta más práctico optar por una agenda anual enero-diciembre."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Comprueba primero si tu colegio entrega su propia agenda institucional obligatoria (muy habitual en Primaria y centros concertados) antes de comprar una por separado.",
+      "Si el estudiante puede elegir agenda libremente, verifica tres datos en la ficha de Amazon: formato (Semana Vista vs Día por Página), año exacto del curso escolar (p. ej. 2026-2027) e idioma de la edición."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Finocam Open y Finocam Espiral?",
+      "answer": "La línea Finocam Espiral lleva anilla metálica lateral y tapas flexibles de polipropileno con goma elástica, lo que permite doblar la agenda 360 grados sobre el pupitre. La gama Open suele tener encuadernación cosida tipo libro o anillas intercambiables más orientada a oficina."
+    },
+    {
+      "question": "¿Traspasan los subrayadores Stabilo en la agenda Finocam?",
+      "answer": "Con un trazo normal de subrayadores clásicos o pastel suele verse una ligera sombra al trasluz por ser papel de 80 g/m², pero no cala ni mancha la hoja siguiente salvo que repases varias veces el mismo punto con rotuladores muy húmedos."
+    },
+    {
+      "question": "¿Qué tamaño de agenda Finocam es mejor para secundaria: A5 o pocket?",
+      "answer": "El formato A5 (aproximadamente 155 x 212 mm) es el estándar recomendado para Secundaria y Bachillerato. El tamaño pocket (A6) resulta demasiado pequeño para anotar varios deberes y fechas de examen en un mismo día."
+    },
+    {
+      "question": "¿Incluye la agenda Finocam semana vista los meses de julio y agosto?",
+      "answer": "La mayoría de ediciones escolares de Finocam abarcan 10 meses completos de septiembre a junio (con resumen quincenal o mensual para julio y agosto), aunque existen versiones de 12 meses de septiembre a agosto muy útiles para recuperaciones o cursos de verano."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

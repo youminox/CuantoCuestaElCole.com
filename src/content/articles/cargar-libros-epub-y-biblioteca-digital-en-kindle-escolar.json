@@ -1,0 +1,143 @@
+{
+  "id": 252,
+  "slug": "cargar-libros-epub-y-biblioteca-digital-en-kindle-escolar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "Cómo Enviar Libros Escolares y Lecturas en EPUB al Kindle",
+  "metaDescription": "Uso de Send to Kindle y préstamos de bibliotecas públicas digitales (eBiblio España y redes LatAm) para ahorrar en lecturas obligatorias.",
+  "primaryKeyword": "enviar libros epub kindle escolar",
+  "secondaryKeywords": [
+    "enviar libros epub kindle escolar espana",
+    "enviar libros epub kindle escolar latinoamerica",
+    "guia enviar libros epub padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre enviar libros epub kindle escolar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Kindle Paperwhite Kids"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta, Secundaria y Bachillerato",
+    "budgetTier": "Ahorro en lecturas escolares",
+    "compatibility": "Kindle Paperwhite, Kindle Kids y Kindle básico",
+    "durability": "Válido para cualquier generación reciente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-17",
+  "publishedAt": "2027-03-17",
+  "updatedAt": "2027-03-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 927,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Hoy en día puedes enviar archivos EPUB directamente al Kindle sin usar programas externos gracias a la herramienta oficial Send to Kindle (vía web, correo electrónico o app móvil), que los convierte y sincroniza en la nube. Para préstamos de bibliotecas públicas como eBiblio en España, sin embargo, los libros suelen tener protección DRM incompatible con Kindle y requieren lectores compatibles o leer en tablet.",
+  "sections": [
+    {
+      "id": "send-to-kindle-paso-a-paso",
+      "heading": "Cómo enviar archivos EPUB y PDF al Kindle con Send to Kindle",
+      "level": 2,
+      "paragraphs": [
+        "Durante años, cargar un archivo EPUB en un lector Kindle obligaba a instalar software en el ordenador para transformarlo a formato MOBI o AZW3. Desde que Amazon habilitó el soporte nativo de EPUB en su servicio Send to Kindle, el proceso lleva menos de un minuto desde cualquier teléfono o portátil.",
+        "Al enviarlo por la nube en lugar de conectarlo por cable USB, el libro queda guardado en tu biblioteca de Amazon y sincroniza la página de lectura, los subrayados y las notas entre el Kindle del estudiante y la app Kindle del móvil o tablet."
+      ],
+      "bullets": [
+        "Método web (el más rápido): entra en amazon.com/sendtokindle (o amazon.es/sendtokindle), inicia sesión con la cuenta del Kindle y arrastra el archivo EPUB o PDF.",
+        "Método por correo electrónico: reenvía el archivo adjunto a la dirección @kindle.com asignada al dispositivo tras autorizar tu correo remitente en 'Gestionar contenido y dispositivos'.",
+        "Método móvil: comparte el archivo EPUB desde Archivos o Descargas directamente con la app Kindle instalada en iOS o Android."
+      ]
+    },
+    {
+      "id": "epub-vs-pdf-en-kindle",
+      "heading": "EPUB vs PDF en lecturas escolares: cuál se lee mejor",
+      "level": 2,
+      "paragraphs": [
+        "Muchos profesores envían las lecturas obligatorias o clásicos literarios de dominio público en PDF a través de Google Classroom. Si lo pasas tal cual a una pantalla de 6 o 6,8 pulgadas, el texto se verá minúsculo y obligará a hacer zoom constante.",
+        "Siempre que puedas elegir, descarga o pide la versión en formato EPUB. El EPUB es fluido: permite ampliar el tamaño de la tipografía, cambiar a la fuente OpenDyslexic si hay dificultades lectoras y ajustar márgenes sin cortar frases."
+      ],
+      "callout": {
+        "label": "Truco para PDFs de clase",
+        "text": "Si solo tienes un PDF de texto sin gráficos complejos y lo envías por correo a tu dirección @kindle.com escribiendo 'Convert' en el asunto, Amazon lo transformará automáticamente a formato adaptable."
+      }
+    },
+    {
+      "id": "bibliotecas-publicas-ebiblio-latam",
+      "heading": "Bibliotecas digitales públicas: qué funciona en Kindle y qué no",
+      "level": 2,
+      "paragraphs": [
+        "Una de las grandes dudas de las familias es si pueden tomar prestados libros gratuitos de eBiblio (España) o de redes municipales y universitarias en Latinoamérica (como BIDI o bibliotecas de México, Colombia y Argentina) para leerlos en el Kindle.",
+        "La respuesta depende del sistema de protección digital (DRM). En Estados Unidos, la plataforma Libby/OverDrive sí envía préstamos directamente al Kindle. En España (eBiblio) y casi toda Latinoamérica, el préstamo usa Adobe DRM o DRM propio de la plataforma, que no es compatible con lectores Kindle de Amazon, pero sí con lectores Kobo o con tablets mediante su app oficial."
+      ],
+      "table": {
+        "caption": "Compatibilidad de formatos y plataformas escolares en Kindle",
+        "headers": [
+          "Origen del libro",
+          "Formato habitual",
+          "Compatible con Kindle"
+        ],
+        "rows": [
+          [
+            "Clásicos sin DRM (Elejandría, Gutenberg, ePubLibre dominio público)",
+            "EPUB libre",
+            "Sí (vía Send to Kindle)"
+          ],
+          [
+            "Guías o apuntes del colegio",
+            "PDF o DOCX",
+            "Sí (mejor convirtiendo PDF texto)"
+          ],
+          [
+            "eBiblio España / redes públicas LatAm",
+            "EPUB con Adobe DRM",
+            "No en Kindle (sí en Kobo o tablet)"
+          ],
+          [
+            "Tienda Kindle o Kindle Unlimited",
+            "Formato nativo Amazon",
+            "Sí (descarga directa Wi-Fi)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "control-parental-amazon-kids",
+      "heading": "Cómo enviar lecturas si el Kindle tiene activado Amazon Kids+",
+      "level": 2,
+      "paragraphs": [
+        "En dispositivos como el Kindle Paperwhite Kids configurados con perfil infantil, los documentos personales enviados mediante Send to Kindle no siempre aparecen automáticamente dentro de la interfaz infantil por motivos de seguridad y control parental.",
+        "Para que aparezcan, entra en el Panel de Control Parental de Amazon (parents.amazon.es o parents.amazon.com), selecciona el perfil de tu hijo, ve a 'Añadir contenido' y marca manualmente el libro o documento que acabas de subir a la nube. También conviene activar el Wi-Fi del Kindle durante unos minutos para que complete la descarga en segundo plano antes de salir hacia el colegio."
+      ]
+    },
+    {
+      "id": "herramientas-estudio-diccionario-vocabulario",
+      "heading": "Diccionarios bilingües y repasador de vocabulario para idiomas",
+      "level": 2,
+      "paragraphs": [
+        "Una vez cargada la lectura en inglés, francés o castellano en el Kindle, el estudiante tiene dos herramientas muy infravaloradas para mejorar su rendimiento académico: el diccionario instantáneo al mantener pulsada una palabra y el 'Repasador de vocabulario'.",
+        "Cada término que el alumno busca mientras lee una novela en inglés se guarda automáticamente en una lista con tarjetas de repaso y la frase exacta de contexto donde apareció, ideal para preparar exámenes de Cambridge o lecturas del IB."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El servicio Send to Kindle tiene algún coste?",
+      "answer": "No, es completamente gratuito con cualquier cuenta de Amazon y te ofrece almacenamiento en la nube para guardar las lecturas y apuntes del estudiante."
+    },
+    {
+      "question": "¿Puedo enviar archivos de Word (.docx) directamente al Kindle?",
+      "answer": "Sí. La web oficial de Send to Kindle acepta archivos .epub, .pdf, .doc, .docx, .txt y .rtf de hasta 200 MB por archivo, convirtiéndolos para que se lean cómodamente en la pantalla de tinta electrónica."
+    },
+    {
+      "question": "¿Si mi colegio usa eBiblio con frecuencia, conviene Kindle o Kobo?",
+      "answer": "Si la mayoría de lecturas obligatorias las vas a sacar gratis de eBiblio en España o bibliotecas públicas con Adobe DRM, un lector Kobo (como Kobo Clara BW) es más práctico porque soporta ese préstamo de serie; si compras en Amazon o cargas EPUBs libres, el Kindle Paperwhite Kids es excelente."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

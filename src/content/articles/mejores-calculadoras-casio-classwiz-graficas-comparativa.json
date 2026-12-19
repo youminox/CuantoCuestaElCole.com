@@ -1,0 +1,284 @@
+{
+  "id": 246,
+  "slug": "mejores-calculadoras-casio-classwiz-graficas-comparativa",
+  "type": "transactional",
+  "transactionalSubtype": "brand",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Mejores Calculadoras Casio Escolares: Guía Completa ClassWiz e IB",
+  "metaDescription": "Mapa definitivo del catálogo escolar Casio (fx-82CW, fx-85CW, fx-350CW, fx-991CW y fx-CG50) para saber exactamente cuál pide cada curso.",
+  "primaryKeyword": "calculadoras casio escolares comparativa",
+  "secondaryKeywords": [
+    "calculadoras casio escolares comparativa espana",
+    "calculadoras casio escolares comparativa latinoamerica",
+    "comparativa calculadoras casio escolares amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (brand) centrada en analizar y comparar Casio fx-82SP CW, Casio fx-991SP CW, Casio fx-CG50 en Amazon.",
+  "amazonBrandsModels": [
+    "Casio fx-82SP CW",
+    "Casio fx-991SP CW",
+    "Casio fx-CG50"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria, Bachillerato, IB y Selectividad",
+    "budgetTier": "Económico a Gama alta (IB)",
+    "compatibility": "Amazon.es y Amazon.com / Menú en español y modo examen",
+    "durability": "6 o más cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-15",
+  "publishedAt": "2027-03-15",
+  "updatedAt": "2027-03-15",
+  "readTime": "9 min de lectura",
+  "wordCount": 1766,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La calculadora Casio ideal según curso es la fx-82SP CW (o fx-85SP CW si prefieres panel solar) para toda la ESO/Secundaria; la fx-991SP CW para Bachillerato científico, PAU/Selectividad e ingeniería al sumar integrales, matrices y sistemas; y la gráfica fx-CG50 si el alumno cursa Bachillerato Internacional (IB Matemáticas AA o AI) donde la graficación es obligatoria.",
+  "comparisonTable": {
+    "caption": "Mapa de modelos escolares Casio ClassWiz y gráficas",
+    "headers": [
+      "Modelo Casio",
+      "Tipo",
+      "Alimentación",
+      "Funciones clave",
+      "Admitida en Selectividad / IB"
+    ],
+    "rows": [
+      [
+        "Casio fx-82SP CW",
+        "Científica básica",
+        "1 pila AAA",
+        "Fracciones, estadística, tablas, MathBox",
+        "Sí en ESO y Selectividad (no gráfica)"
+      ],
+      [
+        "Casio fx-85SP CW",
+        "Científica solar",
+        "Solar + pila LR44",
+        "Idéntica a fx-82SP CW con panel solar",
+        "Sí en ESO y Selectividad"
+      ],
+      [
+        "Casio fx-991SP CW",
+        "Científica avanzada",
+        "Solar + pila LR44",
+        "Matrices 4x4, integrales, derivadas, sistemas",
+        "Sí en Bachillerato y Selectividad (revisar CC.AA.)"
+      ],
+      [
+        "Casio fx-CG50",
+        "Gráfica a color",
+        "4 pilas AAA",
+        "Gráficas 2D/3D, regresión, distribuciones IB",
+        "Sí en IB (con modo examen)"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio fx-82SP CW (ClassWiz)",
+      "badge": "Estándar para Secundaria / ESO",
+      "bestFor": "Alumnos de 1.º a 4.º de ESO / Secundaria que empiezan con científica",
+      "gradeLevel": "Secundaria (12 a 16 años)",
+      "priceRange": "18–24 € / USD",
+      "keySpecs": [
+        "Pantalla de alta resolución con 4 tonos de gris y escritura natural",
+        "Más de 290 funciones en castellano, catalán, euskera, gallego y portugués",
+        "Sin funciones prohibidas en exámenes básicos de secundaria",
+        "Incluye app MathBox para simular dados y monedas en probabilidad"
+      ],
+      "pros": [
+        "Menús intuitivos basados en iconos muy fáciles de aprender",
+        "Carcasa protectora rígida deslizante y teclas redondeadas cómodas",
+        "Precio muy económico y aprobada por casi todos los institutos"
+      ],
+      "cons": [
+        "No resuelve ecuaciones de segundo grado ni sistemas ni integrales",
+        "Funciona solo con pila AAA (sin panel solar)"
+      ],
+      "analysis": "La serie fx-82SP CW sustituyó a la clásica fx-82SP X II manteniendo el puesto de calculadora más pedida en los institutos de España y Latinoamérica. Su nueva pantalla muestra fracciones, raíces y potencias exactamente igual que aparecen en el libro de texto, lo que reduce errores de paréntesis al teclear. Además, los menús por iconos sustituyen a los antiguos códigos numéricos difíciles de recordar. Al no resolver ecuaciones automáticamente ni trabajar con matrices, ningún profesor la prohíbe en exámenes de secundaria. Si quieres evitar comprar dos veces para hermanos pequeños o si el alumno seguirá por la rama de humanidades, es la compra más segura.",
+      "queryES": "Casio fx-82SP CW calculadora cientifica",
+      "queryUS": "Casio fx-82CW scientific calculator"
+    },
+    {
+      "name": "Casio fx-991SP CW (ClassWiz)",
+      "badge": "Mejor para Bachillerato y Selectividad",
+      "bestFor": "Estudiantes de Bachillerato científico-tecnológico, preuniversitario e ingeniería",
+      "gradeLevel": "Bachillerato y Universidad",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": [
+        "Más de 540 funciones: derivadas e integrales definidas, vectores y matrices 4x4",
+        "Resuelve sistemas de hasta 4 ecuaciones y polinomios de hasta grado 4",
+        "Alimentación dual (panel solar + pila de botón)",
+        "Genera códigos QR para ver gráficas en el móvil al estudiar en casa"
+      ],
+      "pros": [
+        "Cubre todo el temario de Bachillerato y primer año de ingeniería",
+        "Ahorra minutos valiosos comprobando determinantes y sistemas en exámenes",
+        "Panel solar que alarga años la vida de la pila"
+      ],
+      "cons": [
+        "En algunos exámenes específicos de 3.º/4.º ESO no dejan usarla por resolver ecuaciones",
+        "Algunas comunidades en España restringen modelos programables o con cálculo simbólico (aunque esta es numérica)"
+      ],
+      "analysis": "La Casio fx-991SP CW es la herramienta definitiva para quien cursa ciencias en Bachillerato o se prepara para pruebas de acceso universitario. Su gran ventaja frente a la fx-82 es el módulo de ecuaciones, cálculo diferencial e integral numérico, hoja de cálculo de 45 filas y operaciones con matrices y números complejos. Aunque no dibuja gráficas en pantalla (por lo que suele estar admitida en pruebas donde las gráficas quedan vetadas), permite generar un código QR al estudiar en casa para visualizar la función al instante en el teléfono. Es una inversión de unos 35 euros que acompaña al estudiante hasta terminar la carrera.",
+      "queryES": "Casio fx-991SP CW calculadora cientifica",
+      "queryUS": "Casio fx-991CW scientific calculator"
+    },
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Mejor Gráfica para IB",
+      "bestFor": "Estudiantes de Bachillerato Internacional (IB Matemáticas AA / AI) y AP",
+      "gradeLevel": "Bachillerato Internacional (IB) y Universidad",
+      "priceRange": "110–145 € / USD",
+      "keySpecs": [
+        "Pantalla a color de alta resolución (216 x 384 px)",
+        "Graficación 2D y 3D, intersecciones, áreas y distribuciones estadísticas",
+        "Modo Examen oficial exigido por el IBO (bloquea memoria durante 12 h)",
+        "Compatible con lenguaje MicroPython integrado"
+      ],
+      "pros": [
+        "Aprobada oficialmente por el Bachillerato Internacional (IB)",
+        "Curva de aprendizaje mucho más rápida que otras gráficas complejas",
+        "No requiere cargar cables propietarios; usa 4 pilas AAA estándar"
+      ],
+      "cons": [
+        "Prohibida en la mayoría de pruebas nacionales de Selectividad / PAU en España",
+        "Precio elevado si el alumno no cursa IB o matemáticas avanzadas"
+      ],
+      "analysis": "En el Programa del Diploma del Bachillerato Internacional (IB), tanto en Matemáticas Análisis y Enfoques (AA) como en Aplicaciones e Interpretación (AI), la calculadora gráfica no es un lujo sino un requisito obligatorio para el Paper 2 y Paper 3. La Casio fx-CG50 destaca frente a sus rivales por su menú gráfico intuitivo en color, su rapidez al buscar raíces e intersecciones entre curvas y la facilidad para activar el Modo Examen exigido por los vigilantes del IB. El hecho de funcionar con cuatro pilas AAA convencionales evita quedarse sin batería antes de un examen oficial por olvidar el cable cargador.",
+      "queryES": "Casio fx-CG50 calculadora grafica",
+      "queryUS": "Casio fx-CG50 graphing calculator"
+    },
+    {
+      "name": "Casio fx-85SP CW (Solar)",
+      "badge": "Alternativa Ecológica en ESO",
+      "bestFor": "Padres que buscan la fx-82SP CW pero con alimentación solar",
+      "gradeLevel": "Secundaria (12 a 16 años)",
+      "priceRange": "22–28 € / USD",
+      "keySpecs": [
+        "Exactamente las mismas 290+ funciones que la fx-82SP CW",
+        "Doble alimentación: célula solar + pila LR44 de respaldo",
+        "Carcasa rígida y menús en idiomas ibéricos",
+        "Aprobada en todos los niveles de secundaria básica"
+      ],
+      "pros": [
+        "Prácticamente imposible quedarse sin batería en mitad de un examen",
+        "Misma simplicidad y aceptación escolar que la fx-82SP CW",
+        "Diferencia de precio mínima frente a la versión solo a pilas"
+      ],
+      "cons": [
+        "Mismas limitaciones funcionales que la fx-82 en Bachillerato científico",
+        "Stock algo menor en ciertas temporadas que la fx-82"
+      ],
+      "analysis": "Mucha gente desconoce qué diferencia a la fx-82SP CW, la fx-350SP CW y la fx-85SP CW. En el plano matemático hacen exactamente lo mismo, pero la fx-85SP CW añade el panel solar en la parte superior del frontal junto a una pila de respaldo. Por apenas tres o cuatro euros de diferencia en Amazon, elimina el típico susto de descubrir que la pila se agotó la noche antes de un examen trimestral. Es la opción más inteligente dentro de la gama básica de secundaria.",
+      "queryES": "Casio fx-85SP CW calculadora cientifica",
+      "queryUS": "Casio fx-85CW scientific calculator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-sp-cw-vs-x",
+      "heading": "Qué significan las siglas SP, X y CW en las calculadoras Casio",
+      "level": 2,
+      "paragraphs": [
+        "Al buscar en Amazon verás códigos muy parecidos como fx-82SP X II, fx-82SP CW o fx-82ES Plus. Las letras «SP» indican que la calculadora está localizada para España y Portugal (menús en castellano, catalán, euskera, gallego y portugués, y coma o punto decimal configurable). En Latinoamérica y Estados Unidos el mismo hardware se vende sin «SP» (fx-82CW o fx-991CW).",
+        "Por otro lado, «CW» identifica a la generación más reciente de ClassWiz (teclas circulares, 4 tonos de gris y menús por iconos), que sustituye progresivamente a la antigua serie «X II». Ambas son excelentes, aunque la serie CW ofrece una navegación más clara para estudiantes nuevos."
+      ],
+      "bullets": [
+        "fx-82 / fx-85 / fx-350: nivel Secundaria (sin ecuaciones ni matrices).",
+        "fx-991: nivel Bachillerato científico y Universidad (cálculo, matrices, sistemas).",
+        "fx-CG50: calculadora gráfica a color para IB y programas internacionales."
+      ]
+    },
+    {
+      "id": "normativa-selectividad-e-ib",
+      "heading": "Qué calculadora admiten en Selectividad (PAU) e IB",
+      "level": 2,
+      "paragraphs": [
+        "Antes de gastar dinero en el modelo más completo, comprueba las normas del examen externo que hará tu hijo. En España, la mayoría de comunidades autónomas permiten calculadoras científicas no programables y sin pantalla gráfica (como la fx-82SP CW y, en casi todas, la fx-991SP CW), aunque algunas regiones concretas publican listas cerradas cada primavera.",
+        "En el Bachillerato Internacional (IB), en cambio, la Casio fx-CG50 está expresamente aprobada y es necesaria para aprovechar el tiempo en las pruebas con calculadora, siempre que el alumno sepa activar el Modo Examen que deshabilita programas externos y notas."
+      ],
+      "callout": {
+        "label": "Aviso importante",
+        "text": "Si tu hijo cursa Selectividad nacional española, no compres una gráfica fx-CG50 salvo que el profesor la pida para clase: en el examen oficial la suelen retirar."
+      }
+    },
+    {
+      "id": "fx-82-vs-fx-991-cuando-saltar",
+      "heading": "Cuándo comprar la fx-82 y cuándo ir directo a la fx-991",
+      "level": 2,
+      "paragraphs": [
+        "Si el estudiante tiene 12 años y empieza 1.º de ESO, comprarle una fx-991SP CW puede ser contraproducente por dos razones: muchos profesores prohíben calculadoras que resuelven ecuaciones de segundo grado en exámenes de 2.º y 3.º de ESO, y el exceso de menús avanzados despista al principio.",
+        "Lo más sensato es empezar con una fx-82SP CW o fx-85SP CW en secundaria y dar el salto a la fx-991SP CW en 1.º de Bachillerato si elige itinerario científico-tecnológico."
+      ],
+      "table": {
+        "caption": "Guía de compra Casio según itinerario educativo",
+        "headers": [
+          "Etapa / Programa",
+          "Modelo ideal",
+          "Motivo principal"
+        ],
+        "rows": [
+          [
+            "1.º a 4.º ESO / Secundaria",
+            "fx-82SP CW o fx-85SP CW",
+            "Aceptada en todos los exámenes sin funciones vetadas"
+          ],
+          [
+            "Bachillerato Ciencias / Prepa",
+            "fx-991SP CW",
+            "Integrales, derivadas, matrices y sistemas 4x4"
+          ],
+          [
+            "Bachillerato Internacional (IB)",
+            "fx-CG50",
+            "Graficación en color obligatoria y Modo Examen IB"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "evitar-falsificaciones-amazon",
+      "heading": "Cómo identificar una Casio original al comprar online",
+      "level": 2,
+      "paragraphs": [
+        "Las calculadoras científicas Casio son uno de los productos escolares más imitados en marketplaces. Una copia falsa suele tener pantalla más borrosa, cálculos estadísticos lentos o errores en funciones trigonométricas inversas.",
+        "Al comprar en Amazon, verifica que el vendedor sea Amazon directamente o la tienda oficial de Casio, y utiliza la función de código QR de autenticidad que incorporan las series ClassWiz modernas en el menú de configuración."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Pregunta primero al departamento de matemáticas del colegio si tienen un modelo recomendado o prohibido para las evaluaciones trimestrales. En secundaria básica, la fx-85SP CW (solar) o la fx-82SP CW cubren el 100 % del currículo sin problemas de normativa.",
+      "Para Bachillerato de ciencias, elige sin dudar la fx-991SP CW; y si el alumno entra en el Programa del Diploma del IB, confirma con el coordinador si el centro prefiere Casio fx-CG50 o Texas Instruments TI-Nspire CX II-T para que las explicaciones de clase coincidan con los botones de su calculadora."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Cuál es la diferencia entre Casio fx-82SP CW y fx-350SP CW?",
+      "answer": "En la práctica tienen las mismas funciones matemáticas y el mismo diseño ClassWiz. La fx-82SP CW está pensada para el canal escolar general y es la más fácil de encontrar en packs de vuelta al cole."
+    },
+    {
+      "question": "¿La Casio fx-991SP CW está permitida en la EvAU / PAU?",
+      "answer": "En la mayoría de comunidades autónomas sí se permite porque no es programable ni gráfica ni realiza cálculo simbólico (CAS), aunque conviene revisar el listado oficial publicado cada año por la universidad coordinadora de tu región."
+    },
+    {
+      "question": "¿Merece la pena comprar la fx-CG50 si no hace IB?",
+      "answer": "En general no. Para Bachillerato nacional español o sistemas latinoamericanos donde no permiten gráficas en exámenes finales, la fx-991SP CW cuesta menos de un tercio y se aprovecha mucho más en pruebas reales."
+    },
+    {
+      "question": "¿Se puede cambiar el idioma de la Casio fx-82SP CW?",
+      "answer": "Sí. Desde el menú de configuración del sistema puedes alternar entre español, catalán, euskera, gallego y portugués (y en modelos internacionales entre inglés, español y otros idiomas según región)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

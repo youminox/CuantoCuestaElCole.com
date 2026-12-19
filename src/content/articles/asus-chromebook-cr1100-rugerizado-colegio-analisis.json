@@ -1,0 +1,251 @@
+{
+  "id": 66,
+  "slug": "asus-chromebook-cr1100-rugerizado-colegio-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Asus Chromebook CR1100 Rugerozado: Análisis para Colegios",
+  "metaDescription": "Probamos el Asus Chromebook CR1100 diseñado con certificación militar antichoque y teclado resistente a derrames para niños de primaria y ESO.",
+  "primaryKeyword": "asus chromebook cr1100",
+  "secondaryKeywords": [
+    "asus chromebook cr1100 espana",
+    "asus chromebook cr1100 latinoamerica",
+    "comparativa asus chromebook cr1100 amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Asus Chromebook CR1100, Acer Chromebook Spin 511 en Amazon.",
+  "amazonBrandsModels": [
+    "Asus Chromebook CR1100",
+    "Acer Chromebook Spin 511"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria y Secundaria (6 a 14 años)",
+    "budgetTier": "Económico / Gama media escolar",
+    "compatibility": "Google Workspace for Education / Classroom",
+    "durability": "4 a 5 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-20",
+  "publishedAt": "2026-12-20",
+  "updatedAt": "2026-12-20",
+  "readTime": "8 min de lectura",
+  "wordCount": 1656,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Asus Chromebook CR1100 es uno de los portátiles escolares más resistentes de Amazon gracias a su chasis con bordes de goma, certificación militar MIL-STD-810H y teclado resistente a derrames de hasta 330 ml. Su procesador Intel Celeron y 4 u 8 GB de RAM bastan de sobra para Google Classroom, Docs y videollamadas en Primaria y primeros cursos de Secundaria, priorizando durabilidad frente a potencia bruta.",
+  "comparisonTable": {
+    "caption": "Comparativa de Chromebooks rugerizados de 11,6 pulgadas para colegio",
+    "headers": [
+      "Modelo",
+      "Resistencia física",
+      "Procesador y RAM",
+      "Versión táctil / 360°",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Asus Chromebook CR1100",
+        "MIL-STD-810H + bordes goma + 330 ml",
+        "Intel Celeron N4500 / N5100, 4–8 GB",
+        "Sí (en variante CR1100FKA)",
+        "230–340 € / USD"
+      ],
+      [
+        "Acer Chromebook Spin 511",
+        "MIL-STD-810H + teclas ancladas",
+        "Intel Celeron N4500, 4–8 GB",
+        "Sí, bisagra 360° con lápiz EMR",
+        "260–360 € / USD"
+      ],
+      [
+        "Lenovo 300e Chromebook",
+        "Refuerzo en esquinas + teclado sellado",
+        "MediaTek / Intel Celeron, 4–8 GB",
+        "Sí, convertible táctil",
+        "240–330 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Asus Chromebook CR1100 (CR1100CKA / CR1100FKA)",
+      "badge": "Más Resistente a Golpes",
+      "bestFor": "Alumnos de Primaria y Secundaria que transportan el portátil a diario en la mochila",
+      "gradeLevel": "Primaria y Secundaria (6–14 años)",
+      "priceRange": "230–340 € / USD",
+      "keySpecs": [
+        "Pantalla antirreflejos de 11,6 pulgadas (opción táctil 360° en FKA)",
+        "Certificación militar MIL-STD-810H contra caídas de hasta 120 cm",
+        "Teclado antiderrames con teclas separadas difíciles de arrancar",
+        "Autonomía real de 10 a 12 horas con carga USB-C"
+      ],
+      "pros": [
+        "Parachoques de goma alrededor de todo el perímetro para absorber caídas",
+        "Diseño modular que facilita cambiar teclado o batería en servicio técnico",
+        "Tratamiento antimicrobiano ASUS BacGuard y agarre texturizado antideslizante"
+      ],
+      "cons": [
+        "Pantalla de 11,6 pulgadas con resolución HD (1366x768) justa para multitarea avanzada",
+        "Los 4 GB de RAM de la versión base se quedan cortos si se abren muchas pestañas"
+      ],
+      "analysis": "El Asus Chromebook CR1100 no busca competir en delgadez ni en acabados metálicos, sino sobrevivir al trato real de un colegio durante varios años. Todo el chasis está envuelto en un protector de goma absorbente que protege las esquinas cuando la mochila cae al suelo en el patio o en el autobús escolar. Su teclado soporta derrames accidentales de agua o zumo de hasta 330 ml sin dañar la placa base, y el espacio reducido entre teclas y chasis dificulta que los niños más pequeños arranquen las teclas por curiosidad. Existen dos variantes principales en Amazon: la CR1100CKA (formato portátil clásico con apertura de 180°) y la CR1100FKA (convertible 360° con pantalla táctil y stylus integrado en algunos lotes). Para uso exclusivo de Google Classroom, formularios, Docs y YouTube educativo funciona con fluidez, aunque recomendamos optar por la configuración de 8 GB de RAM y 64 GB de almacenamiento eMMC siempre que el presupuesto lo permita.",
+      "queryES": "asus chromebook cr1100",
+      "queryUS": "asus chromebook cr1100"
+    },
+    {
+      "name": "Acer Chromebook Spin 511 (R753T)",
+      "badge": "Mejor Lápiz Táctil",
+      "bestFor": "Colegios que piden tableta convertible con lápiz óptico para dibujar o subrayar",
+      "gradeLevel": "Primaria y Secundaria",
+      "priceRange": "260–360 € / USD",
+      "keySpecs": [
+        "Pantalla táctil IPS de 11,6 pulgadas con Gorilla Glass antimicrobiano",
+        "Bisagra convertible de 360 grados",
+        "Compatible con lápiz Wacom EMR sin pilas (según versión)",
+        "Doble cámara para modo tablet en algunas configuraciones"
+      ],
+      "pros": [
+        "Panel IPS con mejores ángulos de visión que las pantallas TN básicas",
+        "Teclas mecánicamente ancladas para resistir tirones",
+        "Excelente autonomía superior a las 10 horas reales"
+      ],
+      "cons": [
+        "Ligeramente más pesado que un portátil doméstico de 11 pulgadas",
+        "El lápiz óptico no viene incluido en todas las referencias de Amazon"
+      ],
+      "analysis": "El Acer Chromebook Spin 511 es el rival directo más cercano al Asus CR1100 en entornos escolares BYOD (Bring Your Own Device). Comparte la certificación militar de resistencia, el teclado con drenaje para líquidos y el procesador Intel Celeron de bajo consumo, pero destaca especialmente cuando el alumno utiliza aplicaciones de dibujo, toma apuntes manuscritos sobre PDFs o trabaja en modo tableta. La inclusión habitual de cristal Gorilla Glass en su versión táctil aporta un extra de tranquilidad frente a arañazos de bolígrafos o reglas dentro de la mochila.",
+      "queryES": "acer chromebook spin 511",
+      "queryUS": "acer chromebook spin 511"
+    },
+    {
+      "name": "Lenovo 300e Chromebook (Gen 3 / Gen 4)",
+      "badge": "Alternativa Compacta",
+      "bestFor": "Familias que buscan un convertible robusto con buena disponibilidad de repuestos",
+      "gradeLevel": "Primaria y ESO",
+      "priceRange": "240–330 € / USD",
+      "keySpecs": [
+        "Pantalla HD táctil de 11,6 pulgadas con bisagra 360°",
+        "Puertos USB-C, USB-A y lector microSD completos",
+        "Teclado sellado resistente a salpicaduras",
+        "Actualizaciones automáticas de ChromeOS garantizadas a largo plazo"
+      ],
+      "pros": [
+        "Teclado cómodo con buen recorrido para empezar a mecanografiar",
+        "Gran disponibilidad de cargadores y fundas compatibles",
+        "Peso contenido alrededor de 1,3 kg"
+      ],
+      "cons": [
+        "Los marcos alrededor de la pantalla son bastante gruesos",
+        "El brillo máximo es moderado en aulas muy soleadas"
+      ],
+      "analysis": "Lenovo cuenta con una larga trayectoria equipando aulas completas con su serie 'e', y el 300e Chromebook mantiene ese enfoque pragmático. Al igual que el Asus CR1100, soporta caídas cotidianas desde la altura de un pupitre gracias a sus esquinas reforzadas y bisagras pensadas para miles de aperturas. Su punto fuerte frente a la competencia es la ergonomía del teclado Lenovo, algo más agradable para redacciones largas en 5.º y 6.º de Primaria o primeros años de Secundaria.",
+      "queryES": "lenovo 300e chromebook",
+      "queryUS": "lenovo 300e chromebook"
+    }
+  ],
+  "sections": [
+    {
+      "id": "que-significa-certificacion-militar-en-colegio",
+      "heading": "Qué aguanta realmente la certificación MIL-STD-810H en un colegio",
+      "level": 2,
+      "paragraphs": [
+        "La etiqueta MIL-STD-810H no significa que el portátil sea indestructible si se lanza adrede, pero sí certifica que ha superado pruebas estandarizadas de caídas sobre superficies duras desde unos 120 centímetros (la altura aproximada de un pupitre o una mesa de comedor), vibraciones y cambios de temperatura.",
+        "En el Asus Chromebook CR1100, la ventaja práctica está en la barra de goma que rodea la tapa y la base, además de los puertos USB-C reforzados para evitar que la clavija se rompa si un niño tira del cable de carga al levantarse."
+      ],
+      "bullets": [
+        "Resiste caídas accidentales desde la mesa escolar gracias a los amortiguadores internos.",
+        "El drenaje del teclado evita cortocircuitos por derrames de agua de hasta 330 ml.",
+        "La superficie rugosa mejora el agarre en manos pequeñas y oculta arañazos."
+      ]
+    },
+    {
+      "id": "diferencia-cr1100cka-y-cr1100fka",
+      "heading": "Diferencias clave entre Asus CR1100CKA y CR1100FKA",
+      "level": 2,
+      "paragraphs": [
+        "Antes de comprar en Amazon, conviene fijarse en las letras finales del modelo. El Asus Chromebook CR1100CKA es un portátil tradicional tipo concha con bisagra de 180 grados y pantalla mate sin función táctil, más barato y sin reflejos bajo luces fluorescentes de aula.",
+        "Por su parte, el Asus Chromebook CR1100FKA es un modelo convertible de 360 grados con pantalla táctil brillante, cámara orientada hacia el exterior en modo tablet y compatibilidad con lápiz digital integrado. Solo merece pagar la diferencia por el FKA si el colegio utiliza apps táctiles o actividades de escritura a mano."
+      ],
+      "callout": {
+        "label": "Recomendación de configuración",
+        "text": "Evita los modelos con 32 GB de almacenamiento si planeas usar el equipo más de dos cursos. Elige siempre la versión de 64 GB eMMC y, si el precio es similar, prioriza 8 GB de RAM."
+      }
+    },
+    {
+      "id": "rendimiento-en-google-classroom-y-meet",
+      "heading": "Rendimiento real en Google Classroom, Meet y navegación",
+      "level": 2,
+      "paragraphs": [
+        "ChromeOS consume muy pocos recursos comparado con Windows 11, lo que permite que un procesador Intel Celeron N4500 o N5100 mueva con soltura Google Docs, Presentaciones, Kahoot y plataformas editoriales como BlinkLearning o Santillana.",
+        "Sin embargo, en videollamadas de Google Meet con la cámara encendida mientras se comparte pantalla, la variante de 4 GB de RAM puede ralentizarse si hay más de ocho pestañas abiertas a la vez. Enseñando al estudiante a cerrar pestañas innecesarias, el equipo cumple perfectamente hasta 2.º o 3.º de Secundaria."
+      ]
+    },
+    {
+      "id": "vida-util-actualizaciones-chromeos-aue",
+      "heading": "Hasta cuándo recibe actualizaciones (AUE) el Asus CR1100",
+      "level": 2,
+      "paragraphs": [
+        "Google asigna a cada Chromebook una fecha de caducidad de actualizaciones automáticas (Auto Update Expiration). En el caso de la familia Asus Chromebook CR1100 basada en plataforma Intel Jasper Lake, el soporte oficial alcanza hasta mediados de 2030 o 2031 según la revisión.",
+        "Esto garantiza que el equipo recibirá parches de seguridad y compatibilidad con las consolas de gestión escolar durante toda la etapa de Primaria y buena parte de Secundaria."
+      ],
+      "table": {
+        "caption": "Idoneidad del Asus Chromebook CR1100 según etapa escolar",
+        "headers": [
+          "Etapa educativa",
+          "Adecuación",
+          "Motivo principal"
+        ],
+        "rows": [
+          [
+            "Primaria (6–12 años)",
+            "Excelente",
+            "Máxima resistencia a caídas y derrames; tamaño compacto 11,6\"."
+          ],
+          [
+            "Secundaria básica (12–14 años)",
+            "Muy buena",
+            "Ideal para Classroom y ofimática; recomendable versión de 8 GB RAM."
+          ],
+          [
+            "Bachillerato (16–18 años)",
+            "Limitada",
+            "Pantalla de 11,6\" pequeña para edición intensiva y falta de software Windows/Mac."
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Lo primero es confirmar en la ficha de Amazon el idioma del teclado (QWERTY español con tecla Ñ en Amazon.es, o teclado US/latinoamericano en Amazon.com según tu preferencia). Muchos vendedores externos liquidan lotes de Chromebook reacondicionados o con teclado alemán/francés a precio muy bajo; revisa siempre las reseñas y el vendedor antes de añadir al carrito.",
+      "También pregunta en el colegio si exigen comprar la 'Licencia de Gestión de Google Chrome Education' a través del propio centro. En muchos colegios privados y concertados el alumno lleva el dispositivo comprado por la familia, pero el departamento IT vincula el Chromebook a la red escolar el primer día de clase."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿El Asus Chromebook CR1100 sirve para instalar Word o programas de Windows?",
+      "answer": "No permite instalar programas tradicionales de Windows (.exe) porque funciona con ChromeOS. Sin embargo, puede utilizar Google Docs sin conexión, Microsoft Word en su versión web desde el navegador o la app de Android desde Google Play Store si la cuenta escolar lo autoriza."
+    },
+    {
+      "question": "¿Cuánto dura realmente la batería en una jornada escolar?",
+      "answer": "Con brillo medio en aula y uso mixto de navegador, Docs y plataformas educativas, alcanza entre 9 y 11 horas reales. Un estudiante puede completar toda la mañana y la tarde de deberes sin llevar el cargador en la mochila."
+    },
+    {
+      "question": "¿Es mejor pantalla de 11,6 pulgadas o de 14 pulgadas para un niño?",
+      "answer": "Para Primaria y primeros años de Secundaria, las 11,6 pulgadas son más manejables sobre pupitres estrechos y caben mejor en mochilas infantiles. A partir de los 14 o 15 años, cuando redactan trabajos extensos, conviene dar el salto a 14 pulgadas."
+    },
+    {
+      "question": "¿Qué pasa si se rompe una tecla o el teclado en el Asus CR1100?",
+      "answer": "El diseño modular del CR1100 permite retirar el teclado superior quitando apenas unos tornillos inferiores sin desmontar la placa base ni la pantalla, lo que abarata enormemente cualquier reparación fuera de garantía."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

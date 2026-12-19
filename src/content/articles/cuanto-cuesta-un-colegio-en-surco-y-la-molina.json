@@ -1,0 +1,150 @@
+{
+  "id": 94,
+  "slug": "cuanto-cuesta-un-colegio-en-surco-y-la-molina",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Cuánto Cuesta un Colegio en Surco y La Molina: Comparativa",
+  "metaDescription": "Rangos actualizados de colegios bilingües, católicos e internacionales en Santiago de Surco y La Molina para familias que comparan distritos.",
+  "primaryKeyword": "cuanto cuesta un colegio en surco y la molina",
+  "secondaryKeywords": [
+    "cuanto cuesta un colegio en surco y la molina espana",
+    "cuanto cuesta un colegio en surco y la molina latinoamerica",
+    "guia cuanto cuesta colegio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre cuanto cuesta un colegio en surco y la molina en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Santa María",
+    "Recoleta",
+    "Casuarinas"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Inicial, Primaria y Secundaria (Lima, Perú)",
+    "budgetTier": "Presupuesto familiar S/ 900 a S/ 4.500+ al mes",
+    "compatibility": "Colegios bilingües, católicos, IB y redes privadas",
+    "durability": "Planificación financiera de 11 a 14 años escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-02",
+  "publishedAt": "2027-01-02",
+  "updatedAt": "2027-01-02",
+  "readTime": "6 min de lectura",
+  "wordCount": 1137,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Santiago de Surco y La Molina (Lima), las pensiones escolares privadas oscilan entre S/ 900 y S/ 1.800 mensuales en colegios privados locales o de red, entre S/ 1.800 y S/ 3.000 en colegios bilingües y católicos tradicionales (como Santa María o Recoleta), y entre S/ 3.200 y más de S/ 4.800 en colegios internacionales con Bachillerato Internacional (IB), además de cuotas de ingreso que van desde cero hasta US$ 15.000–18.000.",
+  "sections": [
+    {
+      "id": "panorama-de-costos-surco-vs-la-molina",
+      "heading": "Por qué Surco y La Molina concentran la mayor oferta privada de Lima",
+      "level": 2,
+      "paragraphs": [
+        "Santiago de Surco y La Molina reúnen una parte muy significativa de los colegios privados más demandados de Lima Este y Lima Sur. Aunque comparten cercanía geográfica y muchas familias evalúan centros en ambos distritos indistintamente, la estructura de costos y las características de los campus varían según la zona específica (Chacarilla, Monterrico, Las Casuarinas, Camacho o Rinconada).",
+        "Al calcular el presupuesto anual real no basta con mirar la pensión mensual (10 cuotas al año, de marzo a diciembre). Hay que sumar la matrícula anual (equivalente a una pensión), la cuota de ingreso única al postular, la movilidad escolar si no se vive cerca, los uniformes, libros en inglés y los posibles incrementos anuales de pensión entre Primaria y Secundaria."
+      ],
+      "bullets": [
+        "10 pensiones anuales más 1 matrícula = 11 cuotas fijas al año.",
+        "Diferencia habitual de S/ 150 a S/ 400 mensuales entre Inicial y Secundaria dentro del mismo colegio.",
+        "En colegios de alta demanda, los procesos de admisión arrancan con 18 a 24 meses de anticipación."
+      ]
+    },
+    {
+      "id": "rangos-de-pensiones-y-cuotas-de-ingreso",
+      "heading": "Rangos actualizados de pensión y cuota de ingreso por segmento",
+      "level": 2,
+      "paragraphs": [
+        "Para comparar con claridad sin perderse entre decenas de nombres, resulta útil dividir los colegios de Surco y La Molina en cuatro grandes escalones económicos según su proyecto lingüístico, infraestructura deportiva y certificaciones internacionales.",
+        "En el segmento medio-bajo y medio destacan colegios privados modernos sin cuota de ingreso elevada o redes educativas consolidadas. En el segmento tradicional y bilingüe intermedio figuran instituciones históricas de fuerte comunidad de exalumnos (como Santa María Marianistas en Surco o Sagrados Corazones Recoleta en La Molina). Finalmente, en la franja superior se ubican los colegios internacionales bilingües y con Diploma IB (como Casuarinas International College, Roosevelt o Newton en el límite distrital)."
+      ],
+      "table": {
+        "caption": "Rangos orientativos de inversión escolar en Surco y La Molina (referencia 2026–2027)",
+        "headers": [
+          "Segmento de colegio",
+          "Pensión mensual (Primaria–Sec.)",
+          "Cuota de ingreso aprox.",
+          "Ejemplos de perfil"
+        ],
+        "rows": [
+          [
+            "Privado local / Red educativa",
+            "S/ 850 – S/ 1.650",
+            "S/ 0 – S/ 3.500",
+            "Innova Schools, Trilce, colegios parroquiales o locales"
+          ],
+          [
+            "Bilingüe emergente / Personalizado",
+            "S/ 1.650 – S/ 2.500",
+            "S/ 4.000 – US$ 5.000",
+            "Propuestas activas, grupos reducidos, inglés intensivo"
+          ],
+          [
+            "Tradicional católico / Bilingüe consolidado",
+            "S/ 2.300 – S/ 3.300",
+            "US$ 6.000 – US$ 12.000",
+            "Santa María, Recoleta, Villa María (Planicie), San José de Monterrico"
+          ],
+          [
+            "Internacional / Bachillerato IB completo",
+            "S/ 3.400 – S/ 5.200+",
+            "US$ 12.000 – US$ 18.500",
+            "Casuarinas International College, Newton, Franklin D. Roosevelt"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gastos-ocultos-movilidad-y-trafico",
+      "heading": "El costo oculto decisivo: movilidad escolar y horas de tráfico",
+      "level": 2,
+      "paragraphs": [
+        "Quienes comparan un colegio en Chacarilla (Surco) frente a uno en La Planicie o Rinconada (La Molina) descubren rápido que la logística diaria pesa casi tanto como la pensión. Cruzar la avenida Javier Prado o el óvalo Monitor en hora punta escolar (7:00 a 8:15 a. m.) puede añadir entre 35 y 60 minutos por trayecto si la vivienda está en el distrito vecino.",
+        "Contratar una movilidad escolar privada segura entre Surco y La Molina oscila entre S/ 450 y S/ 750 mensuales por niño dependiendo de la distancia y si es servicio compartido ida y vuelta. En dos hijos, ese rubro suma fácilmente entre S/ 9.000 y S/ 14.000 extra al año."
+      ],
+      "callout": {
+        "label": "Regla de presupuesto familiar",
+        "text": "Antes de enamorarte de un campus, suma pensión + matrícula prorrateada + movilidad + libros/uniformes. Un colegio S/ 400 más barato pero alejado termina costando igual que uno cercano al sumar movilidad y gasolina."
+      }
+    },
+    {
+      "id": "diferencias-de-perfil-academico-y-beneficios-hermanos",
+      "heading": "Descuentos por hermanos, seguros y política de reajustes anuales",
+      "level": 2,
+      "paragraphs": [
+        "Para familias con dos o tres hijos, la política de descuentos en la cuota de ingreso marca una diferencia enorme. Muchos colegios tradicionales y bilingües de Surco y La Molina reducen entre un 25 % y un 50 % la cuota de ingreso del segundo y tercer hermano, aunque las pensiones mensuales suelen mantenerse íntegras o con descuentos mínimos de 5 % a 10 %.",
+        "También conviene revisar el historial de incrementos de pensión de los últimos tres años (por normativa peruana, los colegios deben informar el costo del año siguiente antes del proceso de matrícula). En colegios de primer nivel, un ajuste anual de 4 % a 7 % por inflación docente y mantenimiento de campus es habitual, lo que implica que la pensión de 1.º de Primaria será sensiblemente mayor al llegar a 5.º de Secundaria."
+      ]
+    },
+    {
+      "id": "como-comparar-y-decidir-sin-sobreendeudarse",
+      "heading": "Criterios prácticos para elegir entre Surco y La Molina sin ahogar las finanzas",
+      "level": 2,
+      "paragraphs": [
+        "Un criterio saludable que recomiendan asesores de presupuesto familiar es que la suma de educación escolar (pensiones y matrícula prorrateada) no supere el 20 % al 25 % de los ingresos netos mensuales del hogar. Superar ese umbral deja poco margen ante imprevistos médicos, laborales o actividades extracurriculares.",
+        "Visita al menos tres opciones de distintos escalones en el distrito donde realmente vives o planeas mudarte en los próximos tres años. Muchos colegios personalizados o bilingües intermedios ofrecen hoy certificaciones Cambridge e intercambios sólidos a mitad de cuota de ingreso que los colegios internacionales más exclusivos."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿La cuota de ingreso en colegios de Surco y La Molina es reembolsable si nos mudamos?",
+      "answer": "En Perú, según la normativa del Indecopi y la Ley de Centros Educativos Privados, la cuota de ingreso puede devolverse de forma proporcional al tiempo que el alumno no permaneció en el colegio en determinados supuestos de retiro, descontando depreciación y gastos administrativos según fórmula legal vigente. Revisa siempre la cláusula exacta en el reglamento interno antes de pagar."
+    },
+    {
+      "question": "¿Cuánto cuesta en promedio un colegio bilingüe bueno en La Molina o Surco?",
+      "answer": "Un colegio bilingüe consolidado (sin llegar a las tarifas de colegios americanos o británicos de élite) se sitúa mayoritariamente entre S/ 1.900 y S/ 3.100 de pensión mensual, con cuotas de ingreso entre US$ 4.000 y US$ 10.000 según antigüedad, campus deportivo e idiomas."
+    },
+    {
+      "question": "¿Conviene pagar colegio IB desde Inicial o cambiar en Secundaria?",
+      "answer": "Si el presupuesto está justo, muchos padres eligen un colegio sólido de pensión intermedia durante Inicial y Primaria (ahorrando miles de soles en pensión y cuota de ingreso) y evalúan el cambio a un programa con Bachillerato Internacional recién en los últimos años de Secundaria, si el perfil académico del estudiante apunta a universidades del extranjero."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": 250,
+  "slug": "cuanto-cuesta-un-colegio-privado-buenos-aires-zona-norte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Cuánto Cuesta un Colegio Privado Bilingüe en Buenos Aires",
+  "metaDescription": "Costos mensuales en dólares y pesos de colegios bilingües de CABA y Zona Norte (Olivos, San Isidro, Nordelta) y qué cubre la doble jornada.",
+  "primaryKeyword": "cuanto cuesta un colegio privado buenos aires",
+  "secondaryKeywords": [
+    "cuanto cuesta un colegio privado buenos aires espana",
+    "cuanto cuesta un colegio privado buenos aires latinoamerica",
+    "guia cuanto cuesta colegio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre cuanto cuesta un colegio privado buenos aires en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "St. Andrew's",
+    "Northlands"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Inicial, Primaria y Secundaria",
+    "budgetTier": "Presupuesto familiar anual",
+    "compatibility": "CABA y Zona Norte GBA (Olivos, San Isidro, Tigre/Nordelta)",
+    "durability": "Planificación plurianual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-16",
+  "publishedAt": "2027-03-16",
+  "updatedAt": "2027-03-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 925,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La cuota mensual de un colegio privado bilingüe en Buenos Aires (CABA y Zona Norte) oscila habitualmente entre 450 y 1.600 USD mensuales según prestigio, doble escolaridad y certificaciones internacionales como IB o IGCSE. A ese arancel hay que sumar matrícula anual (equivalente a 1 o 1,5 cuotas), comedor, transporte escolar, uniformes y materiales digitales.",
+  "sections": [
+    {
+      "id": "rangos-cuotas-caba-zona-norte",
+      "heading": "Rangos de cuotas mensuales en CABA y Zona Norte (Olivos, San Isidro, Nordelta)",
+      "level": 2,
+      "paragraphs": [
+        "El mercado de colegios privados bilingües en el Área Metropolitana de Buenos Aires es muy heterogéneo y combina instituciones con subvención parcial estatal y colegios 100 % privados sin aporte oficial. En los últimos años, las cuotas se actualizan de forma periódica acompañando paritarias docentes e inflación, pero expresadas en dólares estadounidenses mantienen bandas bastante estables.",
+        "En Zona Norte —especialmente en el corredor Vicente López, Olivos, Martínez, San Isidro y los barrios cerrados de Tigre y Nordelta— se concentran tanto colegios bilingües de gama media-alta como las instituciones tradicionales británicas, estadounidenses, francesas o alemanas de mayor arancel del país."
+      ],
+      "table": {
+        "caption": "Bandas orientativas de arancel mensual en colegios privados bilingües de Buenos Aires (referencia en USD)",
+        "headers": [
+          "Segmento de colegio",
+          "Ejemplos de perfil / zona",
+          "Cuota mensual aproximada",
+          "Jornada habitual"
+        ],
+        "rows": [
+          [
+            "Bilingüe con subvención parcial",
+            "Colegios parroquiales o laicos de barrio (CABA / Olivos)",
+            "250 – 450 USD",
+            "Simple o extendida"
+          ],
+          [
+            "Privado bilingüe gama media-alta",
+            "Colegios de Nordelta, Pilar, Belgrano, Núñez",
+            "550 – 900 USD",
+            "Doble escolaridad"
+          ],
+          [
+            "Élite tradicional e internacionales (IB / IGCSE)",
+            "St. Andrew's, Northlands, San Andrés, Lincoln, Goethe",
+            "1.000 – 1.700+ USD",
+            "Doble escolaridad completa"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "que-incluye-la-doble-jornada",
+      "heading": "Qué incluye realmente la cuota de doble escolaridad",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de precio entre un colegio de jornada simple y uno bilingüe de doble jornada no responde únicamente a las horas de inglés. La doble escolaridad suele incorporar entre el 40 % y el 50 % de la carga horaria en lengua extranjera (ciencias, historia y literatura en inglés), además de deportes obligatorios en campo propio, talleres de arte, robótica o música y preparación para exámenes externos de Cambridge (IGCSE) o Bachillerato Internacional (IB).",
+        "En cambio, casi ningún arancel base incluye el almuerzo del comedor ni el servicio de micro escolar. Muchos colegios permiten que el alumno lleve vianda de casa con microondas o termo, lo que supone un ahorro considerable frente al menú diario contratado."
+      ],
+      "bullets": [
+        "Cobertura habitual de la cuota: enseñanza bilingüe, deportes curriculares y uso de campus.",
+        "No suele cubrir: comedor, transporte puerta a puerta, exámenes internacionales IB/Cambridge y viajes de estudio."
+      ]
+    },
+    {
+      "id": "costos-ocultos-matricula-examenes",
+      "heading": "Gastos anuales que no aparecen en la cuota mensual",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular el presupuesto familiar de marzo a diciembre conviene dividir el gasto total anual en doce meses reales y no quedarse solo con la cuota de la entrevista de admisión. La matrícula o reserva de vacante suele cobrarse entre octubre y diciembre del año previo y equivale a una cuota o cuota y media adicional.",
+        "En colegios con ingreso nuevo, algunas instituciones de alta demanda aplican además un derecho de admisión o bono de ingreso por única vez. A partir de secundaria, hay que sumar las tasas en moneda extranjera de los exámenes IGCSE y del Programa del Diploma IB, libros importados y dispositivos BYOD (iPad o Chromebook)."
+      ],
+      "callout": {
+        "label": "Consejo presupuestario",
+        "text": "Pregunta siempre cuántas cuotas se cobran al año: la mayoría factura 10 cuotas (marzo a diciembre) más matrícula, pero algunos cobran 11 o 12."
+      }
+    },
+    {
+      "id": "diferencias-entre-zonas-y-descuentos",
+      "heading": "Diferencias entre CABA y Zona Norte y descuentos por hermanos",
+      "level": 2,
+      "paragraphs": [
+        "Dentro de la Ciudad de Buenos Aires (Belgrano, Palermo, Caballito, Villa Devoto), muchos colegios compensan terrenos más compactos utilizando campos de deportes externos en Núñez o Vicente López, a los que trasladan a los chicos en micro dos tardes por semana. En Zona Norte (San Isidro, Tigre, Pilar), los campus propios con canchas de rugby, hockey y piscina elevan el mantenimiento edilicio y el arancel.",
+        "La mayoría de los colegios privados aplica descuentos por hermanos que van del 10 % al 20 % sobre la cuota a partir del segundo o tercer hijo, aunque rara vez se aplican sobre el comedor o los exámenes externos."
+      ]
+    },
+    {
+      "id": "como-comparar-propuestas-sin-sorpresas",
+      "heading": "Lista de preguntas clave antes de confirmar vacante",
+      "level": 2,
+      "paragraphs": [
+        "Antes de avanzar en el proceso de admisión, solicita por escrito el desglose completo de aranceles del ciclo lectivo actual y el reglamento de actualización de cuotas. En un contexto económico cambiante, saber si el colegio tiene tope regulado o arancel libre evita sobresaltos a mitad de año.",
+        "Verifica también si el uso de uniforme deportivo y formal exige prendas exclusivas de marca propia o permite básicos lisos de tienda, ya que renovar todo el equipo en dos tallas al año puede sumar varios cientos de dólares."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Los colegios bilingües de Buenos Aires cobran en dólares o en pesos?",
+      "answer": "La facturación legal mensual dentro de Argentina se emite en pesos argentinos, aunque las familias y los propios presupuestos institucionales suelen tomar el dólar estadounidense como referencia para comparar niveles de arancel a lo largo del año."
+    },
+    {
+      "question": "¿Cuánto cuesta el comedor y el transporte escolar en Zona Norte?",
+      "answer": "De forma orientativa, el comedor diario suele sumar entre 120 y 220 USD mensuales por hijo, mientras que el transporte escolar puerta a puerta varía según distancia entre 150 y 300 USD al mes."
+    },
+    {
+      "question": "¿Se puede ahorrar en libros y tecnología en colegios bilingües?",
+      "answer": "Sí. Muchos centros cuentan con ferias internas de libros usados y uniformes de segunda mano organizados por familias. Para dispositivos BYOD, conviene confirmar con sistemas del colegio si admiten equipos comprados directamente por la familia."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

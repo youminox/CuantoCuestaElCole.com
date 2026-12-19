@@ -1,0 +1,156 @@
+{
+  "id": 319,
+  "slug": "hidratacion-escolar-en-verano-y-dias-de-deporte",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Hidratación Escolar en Días de Calor y Educación Física",
+  "metaDescription": "Cuánta agua extra añadir en meses calurosos y cómo el hielo en botellas de acero mantiene el agua fresca durante 8 horas.",
+  "primaryKeyword": "hidratacion escolar dias calor deporte",
+  "secondaryKeywords": [
+    "hidratacion escolar dias calor deporte espana",
+    "hidratacion escolar dias calor deporte latinoamerica",
+    "guia hidratacion escolar dias padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre hidratacion escolar dias calor deporte en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Hydro Flask Wide Mouth Kids"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria",
+    "budgetTier": "Económico a Gama media (18–35 € / USD en botella térmica)",
+    "compatibility": "Patio escolar, Educación Física y extraescolares deportivas",
+    "durability": "Botella de acero reutilizable para 3–5 cursos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-18",
+  "publishedAt": "2027-04-18",
+  "updatedAt": "2027-04-18",
+  "readTime": "6 min de lectura",
+  "wordCount": 1151,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En días de calor intenso o cuando el horario incluye Educación Física y deporte extraescolar, un niño de Primaria necesita llevar entre 600 ml y 1 litro de agua en lugar de los 350 ml habituales. Llenar una botella de acero inoxidable de doble pared como la Hydro Flask Wide Mouth Kids con tres o cuatro cubitos de hielo antes del agua fría mantiene la bebida fresca durante ocho horas sin condensación que moje los libros.",
+  "sections": [
+    {
+      "id": "por-que-los-ninos-beben-menos-agua-si-esta-caliente",
+      "heading": "Por qué los niños rechazan el agua tibia en el patio y bajan su rendimiento",
+      "level": 2,
+      "paragraphs": [
+        "La deshidratación leve durante la jornada escolar rara vez produce sed intensa al instante, pero se manifiesta en fatiga temprana, dolor de cabeza al salir de clase y menor atención en las asignaturas de última hora. Cuando una botella de plástico fina o de aluminio sin aislamiento pasa cuatro horas en una mochila bajo el sol del patio o en un vestuario cálido, el agua alcanza pronto los veintiocho o treinta grados.",
+        "La mayoría de los niños y adolescentes da un sorbo al notar el agua tibia con sabor a plástico y cierra la botella sin beber lo necesario. Mantener el agua fresca y sin olores en acero inoxidable 18/8 marca una diferencia real en cuánto líquido terminan ingiriendo antes de volver a casa."
+      ],
+      "bullets": [
+        "Evita botellas de plástico blando reutilizadas durante semanas bajo calor fuerte.",
+        "La doble pared al vacío impide que la botella «sude» por fuera y humedezca cuadernos o libros.",
+        "Las boquillas con pajita abatible facilitan beber rápido en descansos cortos de partido o recreo."
+      ],
+      "callout": {
+        "label": "Indicador sencillo en casa",
+        "text": "Si tu hijo vuelve cada tarde con la botella casi llena en mayo o septiembre, pregúntale si el agua se calentó demasiado o si la boquilla le resulta incómoda de abrir con una mano."
+      }
+    },
+    {
+      "id": "cuanta-agua-enviar-segun-edad-y-actividad-fisica",
+      "heading": "Cuánta agua preparar según la edad, el clima y los días de deporte",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta cargar con una cantimplora enorme de un litro y medio para un niño de seis años, porque el peso extra dificulta el manejo y sobrecarga la mochila. La clave está en ajustar el volumen de la botella según la etapa escolar y prever si el colegio dispone de fuentes de relleno seguras.",
+        "En colegios de España y Latinoamérica donde las fuentes quedan cerradas por mantenimiento o tienen poca presión en verano, conviene enviar la ración completa desde casa los días con clase de Educación Física o entrenamiento vespertino."
+      ],
+      "table": {
+        "caption": "Guía orientativa de capacidad de botella escolar por edad y actividad",
+        "headers": [
+          "Etapa escolar",
+          "Día normal templado",
+          "Día de calor o Educación Física",
+          "Capacidad de botella recomendada"
+        ],
+        "rows": [
+          [
+            "Infantil (3–5 años)",
+            "300–400 ml",
+            "450–500 ml",
+            "355 ml (12 oz) con relleno o 500 ml"
+          ],
+          [
+            "Primaria (6–11 años)",
+            "500–600 ml",
+            "750–900 ml",
+            "590 ml (20 oz) o dos botellas de 400 ml"
+          ],
+          [
+            "Secundaria / Bachillerato (12–18 años)",
+            "750 ml",
+            "1.000–1.200 ml",
+            "750 ml a 950 ml (24–32 oz)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "truco-del-hielo-y-botellas-de-boca-ancha",
+      "heading": "El truco de la boca ancha y el hielo para aguantar 8 horas frías",
+      "level": 2,
+      "paragraphs": [
+        "Las botellas térmicas de cuello muy estrecho apenas dejan pasar hielo picado y resultan difíciles de fregar por dentro. Por eso destacan modelos de boca ancha como la Hydro Flask Wide Mouth Kids (disponible en 355 ml y 590 ml), cuyo diámetro permite introducir cubitos de hielo normales directamente desde la bandeja del congelador.",
+        "Llenar un cuarto de la botella con hielo y completar con agua fresca de nevera garantiza agua fría desde las ocho de la mañana hasta la salida de extraescolares a las cinco de la tarde. Además, su base de silicona protectora evita ruidos metálicos fuertes sobre el pupitre y amortigua caídas en el gimnasio."
+      ],
+      "bullets": [
+        "Añade entre 3 y 5 cubitos de hielo en meses de calor para lograr ocho horas de frescor.",
+        "Comprueba que la botella entre en el bolsillo lateral elástico de la mochila sin forzar la costura.",
+        "En días de calor extremo, guarda la botella en el bolsillo exterior a la sombra si el niño deja la mochila al sol."
+      ]
+    },
+    {
+      "id": "que-evitar-en-la-botella-escolar-zumos-y-bebidas-azucaradas",
+      "heading": "Por qué reservar el termo escolar solo para agua (y evitar bebidas isotónicas)",
+      "level": 2,
+      "paragraphs": [
+        "Salvo indicación médica concreta o competiciones deportivas muy prolongadas al sol, los escolares no necesitan bebidas isotónicas azucaradas ni zumos envasados para una clase de Educación Física de cincuenta minutos. El agua sola hidrata mejor, no da picos de glucosa ni ensucia las válvulas de silicona.",
+        "Introducir zumos o batidos en botellas con pajita interna de silicona genera residuos difíciles de limpiar en los codos de la boquilla y favorece la aparición de moho negro en apenas dos días de calor."
+      ],
+      "callout": {
+        "label": "Agua natural con sabor sin azúcar",
+        "text": "Si a un niño le cuesta beber agua sola, añadir una rodaja fina de naranja o limón dentro de la botella de boca ancha por la mañana aporta aroma fresco sin azúcares ni residuos pegajosos."
+      }
+    },
+    {
+      "id": "higiene-semanal-de-boquillas-y-juntas-de-silicona",
+      "heading": "Limpieza de boquillas, pajitas y gomas antifugas sin complicaciones",
+      "level": 2,
+      "paragraphs": [
+        "Incluso usando únicamente agua, la boca humana transfiere bacterias y restos de comida a la boquilla abatible cada día. Dejar la botella cerrada todo el fin de semana en la mochila produce mal olor en pocas horas.",
+        "Adquirir la costumbre de vaciar el agua sobrante cada tarde al llegar de clase, enjuagar la tapa con jabón neutro y dejarla secar abierta boca abajo durante la noche mantiene el equipo impecable. Una vez a la semana conviene usar un cepillo fino de pajitas y retirar la junta de goma para evitar humedad atrapada."
+      ],
+      "bullets": [
+        "Tener un cepillo fino para pajitas junto al fregadero facilita la limpieza en treinta segundos.",
+        "Revisar cada mes el estado de la boquilla de silicona por si el niño la mordisquea en clase.",
+        "Comprar un tapón de repuesto si el fabricante ofrece recambios alarga varios años la vida de la botella."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El acero inoxidable de las botellas térmicas pesa demasiado para un niño de Primaria?",
+      "answer": "Una botella térmica vacía de 355 a 500 ml pesa entre 240 y 300 gramos, apenas ciento cincuenta gramos más que una de plástico duro. Ese mínimo peso extra compensa sobradamente porque evita condensación que moje los libros y mantiene el agua fría todo el día."
+    },
+    {
+      "question": "¿Es peligroso que beban agua muy fría después de correr en Educación Física?",
+      "answer": "No es peligroso, aunque dar grandes tragos de agua helada de golpe con el estómago agitado puede resultar molesto. Los niños pequeños regulan bien la temperatura bebiendo a sorbos pequeños a través de la boquilla con pajita."
+    },
+    {
+      "question": "¿Se puede meter la Hydro Flask Wide Mouth Kids en el lavavajillas?",
+      "answer": "Los modelos actuales de Hydro Flask con recubrimiento exterior Color Last suelen ser aptos para la bandeja superior del lavavajillas, aunque lavar el cuerpo de acero a mano con agua tibia y jabón protege mejor el esmalte exterior y las juntas térmicas a largo plazo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

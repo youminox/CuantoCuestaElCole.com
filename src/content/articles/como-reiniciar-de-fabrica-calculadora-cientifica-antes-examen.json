@@ -1,0 +1,157 @@
+{
+  "id": 267,
+  "slug": "como-reiniciar-de-fabrica-calculadora-cientifica-antes-examen",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Resetear una Calculadora Científica Sin Perder Configuración Útil",
+  "metaDescription": "Combinación de teclas exacta para borrar memorias antes de entrar al aula de examen y volver a activar escritura natural.",
+  "primaryKeyword": "resetear calculadora cientifica casio",
+  "secondaryKeywords": [
+    "resetear calculadora cientifica casio espana",
+    "resetear calculadora cientifica casio latinoamerica",
+    "guia resetear calculadora cientifica padres"
+  ],
+  "searchIntentSummary": "Estudiantes de secundaria, bachillerato y pruebas de acceso (EBAU/Selectividad/IB) necesitan saber cómo borrar la memoria de su calculadora científica Casio y restaurar la escritura natural y grados sexagesimales en segundos.",
+  "amazonBrandsModels": [
+    "Casio fx-991SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria, Bachillerato y Pruebas de Acceso",
+    "budgetTier": "Guía gratuita de uso",
+    "compatibility": "Casio ClassWiz CW, SPX II, fx-82 y fx-991",
+    "durability": "Conocimiento clave para exámenes"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-24",
+  "publishedAt": "2027-03-24",
+  "updatedAt": "2027-03-24",
+  "readTime": "5 min de lectura",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En las Casio ClassWiz clásicas (fx-82SPX, fx-991SPX) pulsa SHIFT + 9, elige '3: Todo' y confirma con '=' y 'AC'. En las nuevas Casio ClassWiz CW (fx-82SP CW, fx-991SP CW) ve a SETTINGS > Reset > Initialize All y confirma. Tras cualquier reseteo completo, entra en Setup/Settings para comprobar que el formato de entrada/salida esté en escritura natural (MathIO) y la unidad angular en grados (Deg) o radianes (Rad) según el examen.",
+  "sections": [
+    {
+      "id": "cuando-exigen-resetear-calculadora-examen",
+      "heading": "Por qué los profesores revisan o piden resetear la calculadora",
+      "level": 2,
+      "paragraphs": [
+        "En exámenes finales de matemáticas, física, química y pruebas oficiales de acceso a la universidad, los vigilantes suelen pedir que las calculadoras entren con la memoria limpia. El motivo es evitar que queden guardados valores en variables (A, B, C, X, Y) o configuraciones atípicas.",
+        "También ocurre con frecuencia el problema contrario: el estudiante cambia sin querer la unidad de ángulos a radianes o el formato a notación científica fija (FIX/SCI) y empieza a obtener resultados raros en medio del examen. Saber resetearla en diez segundos devuelve la calma al instante."
+      ],
+      "bullets": [
+        "Borra variables guardadas (STO), historial de cálculo y tablas estadísticas.",
+        "Elimina modos de redondeo accidental (FIX) que ocultan decimales reales.",
+        "Corrige errores de trigonometría cuando alguien dejó activados los radianes o gradianes."
+      ]
+    },
+    {
+      "id": "combinacion-teclas-casio-clasicas-y-cw",
+      "heading": "Combinación exacta de teclas según el modelo Casio",
+      "level": 2,
+      "paragraphs": [
+        "Aunque todas las calculadoras científicas Casio comparten una lógica similar, el cambio reciente de la serie ClassWiz SPX II a la nueva gama ClassWiz CW (con botones redondeados y tecla SETTINGS) ha modificado los menús.",
+        "Identifica primero qué modelo lleva tu hijo en la esquina superior de la carcasa para seguir la secuencia exacta sin bloqueos de última hora."
+      ],
+      "table": {
+        "caption": "Secuencia oficial de reseteo y restauración en calculadoras Casio",
+        "headers": [
+          "Familia Casio",
+          "Modelos Habituales",
+          "Secuencia para Borrar Todo",
+          "Cómo Borrar Solo Memorias"
+        ],
+        "rows": [
+          [
+            "ClassWiz CW (actual)",
+            "fx-82SP CW, fx-85SP CW, fx-991SP CW",
+            "SETTINGS > Reset > Initialize All > Yes",
+            "SETTINGS > Reset > Settings & Data / Variable Memory"
+          ],
+          [
+            "ClassWiz SPX II / EX",
+            "fx-82SPX II, fx-570SPX, fx-991SPX",
+            "SHIFT + 9 > 3 (Todo) > = > AC",
+            "SHIFT + 9 > 2 (Memoria) > = > AC"
+          ],
+          [
+            "ES PLUS (clásica)",
+            "fx-82ES Plus, fx-991ES Plus",
+            "SHIFT + 9 > 3 (All) > = > AC",
+            "SHIFT + 9 > 2 (Memory) > = > AC"
+          ],
+          [
+            "MS (pantalla 2 líneas)",
+            "fx-82MS, fx-350MS",
+            "SHIFT + CLR (MODE) > 3 (All) > =",
+            "SHIFT + CLR > 1 (Mcl) > ="
+          ]
+        ]
+      }
+    },
+    {
+      "id": "configuracion-util-recuperar-despues-reset",
+      "heading": "Los 3 ajustes que debes revisar justo después de resetear",
+      "level": 2,
+      "paragraphs": [
+        "Al ejecutar un 'Initialize All' o 'Reset Todo', la calculadora vuelve al estado de fábrica. En la mayoría de modelos modernos eso ya incluye la escritura natural, pero en algunas series conviene confirmar tres parámetros antes de empezar el primer ejercicio.",
+        "Dedicar quince segundos a esta comprobación evita fallos absurdos como obtener fracciones en formato lineal difícil de leer o calcular senos y cosenos en radianes cuando el problema trabaja en grados."
+      ],
+      "bullets": [
+        "Unidad angular: verifica que en la parte superior aparezca la letra 'D' (Deg / grados) para geometría básica o 'R' (Rad) si estás en trigonometría avanzada de bachillerato.",
+        "Formato Entrada/Salida: selecciona 'MathI/MathO' para ver fracciones y raíces tal como se escriben en el libro.",
+        "Separador decimal: revisa si prefieres punto o coma decimal según la costumbre de tu país."
+      ],
+      "callout": {
+        "label": "Atajo útil en exámenes",
+        "text": "Si el profesor solo pide vaciar variables almacenadas pero te permite conservar tu idioma y preferencias de pantalla, usa la opción de borrar solo 'Memoria' (opción 2 en SHIFT+9) en lugar de 'Todo' (opción 3)."
+      }
+    },
+    {
+      "id": "boton-fisico-trasero-cuando-se-cuelga",
+      "heading": "El botón físico RESET trasero: cuándo usarlo y cuándo evitarlo",
+      "level": 2,
+      "paragraphs": [
+        "Muchas calculadoras científicas antiguas y algunas gráficas llevan un pequeño orificio en la parte trasera marcado como RESET. Solo debe presionarse con la punta de un clip si la pantalla se queda congelada por electricidad estática o tras un cálculo muy pesado que no responde a la tecla AC.",
+        "Para limpiezas antes de un examen, es preferible usar siempre el menú interno por teclado, ya que pulsar el orificio trasero repetidamente con puntas de lápiz puede dañar el contacto interno o dejar restos de grafito dentro."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-pantalla-tras-reinicio",
+      "heading": "Cómo quitar símbolos raros (FIX, SCI, R, G) sin resetear todo",
+      "level": 2,
+      "paragraphs": [
+        "Si ves que la calculadora redondea todos los resultados a dos decimales (aparece 'FIX' arriba) o muestra todo en potencias de diez ('SCI'), no hace falta borrar tu historial si no quieres. Basta con entrar en Setup/Settings, ir a 'Formato numérico' y elegir 'Norm 1' o 'Norm 2'.",
+        "Del mismo modo, si aparece una 'G' arriba (gradianes, casi nunca usada en el colegio) o una 'R' no deseada, entra en 'Unidad angular' y selecciona 'Grado sexagesimal' para recuperar la 'D' habitual."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Resetear la calculadora Casio borra el idioma español?",
+      "answer": "En la serie Casio ClassWiz CW y SPX II, hacer un 'Initialize All' puede devolver el idioma al inglés en algunas versiones si venían así por defecto, aunque se vuelve a cambiar a español en cinco segundos desde el menú SETTINGS > System > Language."
+    },
+    {
+      "question": "¿Cómo se reinicia una Casio fx-991SP CW sin botón SHIFT+9?",
+      "answer": "En los modelos nuevos CW se eliminó la función CLR sobre el número 9. Debes pulsar la tecla SETTINGS, bajar hasta la opción Reset, entrar y seleccionar 'Initialize All' (o 'Settings & Data' si solo quieres reiniciar ajustes y datos)."
+    },
+    {
+      "question": "¿Por qué después de resetear las fracciones me salen en decimal?",
+      "answer": "Depende del modo de salida configurado. En las ClassWiz entra en Configuración (SHIFT + MENU o SETTINGS) > Entrada/Salida y asegúrate de tener marcada la opción 'MathI/MathO' para ver resultados exactos en fracción y raíz; para pasar puntualmente a decimal pulsa la tecla S<=>D o FORMAT."
+    },
+    {
+      "question": "¿Qué diferencia hay entre pulsar AC y hacer un Reset?",
+      "answer": "La tecla AC solo limpia la operación actual en pantalla y vuelve a cero, pero mantiene intactas las variables guardadas en memoria (A, B, C, X), las tablas estadísticas y el historial anterior. El Reset elimina todo ese contenido guardado."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

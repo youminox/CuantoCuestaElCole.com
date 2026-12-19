@@ -1,0 +1,243 @@
+{
+  "id": 68,
+  "slug": "casio-fx-991sp-cw-iberia-classwiz-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Casio fx-991SP CW / fx-991CW ClassWiz: Análisis Completo",
+  "metaDescription": "Revisión a fondo de la calculadora científica más completa de Casio sin gráficos: hoja de cálculo, matrices 4x4, ecuaciones y validez en EBAU.",
+  "primaryKeyword": "casio fx-991sp cw analisis",
+  "secondaryKeywords": [
+    "casio fx-991sp cw analisis espana",
+    "casio fx-991sp cw analisis latinoamerica",
+    "comparativa casio fx-991sp analisis amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Casio fx-991SP CW, Casio fx-82SP CW, TI-30X Pro MathPrint en Amazon.",
+  "amazonBrandsModels": [
+    "Casio fx-991SP CW",
+    "Casio fx-82SP CW",
+    "TI-30X Pro MathPrint"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato y Universidad (15+ años)",
+    "budgetTier": "Económico / Gama media",
+    "compatibility": "Permitida en EBAU/Selectividad y exámenes sin gráficos",
+    "durability": "5 a 8 años (solar + pila)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-21",
+  "publishedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "readTime": "8 min de lectura",
+  "wordCount": 1484,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Casio fx-991SP CW (denominada fx-991CW en Latinoamérica y EE. UU.) es la calculadora científica no programable más potente de su categoría. Resuelve sistemas de hasta 4 incógnitas, matrices 4x4, integrales definidas, derivadas numéricas, números complejos y hoja de cálculo, manteniendo plena validez en pruebas de acceso universitario como la EBAU/Selectividad al no representar gráficos ni almacenar texto.",
+  "comparisonTable": {
+    "caption": "Comparativa de calculadoras científicas avanzadas permitidas en exámenes",
+    "headers": [
+      "Modelo",
+      "Funciones clave",
+      "Alimentación",
+      "Idioma menú",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Casio fx-991SP CW / 991CW",
+        "Matrices 4x4, complejos, hoja cálculo, MathBox",
+        "Solar + pila botón LR44",
+        "Español/Catalán/Euskera/Gallego/Portugués (SP)",
+        "24–32 € / USD"
+      ],
+      [
+        "Casio fx-82SP CW",
+        "Trigonometría, estadística, tabla valores, MathBox",
+        "1 pila AAA",
+        "Multilenguaje ibérico (SP)",
+        "15–22 € / USD"
+      ],
+      [
+        "TI-30X Pro MathPrint",
+        "Vectores, matrices, integrales, historial persistente",
+        "Solar + pila",
+        "Inglés / Español según región",
+        "26–35 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio fx-991SP CW / fx-991CW ClassWiz",
+      "badge": "Mejor Científica Avanzada",
+      "bestFor": "Estudiantes de Bachillerato científico-tecnológico, Ingeniería y Ciencias Económicas",
+      "gradeLevel": "4.º ESO, Bachillerato y Universidad",
+      "priceRange": "24–32 € / USD",
+      "keySpecs": [
+        "Más de 540 funciones incluyendo matrices 4x4, vectores y números complejos",
+        "Resolución de ecuaciones de hasta grado 4 y sistemas de 4 incógnitas",
+        "Pantalla LCD de alta resolución con 4 niveles de escala de grises",
+        "Alimentación dual (panel solar + pila) y menú por iconos"
+      ],
+      "pros": [
+        "Permite comprobar resultados de integrales, derivadas y sistemas en segundos",
+        "Admitida en la mayoría de exámenes oficiales (EBAU/PAU) donde prohíben gráficas",
+        "Genera códigos QR para visualizar gráficas en el móvil o tablet al estudiar en casa"
+      ],
+      "cons": [
+        "La nueva interfaz de menús (CW) requiere unos días de adaptación si vienes de la antigua SPX II",
+        "Desaparece la tecla directa 'SHIFT + SOLVE' en favor del menú contextual"
+      ],
+      "analysis": "La Casio fx-991SP CW sustituye a la veterana y popular fx-991SPX II Iberia renovando por completo la estética, los botones circulares y la organización por aplicaciones. Aunque algunos profesores veteranos echan de menos los atajos numéricos directos de la generación anterior, la nueva pantalla con 4 tonos de gris mejora notablemente la lectura de fracciones anidadas, raíces y matrices, resaltando con claridad en qué parte de la expresión se encuentra el cursor. Para un estudiante de Bachillerato de Ciencias o Economía, contar con cálculo matricial 4x4 (determinantes, inversas y productos), resolución de sistemas lineales, estadística avanzada y tabla de valores supone un ahorro enorme de tiempo para verificar ejercicios hechos a mano. Además, en la versión Iberia (SP) incluye menús en castellano, catalán, euskera, gallego y portugués; en Latinoamérica se comercializa como fx-991CW o fx-991LA CW con idéntico motor matemático.",
+      "queryES": "casio fx 991sp cw",
+      "queryUS": "casio fx 991cw"
+    },
+    {
+      "name": "Casio fx-82SP CW ClassWiz",
+      "badge": "Mejor para Secundaria (ESO)",
+      "bestFor": "Alumnos de 1.º a 4.º de ESO / Secundaria que no necesitan matrices ni derivadas",
+      "gradeLevel": "Secundaria (12–16 años)",
+      "priceRange": "15–22 € / USD",
+      "keySpecs": [
+        "Más de 290 funciones matemáticas escolares",
+        "Pantalla de 4 tonos de gris y escritura natural",
+        "Incluye función MathBox (simulador de dados y monedas para probabilidad)",
+        "Funciona con 1 pila AAA estándar fácil de reemplazar"
+      ],
+      "pros": [
+        "Más económica y ligera para los primeros cursos de instituto",
+        "Menú más limpio al no tener funciones universitarias que distraigan",
+        "Aceptada en cualquier examen escolar básico"
+      ],
+      "cons": [
+        "No calcula matrices, vectores, números complejos ni ecuaciones polinómicas",
+        "Carece de panel solar"
+      ],
+      "analysis": "La Casio fx-82SP CW es la hermana pequeña de la 991 y comparte exactamente el mismo diseño físico y pantalla de alta definición. Es la calculadora que suelen pedir los departamentos de matemáticas entre 1.º y 3.º de ESO, donde el temario se centra en potencias, raíces, trigonometría, estadística descriptiva y factorización prima. Su principal limitación llega en Bachillerato: si el estudiante elige la rama de Ciencias o Ciencias Sociales con matrices y sistemas de 3 ecuaciones, la fx-82 se queda corta y obliga a comprar una segunda calculadora. Por la poca diferencia de precio (unos 8–10 €), muchas familias prefieren comprar directamente la fx-991SP CW desde 3.º o 4.º de ESO.",
+      "queryES": "casio fx 82sp cw",
+      "queryUS": "casio fx 82cw"
+    },
+    {
+      "name": "Texas Instruments TI-30X Pro MathPrint",
+      "badge": "Alternativa de Flujo Clásico",
+      "bestFor": "Estudiantes que prefieren teclado rectangular tradicional y memoria tras apagar",
+      "gradeLevel": "Bachillerato y Universidad",
+      "priceRange": "26–35 € / USD",
+      "keySpecs": [
+        "Pantalla de alta resolución con escritura natural MathPrint",
+        "Cálculo de vectores, matrices, derivadas e integrales numéricas",
+        "Mantiene el historial de operaciones incluso tras apagarse",
+        "Alimentación solar y pila"
+      ],
+      "pros": [
+        "Teclas rectangulares firmes y acceso muy rápido a funciones frecuentes",
+        "No borra la pantalla de historial al apagarse automáticamente",
+        "Excelente calidad de construcción y respuesta táctil"
+      ],
+      "cons": [
+        "Menos extendida en colegios españoles que Casio (el profesor suele explicar con Casio)",
+        "Solo calcula matrices de hasta 3x3 frente a las 4x4 de la Casio 991"
+      ],
+      "analysis": "La TI-30X Pro MathPrint es la gran rival europea y americana de la Casio fx-991SP CW. Su gran ventaja reside en la ergonomía de teclado tradicional y en que conserva el historial de cálculos al volver a encenderla, algo muy cómodo durante repasos largos. Sin embargo, para estudiantes en España y gran parte de Latinoamérica tiene un inconveniente práctico: casi todos los tutoriales de clase y la mayoría de compañeros usan Casio ClassWiz, lo que facilita resolver dudas rápidas en el aula si se lleva la misma marca.",
+      "queryES": "texas instruments ti 30x pro mathprint",
+      "queryUS": "texas instruments ti 30x pro mathprint"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencias-fx-991sp-cw-y-991cw",
+      "heading": "Diferencias entre Casio fx-991SP CW, fx-991LA CW y fx-991CW",
+      "level": 2,
+      "paragraphs": [
+        "A nivel de hardware y capacidades matemáticas, todas pertenecen a la misma generación ClassWiz CW lanzada para sustituir a la serie EX/SPX II. La diferencia está en las siglas regionales que determinan el idioma de los menús y el formato de separación decimal.",
+        "La fx-991SP CW (Iberia) está pensada para España y Portugal e incluye menús en español, catalán, gallego, euskera y portugués. La fx-991LA CW está adaptada a Latinoamérica (con español y portugués), mientras que la fx-991CW estándar suele venir en inglés."
+      ],
+      "bullets": [
+        "Verifica en la ficha de Amazon que el modelo sea SP CW si buscas menús en español ibérico.",
+        "Todas tienen exactamente las mismas funciones de matrices, ecuaciones y hoja de cálculo."
+      ]
+    },
+    {
+      "id": "esta-permitida-en-ebau-selectividad",
+      "heading": "¿Está permitida la Casio fx-991SP CW en la EBAU / Selectividad?",
+      "level": 2,
+      "paragraphs": [
+        "En España, cada comunidad autónoma publica sus normas de examen para la EBAU/PAU, pero la regla general prohíbe calculadoras programables, gráficas o con capacidad de almacenar texto o transmitir datos. La Casio fx-991SP CW no almacena texto alfabético, no representa gráficas en pantalla y no tiene conectividad inalámbrica.",
+        "No obstante, en un par de comunidades autónomas muy concretas se restringen puntualmente modelos que resuelven integrales definidas o sistemas de ecuaciones en Matemáticas II. Por precaución, es imprescindible confirmar la lista oficial de calculadoras admitidas de tu distrito universitario antes del examen."
+      ],
+      "callout": {
+        "label": "Dato importante sobre el código QR",
+        "text": "Aunque la fx-991SP CW puede mostrar un código QR en pantalla para ver gráficas en el móvil, la calculadora NO tiene Wi-Fi ni Bluetooth y en el aula los teléfonos están apagados, por lo que sigue considerándose calculadora científica estándar."
+      }
+    },
+    {
+      "id": "novedades-practicas-hoja-calculo-y-mathbox",
+      "heading": "Novedades útiles: hoja de cálculo y simulador MathBox",
+      "level": 2,
+      "paragraphs": [
+        "La incorporación de una hoja de cálculo básica (Spreadsheet) de hasta 45 filas y 5 columnas permite introducir fórmulas recursivas y estudiar sucesiones numéricas sin necesidad de encender un ordenador.",
+        "Por su parte, la aplicación MathBox ofrece simuladores visuales de lanzamiento de dados y monedas, además de rectas numéricas y circunferencias goniométricas, pensados para apoyar la enseñanza de probabilidad en Secundaria."
+      ],
+      "table": {
+        "caption": "Capacidades matemáticas de la Casio fx-991SP CW",
+        "headers": [
+          "Bloque temático",
+          "Capacidad de la fx-991SP CW",
+          "Curso donde se aprovecha"
+        ],
+        "rows": [
+          [
+            "Álgebra lineal",
+            "Matrices hasta 4x4, determinantes e inversas",
+            "2.º Bachillerato / Preuniversitario"
+          ],
+          [
+            "Ecuaciones",
+            "Polinomios hasta grado 4 y sistemas de 4 incógnitas",
+            "4.º ESO y Bachillerato"
+          ],
+          [
+            "Cálculo",
+            "Derivadas e integrales definidas en un punto/intervalo",
+            "Bachillerato Científico e Ingeniería"
+          ],
+          [
+            "Números complejos",
+            "Operaciones en forma binómica y polar",
+            "1.º Bachillerato y Grados Técnicos"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Al buscar este modelo en Amazon, asegúrate de que el título especifique claramente 'CW' si quieres la edición actual, ya que todavía circulan unidades de la generación anterior 'SPX II' a precios inflados por nostalgia o falta de stock. Si el profesor de tu hijo trabaja con la serie CW nueva, comprar la versión actualizada evita confusiones al seguir los pasos en clase.",
+      "Añade una funda rígida básica si la calculadora va a convivir suelta en la mochila con llaves, compás o botellas de agua; aunque la tapa deslizante incluida protege bien el teclado, las caídas laterales pueden dañar la pantalla LCD."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Sirve la Casio fx-991SP CW para el Bachillerato Internacional (IB)?",
+      "answer": "Sirve perfectamente como calculadora científica en los primeros cursos o en exámenes donde no se exige calculadora gráfica, aunque para los exámenes finales de Matemáticas IB (AA o AI) el programa exige obligatoriamente una calculadora gráfica aprobada como la Casio fx-CG50 o la TI-Nspire CX II."
+    },
+    {
+      "question": "¿Cómo se comprueba si una Casio fx-991SP CW es original?",
+      "answer": "Al entrar en el menú principal y pulsar la combinación de verificación de autenticidad en ajustes del sistema, la calculadora genera un código QR que al escanearse dirige al dominio oficial de validación de Casio (wes.casio.com)."
+    },
+    {
+      "question": "¿Cuánto dura la pila de la Casio fx-991SP CW?",
+      "answer": "Gracias al panel solar superior que alimenta la calculadora en aulas bien iluminadas, la pila de respaldo (LR44) suele durar entre 3 y 5 años de uso escolar habitual."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

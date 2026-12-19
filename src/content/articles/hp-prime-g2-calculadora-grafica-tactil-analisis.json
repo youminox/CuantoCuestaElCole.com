@@ -1,0 +1,248 @@
+{
+  "id": 118,
+  "slug": "hp-prime-g2-calculadora-grafica-tactil-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "HP Prime G2: Análisis de la Calculadora Gráfica Táctil Más Potente",
+  "metaDescription": "Probamos la HP Prime G2 metálica con pantalla táctil y motor CAS: cuándo es imbatible para ingeniería y qué debes cuidar en el Modo Examen IB.",
+  "primaryKeyword": "hp prime g2 analisis",
+  "secondaryKeywords": [
+    "hp prime g2 analisis espana",
+    "hp prime g2 analisis latinoamerica",
+    "comparativa prime analisis amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar HP Prime G2, TI-Nspire CX II CAS, Casio fx-CG50 en Amazon.",
+  "amazonBrandsModels": [
+    "HP Prime G2",
+    "TI-Nspire CX II CAS",
+    "Casio fx-CG50"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (con Modo Examen), Ingeniería y Universidad",
+    "budgetTier": "Gama alta / Profesional",
+    "compatibility": "Amazon.es y Amazon.com / CAS integrado + Modo Examen",
+    "durability": "6 a 8+ años (construcción metálica)"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-14",
+  "publishedAt": "2027-01-14",
+  "updatedAt": "2027-01-14",
+  "readTime": "9 min de lectura",
+  "wordCount": 1800,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La HP Prime G2 es la calculadora gráfica más rápida y mejor construida del mercado gracias a su chasis metálico, procesador de 528 MHz, pantalla táctil capacitiva a color y motor algebraico simbólico (CAS). Es imbatible para ingeniería y universidad; para Bachillerato Internacional (IB) está permitida únicamente activando su configuración oficial de Modo Examen que bloquea el CAS.",
+  "comparisonTable": {
+    "caption": "Comparativa de calculadoras gráficas avanzadas de gama alta en Amazon",
+    "headers": [
+      "Modelo",
+      "Motor CAS simbólico",
+      "Pantalla y control",
+      "Aprobación en exámenes IB",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "HP Prime G2",
+        "Sí (integrado, desactivable)",
+        "3,5\" táctil multitáctil a color",
+        "Sí, solo en Modo Examen IB estricto",
+        "145–175 € / USD"
+      ],
+      [
+        "TI-Nspire CX II CAS",
+        "Sí (integrado)",
+        "3,2\" color con touchpad",
+        "No permitida la versión CAS en IB ni ACT",
+        "165–195 € / USD"
+      ],
+      [
+        "Casio fx-CG50",
+        "No (solo numérico)",
+        "3,1\" color con teclado físico",
+        "Sí, totalmente aceptada con Modo Examen",
+        "105–135 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "HP Prime G2 (Revisión Hardware G2 / 2AP18AA)",
+      "badge": "La Más Rápida y Robusta",
+      "bestFor": "Futuros estudiantes de Ingeniería, Arquitectura, Física y alumnos IB cuyo colegio autoriza HP Prime en Modo Examen",
+      "gradeLevel": "Bachillerato avanzado e Ingeniería Universitaria",
+      "priceRange": "145–175 € / USD",
+      "keySpecs": [
+        "Procesador ARM Cortex-A7 de 528 MHz (3 veces más rápida que la G1) y 256 MB de flash",
+        "Pantalla multitáctil capacitiva de 3,5 pulgadas (320 x 240) con pellizco para hacer zoom",
+        "Motor de Álgebra Computacional (CAS) para derivadas, integrales y ecuaciones simbólicas",
+        "Frontal de aluminio cepillado, batería recargable USB y LED indicador de Modo Examen"
+      ],
+      "pros": [
+        "Velocidad instantánea graficando curvas 2D, 3D e implícitas sin esperas",
+        "Hacer zoom o desplazar una gráfica directamente con los dedos se siente natural y veloz",
+        "Acabado metálico premium y teclado firme superior a la competencia"
+      ],
+      "cons": [
+        "La curva de aprendizaje entre modo Home (numérico) y modo CAS confunde al principio",
+        "Algunos colegios prohíben calculadoras con CAS incluso aunque tengan Modo Examen"
+      ],
+      "analysis": "La HP Prime G2 es una auténtica pieza de ingeniería en la palma de la mano. Frente al plástico brillante de la mayoría de calculadoras escolares, su frontal de aluminio cepillado y sus teclas de respuesta nítida transmiten durabilidad para toda la carrera universitaria. Su gran baza es la combinación de potencia bruta y pantalla táctil capacitiva: mientras en otras calculadoras hay que pulsar seis teclas para ajustar los ejes de una gráfica, en la HP Prime G2 basta con pellizcar y arrastrar con dos dedos como en un móvil. Además, su motor CAS resuelve integrales indefinidas, factorizaciones algebraicas, matrices simbólicas y ecuaciones diferenciales al instante. Eso sí, en el entorno escolar de Secundaria o IB conviene tener cautela: exige verificar con el coordinador del centro que permiten el Modo Examen de HP Prime, porque su potencia simbólica sigue generando recelo en ciertos departamentos.",
+      "queryES": "hp prime g2 calculadora grafica",
+      "queryUS": "hp prime g2 graphing calculator"
+    },
+    {
+      "name": "Texas Instruments TI-Nspire CX II CAS",
+      "badge": "Rival CAS Más Documentada",
+      "bestFor": "Estudiantes universitarios de carreras STEM en ecosistemas estadounidenses que trabajan por documentos",
+      "gradeLevel": "Universidad e Ingeniería (no IB)",
+      "priceRange": "165–195 € / USD",
+      "keySpecs": [
+        "Sistema algebraico computacional (CAS) completo de Texas Instruments",
+        "Entorno de documentos con pestañas vinculadas (Gráficos, Geometría, Listas, Notas)",
+        "Pantalla a color de 3,2 pulgadas con navegación mediante touchpad",
+        "Batería recargable y soporte nativo de Python"
+      ],
+      "pros": [
+        "Organización excelente de problemas complejos por carpetas y documentos",
+        "Muy potente para física y estadística gracias a sus hojas de cálculo dinámicas",
+        "Enorme comunidad de tutoriales universitarios en inglés y español"
+      ],
+      "cons": [
+        "La versión CAS está terminantemente prohibida en exámenes IB y ACT",
+        "Pantalla no táctil y construcción en plástico menos sólida que la HP Prime G2"
+      ],
+      "analysis": "Si comparamos capacidades simbólicas puras para la universidad, la TI-Nspire CX II CAS es la competidora directa de la HP Prime G2. Su punto fuerte no es la velocidad bruta —donde HP gana claramente— ni el control táctil, sino su entorno de 'documentos': permite guardar un ejercicio entero con enunciado, tabla de datos y gráfica dinámica conectada entre sí. Sin embargo, para un estudiante de colegio internacional IB tiene una trampa crítica: el modelo con siglas 'CAS' de Texas Instruments NO está permitido en el Programa del Diploma IB ni en el examen ACT (solo se permite la versión sin CAS llamada CX II-T). Por tanto, si buscas una máquina para bachillerato IB que luego sirva en ingeniería universitaria con CAS, la HP Prime G2 es mucho más versátil si tu colegio acepta su Modo Examen.",
+      "queryES": "ti nspire cx ii cas",
+      "queryUS": "ti-nspire cx ii cas graphing calculator"
+    },
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Opción Segura para Exámenes IB",
+      "bestFor": "Alumnos de Bachillerato Internacional (IB) que prefieren evitar cualquier duda normativa y gastar menos",
+      "gradeLevel": "Secundaria alta y Bachillerato IB",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "Calculadora gráfica a color sin motor CAS (100 % compatible con IB, SAT y ACT)",
+        "Menús visuales por iconos fáciles de aprender desde el primer día",
+        "Graficado 3D nativo de planos, esferas y conos",
+        "Funciona con 4 pilas AAA reemplazables en cualquier momento"
+      ],
+      "pros": [
+        "Aceptada universalmente en colegios IB sin discusiones ni configuraciones complejas",
+        "Entre 35 y 50 €/USD más barata que la HP Prime G2",
+        "Curva de aprendizaje mucho más suave para estudiantes de 16 años"
+      ],
+      "cons": [
+        "Sin motor CAS simbólico para los cursos superiores de ingeniería universitaria",
+        "Pantalla no táctil y carcasa de plástico estándar"
+      ],
+      "analysis": "Frente a la potencia casi de ordenador de la HP Prime G2, la Casio fx-CG50 representa la sensatez escolar. No tiene pantalla táctil ni resuelve integrales simbólicas con letras en el resultado, pero precisamente por carecer de CAS está libre de sospecha en prácticamente todos los exámenes estandarizados que permiten calculadoras gráficas. Además, su curva de aprendizaje es mucho más amigable para un alumno de primero de Bachillerato que solo necesita graficar, hallar intersecciones, hacer regresiones estadísticas y calcular integrales definidas. Si el estudiante tiene claro que irá a Ingeniería y el colegio acepta la HP Prime G2 en Modo Examen, la HP durará hasta el final de la carrera; si busca ir a lo seguro en el instituto, la Casio fx-CG50 ahorra dinero y complicaciones.",
+      "queryES": "casio fx cg50",
+      "queryUS": "casio fx-cg50"
+    }
+  ],
+  "sections": [
+    {
+      "id": "como-distinguir-hp-prime-g1-de-la-g2",
+      "heading": "Cómo distinguir la HP Prime G2 actual de la antigua G1 antes de comprar",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon y tiendas de segunda mano todavía circulan unidades de la primera generación (G1, referencia G8X92AA) junto a la versión actual G2 (referencia 2AP18AA). Visualmente son casi idénticas, pero por dentro cambian por completo: la G2 multiplica por tres la velocidad de procesador (528 MHz frente a 400 MHz de arquitectura anterior), cuadruplica la memoria RAM (256 MB frente a 32 MB) y ofrece una respuesta táctil mucho más fluida.",
+        "Para asegurarte de que compras la G2 auténtica, busca la etiqueta 'G2' en la parte inferior de la caja junto al código 2AP18AA, o comprueba que en la parte trasera de la calculadora aparece impreso '2AP18AA' y el logotipo 'G2' en la esquina."
+      ],
+      "bullets": [
+        "La G2 incluye un puerto USB OTG y mayor estabilidad con el firmware actual de HP.",
+        "Pantalla capacitiva multitáctil similar a la de un smartphone para hacer zoom directo.",
+        "Incluye funda deslizante rígida de alta calidad que protege la pantalla táctil."
+      ]
+    },
+    {
+      "id": "que-es-el-motor-cas-y-cuando-se-aprovecha",
+      "heading": "Qué es el motor CAS y por qué marca la diferencia en Ingeniería",
+      "level": 2,
+      "paragraphs": [
+        "Una calculadora gráfica convencional calcula resultados numéricos (por ejemplo, el valor aproximado de una integral definida entre 0 y 2). Una calculadora con CAS (Computer Algebra System), como la HP Prime G2, manipula expresiones algebraicas simbólicas exactamente igual que un estudiante en la pizarra.",
+        "En la práctica, esto permite factorizar polinomios complejos, calcular derivadas parciales, resolver integrales indefinidas devolviendo la función primitiva exacta, simplificar fracciones algebraicas o trabajar con transformadas de Laplace en asignaturas universitarias de Cálculo, Álgebra Lineal, Circuitos o Termodinámica."
+      ]
+    },
+    {
+      "id": "modo-examen-ib-en-la-hp-prime-g2",
+      "heading": "Cómo funciona el Modo Examen en la HP Prime G2 y normativa del IB",
+      "level": 2,
+      "paragraphs": [
+        "El Bachillerato Internacional (IB) incluye la HP Prime en su lista oficial de calculadoras permitidas, pero bajo una condición estricta: debe iniciarse en el Modo Examen específico del IB antes de entrar al aula. Este modo deshabilita por completo el motor CAS, las notas almacenadas, las aplicaciones de usuario y funciones prohibidas como el cálculo simbólico.",
+        "Al activar el Modo Examen (pulsando las teclas Symb + Help + Esc según configuración o desde el ordenador con HP Connectivity Kit), los tres LED superiores de la carcasa parpadean con un código de color visible para el supervisor del examen. Una vez terminada la prueba, el bloqueo se retira conectándola al software gratuito en PC o Mac."
+      ],
+      "callout": {
+        "label": "Consulta siempre al coordinador IB del colegio",
+        "text": "Aunque el IB oficial permite la HP Prime G2 en Modo Examen, cada centro educativo tiene potestad para estandarizar un único modelo en sus aulas para facilitar las explicaciones del profesor. Confirma antes si tu colegio permite llevar HP."
+      }
+    },
+    {
+      "id": "dos-modos-home-y-cas-y-notacion-rpn",
+      "heading": "Entorno doble (Home y CAS) y aprendizaje inicial",
+      "level": 2,
+      "paragraphs": [
+        "La principal fuente de confusión para quienes estrenan la HP Prime G2 es que cuenta con dos pantallas principales de cálculo: el botón 'Home' (entorno numérico clásico donde las variables se llaman A, B, X en mayúscula) y el botón 'CAS' (entorno simbólico donde las variables van en minúscula como x, y, t).",
+        "Superada esa primera semana de adaptación —y tras actualizar el firmware desde el PC mediante HP Connectivity Kit—, el estudiante descubre que también permite trabajar con escritura algebraica natural, RPN (Notación Polaca Inversa, muy querida por ingenieros veteranos) y más de 18 aplicaciones integradas para geometría, estadística, hojas de cálculo y finanzas."
+      ],
+      "table": {
+        "caption": "Cuándo compensa elegir la HP Prime G2 frente a alternativas",
+        "headers": [
+          "Perfil del estudiante",
+          "¿Recomendamos HP Prime G2?",
+          "Motivo"
+        ],
+        "rows": [
+          [
+            "Futuro estudiante de Ingeniería, Física o Matemáticas",
+            "Sí, 100 % recomendable",
+            "El motor CAS y chasis metálico la hacen útil durante toda la carrera"
+          ],
+          [
+            "Bachillerato IB (solo si el colegio no impone TI/Casio)",
+            "Sí, con precaución",
+            "Requiere activar estrictamente el Modo Examen IB sin CAS"
+          ],
+          [
+            "Secundaria obligatoria o Selectividad española (PAU)",
+            "No recomendada",
+            "Prohibida en Selectividad/PAU y excesiva para ESO"
+          ]
+        ]
+      }
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Al comprar la HP Prime G2 en Amazon, verifica dos puntos clave: que el título o código de pieza confirme que es la versión G2 (2AP18AA) y no restos de stock de la G1, y que incluye el cable USB y la guía rápida.",
+      "Nada más sacarla de la caja, descárgate gratis el programa 'HP Connectivity Kit' en tu ordenador para actualizar el firmware a la última versión y probar el emulador gratuito en pantalla grande mientras el alumno se familiariza con sus menús."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿La HP Prime G2 está permitida en el SAT y el ACT?",
+      "answer": "Está permitida en el examen SAT (College Board), pero está prohibida en el examen ACT porque este último no admite calculadoras con motor CAS aunque dispongan de Modo Examen."
+    },
+    {
+      "question": "¿Cuánto dura la batería recargable de la HP Prime G2?",
+      "answer": "Su batería de ion-litio de 2.000 mAh ofrece alrededor de 15 a 20 horas de uso continuo y aguanta entre 2 y 4 semanas de uso escolar normal antes de necesitar recarga por USB."
+    },
+    {
+      "question": "¿Se puede usar la pantalla táctil si el alumno tiene las manos húmedas o con funda?",
+      "answer": "Sí, utiliza un panel capacitivo sensible muy preciso al dedo, y casi todas las funciones también pueden manejarse mediante las teclas físicas y el pad direccional."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

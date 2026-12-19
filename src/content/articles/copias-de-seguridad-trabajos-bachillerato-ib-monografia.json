@@ -1,0 +1,156 @@
+{
+  "id": 315,
+  "slug": "copias-de-seguridad-trabajos-bachillerato-ib-monografia",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Cómo Hacer Copias de Seguridad de Trabajos de Bachillerato e IB",
+  "metaDescription": "Estrategia 3-2-1 sencilla en nube y USB para proteger ensayos largos, monografías del IB y presentaciones finales.",
+  "primaryKeyword": "copias seguridad trabajos bachillerato",
+  "secondaryKeywords": [
+    "copias seguridad trabajos bachillerato espana",
+    "copias seguridad trabajos bachillerato latinoamerica",
+    "guia copias seguridad trabajos padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre copias seguridad trabajos bachillerato en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Lenovo IdeaPad Slim 5"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria alta, Bachillerato e IB",
+    "budgetTier": "Gratuito a Económico (nube + memoria USB/SSD)",
+    "compatibility": "Windows, macOS, Chromebook y Google Workspace",
+    "durability": "Protección continua durante 2 años de Bachillerato"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-16",
+  "publishedAt": "2027-04-16",
+  "updatedAt": "2027-04-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 1044,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para no perder jamás una Monografía del Bachillerato Internacional (IB), un trabajo de investigación o presentaciones finales, aplica la regla 3-2-1 simplificada: mantén 3 copias del archivo (en el portátil como un Lenovo IdeaPad Slim 5, en la nube con historial de versiones y en una memoria USB o disco externo) usando 2 soportes distintos y al menos 1 copia fuera del ordenador principal.",
+  "sections": [
+    {
+      "id": "por-que-confiar-solo-en-un-pendrive-o-en-el-portatil-falla",
+      "heading": "Por qué un solo portátil o un único USB siempre fallan en el peor momento",
+      "level": 2,
+      "paragraphs": [
+        "Cada año, en las semanas previas a la entrega de la Monografía del IB, evaluaciones internas o trabajos de investigación de Bachillerato, algún estudiante sufre un bloqueo del sistema, un derrame de café sobre el teclado o la pérdida de una memoria USB en la mochila. Cuando todo el proyecto de cuatro mil palabras vivía en un único archivo local, el impacto académico y emocional es enorme.",
+        "Incluso trabajar únicamente en la nube tiene un riesgo poco conocido: si un alumno borra por error un capítulo entero y sigue editando el documento durante varios días, o si pierde acceso a la cuenta escolar tras graduarse o cambiar de centro, recuperar versiones antiguas puede complicarse si no existe un respaldo propio."
+      ],
+      "bullets": [
+        "Los discos SSD modernos son rápidos, pero cuando fallan electrónicamente rara vez permiten recuperar datos sin laboratorio costoso.",
+        "Las memorias USB baratas se pierden con facilidad o corrompen archivos si se extraen sin expulsar.",
+        "Las cuentas de Google Workspace o Microsoft 365 del colegio se desactivan al terminar Bachillerato."
+      ],
+      "callout": {
+        "label": "Regla de oro antes de entregas oficiales",
+        "text": "Cuarenta y ocho horas antes de subir la versión final a ManageBac o Classroom, exporta también el trabajo completo en formato PDF y guárdalo en dos sitios distintos."
+      }
+    },
+    {
+      "id": "como-aplicar-la-regla-3-2-1-en-cinco-minutos",
+      "heading": "La estrategia 3-2-1 adaptada a estudiantes de Bachillerato",
+      "level": 2,
+      "paragraphs": [
+        "La regla profesional 3-2-1 suena técnica, pero se configura en diez minutos al empezar primero de Bachillerato y funciona casi en automático tanto en portátiles Windows como en equipos tipo Lenovo IdeaPad Slim 5, MacBook o Chromebook.",
+        "Consiste en conservar tres ejemplares de las carpetas críticas (Monografía, Evaluaciones Internas, CAS y carpeta de fuentes PDF), repartidos en dos tipos de almacenamiento diferentes, con una copia guardada fuera del equipo que viaja cada día al colegio."
+      ],
+      "table": {
+        "caption": "Esquema práctico 3-2-1 para trabajos largos de Bachillerato e IB",
+        "headers": [
+          "Copia",
+          "Ubicación recomendada",
+          "Frecuencia de actualización",
+          "Qué protege"
+        ],
+        "rows": [
+          [
+            "Copia 1 (Trabajo diario)",
+            "Carpeta local sincronizada en el portátil",
+            "Automática en cada guardado",
+            "Acceso rápido incluso sin Wi-Fi"
+          ],
+          [
+            "Copia 2 (Nube personal)",
+            "Google Drive o OneDrive con historial",
+            "Automática en tiempo real",
+            "Robos, golpes o fallo del portátil"
+          ],
+          [
+            "Copia 3 (Respaldo físico)",
+            "Pendrive USB-C o SSD externo en casa",
+            "Manual cada viernes (5 minutos)",
+            "Borrado accidental o cierre de cuenta escolar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "nomenclatura-de-versiones-y-carpetas-ordenadas",
+      "heading": "Cómo nombrar versiones para no entregar el borrador equivocado",
+      "level": 2,
+      "paragraphs": [
+        "Guardar archivos llamados «Monografia_final.docx», «Monografia_final_2.docx» y «Monografia_definitiva_AHORA_SI.docx» es una receta segura para subir la versión antigua con erratas a la plataforma del colegio. Utilizar fechas al inicio del nombre ordena automáticamente los documentos de más antiguo a más reciente.",
+        "El formato recomendado es Año-Mes-Día seguido del nombre del proyecto: por ejemplo, «2027-04-16_Monografia_Historia_v03.docx». Además, en Google Docs y Word con OneDrive conviene activar el historial de versiones para poder restaurar cualquier párrafo borrado días atrás."
+      ],
+      "bullets": [
+        "Usa una carpeta raíz llamada «01_Bachillerato_IB» dividida por asignaturas.",
+        "Crea una subcarpeta «Fuentes_PDF» para guardar los artículos académicos citados en la bibliografía.",
+        "Nunca trabajes directamente desde la memoria USB; edita en el portátil o nube y copia luego al USB."
+      ]
+    },
+    {
+      "id": "que-hacer-con-bibliografia-imagenes-y-hojas-de-datos",
+      "heading": "Respaldar también fuentes, tablas de laboratorio y anexos",
+      "level": 2,
+      "paragraphs": [
+        "Un trabajo de investigación científica o una Evaluación Interna de Biología, Química o Economía no depende solo del documento de texto. Incluye hojas de cálculo de Excel con datos brutos, gráficos generados, fotografías de experimentos y gestores bibliográficos como Zotero.",
+        "Si un enlace web citado en la bibliografía desaparece meses después, tener el PDF descargado en tu carpeta de respaldo demuestra la fuente original ante cualquier consulta del tutor o moderador."
+      ],
+      "callout": {
+        "label": "Cuenta personal al graduarse",
+        "text": "Antes de terminar segundo de Bachillerato, descarga con Google Takeout o copia manualmente todos tus trabajos desde la cuenta institucional del colegio hacia tu cuenta personal."
+      }
+    },
+    {
+      "id": "dispositivos-fisicos-fiables-para-la-copia-externa",
+      "heading": "Qué memoria USB o disco externo conviene tener en el escritorio",
+      "level": 2,
+      "paragraphs": [
+        "Para documentos de texto, presentaciones y PDF escolares no hace falta comprar discos duros de varios terabytes. Una memoria USB metálica fiable de 64 GB o 128 GB con doble conector USB-A y USB-C (como los modelos compactos de SanDisk o Samsung) cuesta poco y se conecta tanto al portátil nuevo como al ordenador del colegio.",
+        "Lo más importante es que esa memoria de respaldo no viaje cada día en la cartuchera: déjala guardada en un cajón del escritorio de casa. Si el portátil sufre un percance en el instituto, tus últimos avances seguirán intactos sobre la mesa."
+      ],
+      "bullets": [
+        "Evita memorias USB promocionales regaladas de baja calidad que fallan tras pocos usos.",
+        "Expulsa siempre la unidad de forma segura antes de desconectarla del puerto.",
+        "Comprueba una vez al mes que puedes abrir los archivos respaldados en otro ordenador."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Si ya uso Google Docs necesito hacer copias de seguridad aparte?",
+      "answer": "Sí conviene hacer al menos una exportación semanal o mensual a PDF y Word en una carpeta propia o memoria USB. Google Docs es muy seguro frente a fallos físicos, pero si el colegio cierra tu cuenta al terminar el curso o si borras archivos compartidos por error, esa copia externa te salva."
+    },
+    {
+      "question": "¿Cuánta capacidad en la nube necesita un estudiante de Bachillerato?",
+      "answer": "Los 15 GB gratuitos de Google Drive o los planes básicos de OneDrive incluidos con Microsoft 365 suelen bastar de sobra para textos, presentaciones y PDF académicos, siempre que no se llene el espacio con copias de vídeos pesados o fotos personales del móvil."
+    },
+    {
+      "question": "¿Con qué frecuencia debe respaldar sus trabajos un alumno de IB?",
+      "answer": "La copia en nube debe ser automática en cada sesión de estudio. La copia física en memoria USB o disco externo conviene hacerla cada viernes por la tarde y de forma obligatoria inmediatamente después de terminar una sesión intensa de redacción o análisis de datos."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

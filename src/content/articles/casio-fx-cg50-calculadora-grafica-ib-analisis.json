@@ -1,0 +1,251 @@
+{
+  "id": 2,
+  "slug": "casio-fx-cg50-calculadora-grafica-ib-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Casio fx-CG50: Análisis de la Calculadora Gráfica #1 del IB",
+  "metaDescription": "Evaluación exhaustiva de la Casio fx-CG50 para el Bachillerato Internacional (AA/AI): gráficos 3D, Modo Examen oficial IB, Python y comparativa.",
+  "primaryKeyword": "casio fx-cg50 analisis",
+  "secondaryKeywords": [
+    "casio fx-cg50 analisis espana",
+    "casio fx-cg50 analisis latinoamerica",
+    "comparativa casio fx-cg50 analisis amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Casio fx-CG50, Texas Instruments TI-Nspire CX II-T, TI-84 Plus CE-T en Amazon.",
+  "amazonBrandsModels": [
+    "Casio fx-CG50",
+    "Texas Instruments TI-Nspire CX II-T",
+    "TI-84 Plus CE-T"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (IB) / A-Levels / AP",
+    "budgetTier": "Gama media-alta",
+    "compatibility": "Oficial IB AA/AI, SAT, ACT y AP Calculus",
+    "durability": "5 a 7 años escolares y universitarios"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "9 min de lectura",
+  "wordCount": 1755,
+  "requiresImage": true,
+  "image": "/images/articles/casio-fx-cg50-calculadora-grafica-ib-analisis.webp",
+  "imageAlt": "Casio fx-CG50: Análisis de la Calculadora Gráfica #1 del IB",
+  "imageWidth": 840,
+  "imageHeight": 560,
+  "directAnswer": "La Casio fx-CG50 es la calculadora gráfica con mejor relación calidad-precio para el Bachillerato Internacional (IB Matemáticas AA y AI). Está 100 % aprobada por el IBO al carecer de álgebra simbólica (CAS), ofrece gráficos en 3D, pantalla a color de alta resolución, programación en Python y Modo Examen integrado con activación rápida. Frente a la TI-Nspire CX II-T resulta más económica y sencilla de aprender desde cero.",
+  "comparisonTable": {
+    "caption": "Comparativa de la Casio fx-CG50 frente a sus dos rivales directas en el IB",
+    "headers": [
+      "Modelo",
+      "Pantalla y gráficos",
+      "Alimentación",
+      "Aprobación IB / Modo Examen",
+      "Precio orientativo"
+    ],
+    "rows": [
+      [
+        "Casio fx-CG50",
+        "Color 384 × 216 px + Gráficos 3D nativos",
+        "4 pilas AAA (alcalinas o recargables)",
+        "Sí, sin CAS + Modo Examen integrado",
+        "105–135 € / USD"
+      ],
+      [
+        "TI-Nspire CX II-T (Sin CAS)",
+        "Color 320 × 240 px + Geometría dinámica",
+        "Batería interna recargable USB",
+        "Sí, versión T sin CAS + Press-to-Test",
+        "150–185 € / USD"
+      ],
+      [
+        "TI-84 Plus CE-T Python",
+        "Color 320 × 240 px (sin 3D nativo)",
+        "Batería interna recargable",
+        "Sí, sin CAS + Test Mode",
+        "120–150 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Casio fx-CG50",
+      "badge": "Protagonista #1 del IB",
+      "bestFor": "Estudiantes de Bachillerato Internacional (Matemáticas AA y AI en Nivel Medio o Superior), A-Levels y AP",
+      "gradeLevel": "Bachillerato / IB / Universidad inicial",
+      "priceRange": "105–135 € / USD",
+      "keySpecs": [
+        "Pantalla LCD a color de 65.536 colores y 384 × 216 píxeles",
+        "Representación de gráficos 3D (esferas, cilindros, planos y rectas)",
+        "Modo Examen oficial IB con bloqueo temporal de memoria y Python",
+        "Funciona con 4 pilas AAA (incluye cable USB y conexión a PC)"
+      ],
+      "pros": [
+        "Curva de aprendizaje muy rápida para alumnos que ya usaron Casio en secundaria",
+        "Entre 30 y 50 euros/dólares más barata que la TI-Nspire CX II-T",
+        "Pilas AAA reemplazables al instante si se agotan antes de un examen oficial"
+      ],
+      "cons": [
+        "No incluye hoja de cálculo dinámica vinculada tan potente como TI-Nspire",
+        "Cuerpo algo más grueso al alojar cuatro pilas AAA"
+      ],
+      "analysis": "La Casio fx-CG50 se ha convertido en la referencia indiscutible en colegios del Bachillerato Internacional de España y Latinoamérica por equilibrio entre potencia, precio y facilidad de uso. Su menú principal basado en iconos claros permite pasar en dos pulsaciones de resolver sistemas de ecuaciones a representar funciones en 3D, calcular probabilidades binomiales, normales o de Poisson, o analizar regresiones estadísticas con gráficos de dispersión. A diferencia de modelos con batería interna sellada, funciona con cuatro pilas AAA: si el alumno olvida cargarla la noche anterior a los exámenes finales de mayo o noviembre, basta con cambiar las pilas en treinta segundos. Incorpora también un intérprete de MicroPython y modo Picture Plot para superponer ecuaciones sobre fotografías reales en la Evaluación Interna (IA) del IB.",
+      "queryES": "casio fx-cg50 calculadora grafica",
+      "queryUS": "casio fx-cg50 graphing calculator"
+    },
+    {
+      "name": "Texas Instruments TI-Nspire CX II-T",
+      "badge": "Rival con Geometría Dinámica",
+      "bestFor": "Colegios IB donde todo el departamento de matemáticas trabaja exclusivamente con entorno TI-Nspire",
+      "gradeLevel": "Bachillerato Internacional y Ciencias",
+      "priceRange": "150–185 € / USD",
+      "keySpecs": [
+        "Pantalla retroiluminada a color de 3,2 pulgadas con panel táctil tipo ratón",
+        "Documentos organizados por pestañas (Calculadora, Gráficos, Listas y Geometría)",
+        "Batería recargable integrada de larga duración",
+        "Versión sin CAS expresamente aceptada en pruebas IB"
+      ],
+      "pros": [
+        "Interactividad superior entre tablas de datos, regresiones y gráficos vinculados",
+        "Diseño muy fino y ligero con teclado QWERTY alfabético inferior",
+        "Ideal para redactar y explorar investigaciones de Evaluación Interna"
+      ],
+      "cons": [
+        "Precio notablemente más alto y curva de aprendizaje más lenta",
+        "Hay que tener cuidado de no comprar por error la versión CAS, prohibida en el IB"
+      ],
+      "analysis": "La TI-Nspire CX II-T es la competidora más seria de la Casio fx-CG50 en el entorno del Bachillerato Internacional. Su enfoque se asemeja más al de un pequeño ordenador con documentos y pestañas vinculadas que al de una calculadora tradicional: si modificas un valor en una hoja de cálculo, el gráfico y la recta de regresión se actualizan automáticamente. Es una herramienta brillante para alumnos avanzados de Matemáticas AA Nivel Superior, aunque exige varias semanas de adaptación debido a su teclado completo y menús profundos. Su precio en Amazon suele rondar los 150 a 185 euros o dólares, por lo que solo compensa frente a la Casio si el colegio imparte sus explicaciones paso a paso con esta máquina.",
+      "queryES": "texas instruments ti-nspire cx ii-t",
+      "queryUS": "texas instruments ti-nspire cx ii"
+    },
+    {
+      "name": "Texas Instruments TI-84 Plus CE-T Python Edition",
+      "badge": "Clásico Estadounidense",
+      "bestFor": "Estudiantes de colegios americanos, pruebas SAT/ACT o quienes buscan la interfaz clásica TI-84 a color",
+      "gradeLevel": "Secundaria superior y Bachillerato",
+      "priceRange": "120–150 € / USD",
+      "keySpecs": [
+        "Pantalla a color de 320 × 240 píxeles con soporte Python",
+        "Sistema clásico TI-84 compatible con miles de tutoriales en inglés",
+        "Batería recargable integrada por USB",
+        "Modo Examen Test Mode integrado"
+      ],
+      "pros": [
+        "Miles de recursos y guías en vídeo para exámenes SAT, AP y IB",
+        "Diseño delgado, ligero y carcasa muy resistente"
+      ],
+      "cons": [
+        "Menos potente en gráficos 3D y resolución numérica que la Casio fx-CG50",
+        "Relación precio-prestaciones inferior en Europa y Latinoamérica frente a Casio"
+      ],
+      "analysis": "La TI-84 Plus CE-T Python Edition mantiene el legado de la familia más popular en institutos de Estados Unidos. Su principal atractivo es la enorme cantidad de material didáctico disponible para exámenes estadounidenses como SAT, ACT y AP Statistics, además de estar aprobada por el IB. Sin embargo, al compararla cara a cara con la Casio fx-CG50, la TI-84 carece de gráficos 3D nativos, tiene una pantalla de menor resolución y suele costar entre 15 y 25 euros más en Amazon Europa. Solo resulta la compra más lógica cuando el centro educativo sigue currículo norteamericano y exige exactamente la serie TI-84 en su lista oficial.",
+      "queryES": "ti-84 plus ce-t python edition",
+      "queryUS": "ti-84 plus ce python graphing calculator"
+    }
+  ],
+  "sections": [
+    {
+      "id": "por-que-es-la-favorita-del-ib",
+      "heading": "Por qué la Casio fx-CG50 domina en el Bachillerato Internacional",
+      "level": 2,
+      "paragraphs": [
+        "En las asignaturas de Matemáticas Análisis y Enfoques (AA) y Aplicaciones e Interpretación (AI) del Programa del Diploma IB, la calculadora gráfica no es un accesorio opcional: en la Prueba 2 (y en la Prueba 3 de Nivel Superior) resulta indispensable para resolver ecuaciones no algebraicas, calcular áreas bajo curvas y realizar contrastes de hipótesis estadísticos.",
+        "La Casio fx-CG50 destaca porque su curva de aprendizaje es muy amigable. Un estudiante que viene de usar una Casio científica en secundaria entiende en una sola tarde cómo introducir funciones, ajustar la ventana de visualización (V-Window) y localizar máximos, mínimos o puntos de intersección con la tecla G-Solv."
+      ],
+      "bullets": [
+        "Resolutor numérico de ecuaciones polinómicas y sistemas lineales de hasta 6 incógnitas.",
+        "Cálculo directo de distribuciones Normal, Binomial, Poisson, t-Student y Chi-cuadrado.",
+        "Gráficos 3D útiles para visualizar vectores, planos y rectas en el espacio en Nivel Superior."
+      ]
+    },
+    {
+      "id": "como-funciona-el-modo-examen-ib",
+      "heading": "Modo Examen oficial del IB en la Casio fx-CG50",
+      "level": 2,
+      "paragraphs": [
+        "Antes de entrar al aula de examen oficial del IB, los supervisores exigen que todas las calculadoras gráficas estén en Modo Examen (Exam Mode). En la Casio fx-CG50 este proceso dura menos de diez segundos: con la calculadora apagada, basta mantener pulsadas las teclas COS y 7 junto al botón AC/ON para activar el entorno restringido.",
+        "Mientras el Modo Examen está activo, aparece un marco verde parpadeante en el borde superior de la pantalla para que el examinador verifique a distancia que la máquina está bloqueada. Se deshabilitan temporalmente la memoria de usuario, las notas, los programas externos y Python. Transcurridas 12 horas —o conectándola a un ordenador o a otra calculadora por cable— se sale del modo sin perder los archivos previos."
+      ],
+      "callout": {
+        "label": "Aviso importante",
+        "text": "Actualiza siempre el sistema operativo de la Casio fx-CG50 desde la web oficial de Casio Education antes de los exámenes finales para garantizar la última versión del Modo Examen aprobada por el IBO."
+      }
+    },
+    {
+      "id": "pilas-aaa-vs-bateria-interna",
+      "heading": "Pilas AAA frente a batería recargable: un detalle clave el día del examen",
+      "level": 2,
+      "paragraphs": [
+        "A primera vista, que la Casio fx-CG50 utilice cuatro pilas AAA en lugar de una batería de litio recargable por USB puede parecer anticuado. Sin embargo, en el contexto escolar supone una ventaja práctica enorme: las baterías internas se degradan tras dos o tres años y, si el alumno olvida cargarla antes de un parcial, no puede usar un cable en el pupitre.",
+        "Con la fx-CG50 basta llevar un par de pilas AAA de repuesto en el estuche transparente el día del examen. Además, funciona perfectamente con pilas recargables NiMH de marcas como Eneloop, reduciendo residuos y gasto a largo plazo."
+      ],
+      "table": {
+        "caption": "Funciones clave de la Casio fx-CG50 por asignatura del IB",
+        "headers": [
+          "Asignatura",
+          "Aplicación principal en fx-CG50",
+          "Utilidad en examen"
+        ],
+        "rows": [
+          [
+            "Matemáticas AA (SL/HL)",
+            "Graph, Equation, Run-Matrix",
+            "Raíces numéricas, intersecciones, integrales definidas y vectores 3D"
+          ],
+          [
+            "Matemáticas AI (SL/HL)",
+            "Statistics, Financial, Graph",
+            "Regresiones, Chi-cuadrado, t-test, interés compuesto y matrices"
+          ],
+          [
+            "Física y Química IB",
+            "Statistics y Picture Plot",
+            "Ajuste lineal con barras de error e incertidumbre en laboratorio"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-casio-fx-cg50-en-espana-y-latam",
+      "heading": "Disponibilidad y versiones en Amazon España y Amazon Estados Unidos",
+      "level": 2,
+      "paragraphs": [
+        "En Amazon España el modelo se comercializa bajo el código exacto Casio fx-CG50 (con menús configurables en español desde el primer encendido). En Amazon Estados Unidos y en varios países de Latinoamérica aparece también como Casio fx-CG50 PRIZM, que es exactamente el mismo hardware y software con distinto empaquetado comercial.",
+        "Al recibirla, la caja incluye la propia calculadora, tapa deslizante rígida, cuatro pilas AAA alcalinas de prueba, cable USB para transferencia de datos y actualización de firmware, y cable de 3 pines para conectar dos calculadoras entre sí."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pagar",
+    "paragraphs": [
+      "Lo primero es preguntar al coordinador del IB o al profesor de matemáticas si el colegio impone un modelo concreto. Si el departamento enseña con Casio o deja libertad de elección, la Casio fx-CG50 es la compra más sensata por precio, facilidad de aprendizaje y soporte de pilas reemplazables.",
+      "Evita comprar calculadoras gráficas de segunda mano sin comprobar que el puerto USB funciona y que la pantalla no tiene píxeles muertos ni marcas de presión. En Amazon, verifica que el envío sea gestionado por Amazon o por distribuidor autorizado para contar con garantía oficial de 2 a 3 años."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Está permitida la Casio fx-CG50 en los exámenes del Bachillerato Internacional (IB)?",
+      "answer": "Sí, la Casio fx-CG50 figura en la lista oficial de calculadoras aprobadas por el IBO para Matemáticas AA y AI, Física y Química, ya que no posee sistema de álgebra simbólica (CAS) e incluye el Modo Examen reglamentario."
+    },
+    {
+      "question": "¿Se puede usar la Casio fx-CG50 en la Selectividad o EBAU en España?",
+      "answer": "Por norma general, no. La mayoría de comunidades autónomas en España prohíben las calculadoras gráficas en la EBAU/PAU y solo permiten científicas no programables como la Casio fx-991SP CW. La fx-CG50 está pensada para IB, A-Levels, SAT y universidad."
+    },
+    {
+      "question": "¿Cuánto duran las pilas en la Casio fx-CG50?",
+      "answer": "Con un juego de cuatro pilas alcalinas AAA de buena calidad ofrece alrededor de 140 horas de uso continuo con brillo medio. Con uso escolar normal de varias horas semanales, suele durar entre 4 y 6 meses por juego."
+    },
+    {
+      "question": "¿Incluye idioma español en los menús?",
+      "answer": "Sí, tanto la versión vendida en España como la fx-CG50 PRIZM comercializada en América permiten seleccionar el idioma español desde el menú System de la propia calculadora."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib",
+    "como-activar-modo-examen-casio-fx-cg50-y-ti-nspire-ib"
+  ]
+}

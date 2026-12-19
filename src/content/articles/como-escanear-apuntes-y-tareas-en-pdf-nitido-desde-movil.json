@@ -1,0 +1,148 @@
+{
+  "id": 106,
+  "slug": "como-escanear-apuntes-y-tareas-en-pdf-nitido-desde-movil",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "Cómo Escanear Tareas Escolares en PDF Nítido Sin Sombras",
+  "metaDescription": "Mejores ajustes de iluminación y apps gratuitas (Adobe Scan, Google Drive, Notas iOS) para entregar deberes legibles en Classroom.",
+  "primaryKeyword": "escanear tareas escolares pdf nitido",
+  "secondaryKeywords": [
+    "escanear tareas escolares pdf nitido espana",
+    "escanear tareas escolares pdf nitido latinoamerica",
+    "guia escanear tareas escolares padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre escanear tareas escolares pdf nitido en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "HP Smart Tank 5105"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Gratuito (apps móviles)",
+    "compatibility": "Google Classroom, Teams, Canvas y correo",
+    "durability": "Habilidad digital permanente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-08",
+  "publishedAt": "2027-01-08",
+  "updatedAt": "2027-01-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 923,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para escanear tareas escolares en un PDF nítido sin sombras desde el móvil, evita el flash directo, coloca el cuaderno junto a una ventana o bajo una lámpara lateral con fondo oscuro debajo y usa el modo 'Documento' en Google Drive, Adobe Scan o Notas de iOS. Así obtendrás páginas blancas, texto contrastado y archivos ligeros listos para Google Classroom.",
+  "sections": [
+    {
+      "id": "errores-iluminacion-sombras-movil",
+      "heading": "Por qué salen sombras y fotos borrosas al fotografiar deberes",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un estudiante fotografía su cuaderno con la cámara normal bajo la lámpara del techo, su propio cuerpo y el teléfono proyectan una sombra triangular justo encima de las ecuaciones o del texto escrito a lápiz. Si además activa el flash del móvil, el papel satinado del libro de texto refleja un fogonazo blanco que vuelve ilegible la mitad de la página.",
+        "Otro fallo frecuente es enviar cuatro o cinco fotos sueltas en formato JPG de 4 MB cada una. Muchos profesores devuelven la tarea en Google Classroom o Microsoft Teams porque tienen que abrir y rotar cada imagen por separado, o porque el archivo total supera el límite de subida de la plataforma."
+      ],
+      "bullets": [
+        "Apaga siempre el flash del teléfono antes de escanear papel blanco.",
+        "Usa una superficie de mesa oscura (madera oscura o mantel mate) para que la app detecte al instante las cuatro esquinas de la hoja.",
+        "Sujeta el móvil paralelo al cuaderno con ambas manos, nunca inclinado en ángulo agudo."
+      ]
+    },
+    {
+      "id": "mejores-apps-gratuitas-escanear-tareas",
+      "heading": "Comparativa de apps gratuitas sin marcas de agua para escanear en casa",
+      "level": 2,
+      "paragraphs": [
+        "No hace falta pagar suscripciones ni descargar aplicaciones llenas de publicidad que estampan marcas de agua en la esquina del trabajo. Tanto Android como iPhone cuentan con herramientas gratuitas, limpias y fiables que recortan los bordes automáticamente y enderezan la perspectiva.",
+        "Elegir una u otra depende del ecosistema que utilice la familia o el colegio. Si ya usan Google Classroom, el escáner integrado en Google Drive ahorra pasos porque guarda el PDF directamente en la nube escolar."
+      ],
+      "table": {
+        "caption": "Apps gratuitas recomendadas para escanear tareas escolares en PDF",
+        "headers": [
+          "Aplicación",
+          "Sistema",
+          "Ventaja principal",
+          "Multipage PDF"
+        ],
+        "rows": [
+          [
+            "Notas (Apple iOS)",
+            "iPhone / iPad",
+            "Viene preinstalada, cero anuncios y recorte muy preciso",
+            "Sí, ilimitado"
+          ],
+          [
+            "Google Drive (botón + > Escanear)",
+            "Android / iOS",
+            "Sube directo a Drive para adjuntar en Classroom",
+            "Sí, en un solo PDF"
+          ],
+          [
+            "Adobe Scan (versión gratuita)",
+            "Android / iOS",
+            "Limpia muy bien sombras y refuerza lápiz tenue (HB)",
+            "Sí, con OCR básico"
+          ],
+          [
+            "Microsoft Lens",
+            "Android / iOS",
+            "Modo 'Pizarra' y 'Documento' ideal para Teams y OneNote",
+            "Sí, exporta a PDF/Word"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "paso-a-paso-iluminacion-y-encuadre",
+      "heading": "Técnica de iluminación lateral para eliminar sombras en 30 segundos",
+      "level": 2,
+      "paragraphs": [
+        "Para lograr un resultado similar al de un escáner plano de impresora multifunción como una HP Smart Tank o Epson EcoTank, coloca el cuaderno cerca de una ventana con luz natural difusa o usa una lámpara de escritorio orientada desde un lateral (izquierda o derecha, nunca detrás de tu espalda).",
+        "Si las hojas del cuaderno se abomban por la espiral, coloca una regla transparente o sujeta suavemente el margen exterior con dos dedos fuera del texto; luego recorta ligeramente el borde en la vista previa de la app. En ejercicios escritos a lápiz HB, selecciona el filtro 'Documento' o 'Blanco y negro' en lugar de 'Foto original', ya que aumenta el contraste entre el grafito gris y el papel."
+      ],
+      "callout": {
+        "label": "Truco para páginas dobles",
+        "text": "Escanea siempre una página por captura en lugar de intentar meter las dos páginas abiertas de un cuaderno en una sola foto. La resolución por letra se duplica y el profesor podrá corregir cómodamente."
+      }
+    },
+    {
+      "id": "unir-varias-paginas-y-reducir-peso-pdf",
+      "heading": "Cómo unir varias hojas en un único PDF y controlar el peso del archivo",
+      "level": 2,
+      "paragraphs": [
+        "La norma no escrita en Secundaria y Bachillerato es entregar todas las caras de una tarea dentro de un único archivo PDF ordenado. En Adobe Scan, Google Drive o Notas, tras capturar la primera página basta con pulsar el icono '+' o 'Añadir página' antes de guardar.",
+        "Antes de pulsar 'Entregar' en Classroom, revisa que todas las hojas estén en orientación vertical y en el orden correcto. Un PDF de cinco páginas bien escaneado en modo documento debería pesar entre 1 MB y 3 MB: si pesa 25 MB, es señal de que se guardó como foto sin compresión."
+      ]
+    },
+    {
+      "id": "cuando-conviene-escaner-fisico-de-impresora",
+      "heading": "Cuándo sigue siendo mejor usar el escáner físico de una impresora",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el móvil resuelve el 90 % de las entregas semanales, en trabajos largos de Bachillerato, láminas de dibujo técnico en formato A4 completo o expedientes administrativos de matrícula escolar, el escáner plano de una impresora multifunción sigue siendo insustituible.",
+        "La tapa del escáner aplana por completo el papel, garantiza escala 1:1 sin deformación óptica en láminas de geometría y evita reflejos en cartulinas o portadas plastificadas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Qué filtro es mejor para escanear ejercicios hechos a lápiz?",
+      "answer": "El modo 'Documento' o 'Texto en blanco y negro' suele oscurecer el grafito y blanquear el fondo, haciendo que los trazos suaves de un lápiz HB se lean con claridad. Si el filtro borra líneas tenues, cambia a 'Escala de grises'."
+    },
+    {
+      "question": "¿Cómo nombrar el archivo PDF para que el profesor no lo pierda?",
+      "answer": "Usa un formato claro como 'Apellido_Nombre_Asignatura_Tarea3.pdf'. Evita nombres genéricos como 'Adobe Scan 14 ene.pdf' o 'IMG_4521.pdf'."
+    },
+    {
+      "question": "¿Puedo escanear en PDF desde un Chromebook o portátil?",
+      "answer": "Sí, aunque la cámara web de un portátil ofrece poca resolución para papel. Es mucho más nítido escanear con el móvil en Google Drive y abrir el archivo al instante desde el Chromebook."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

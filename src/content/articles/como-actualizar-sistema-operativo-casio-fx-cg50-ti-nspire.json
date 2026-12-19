@@ -1,0 +1,136 @@
+{
+  "id": 125,
+  "slug": "como-actualizar-sistema-operativo-casio-fx-cg50-ti-nspire",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Actualizar el Firmware de Casio fx-CG50 y TI-Nspire CX II",
+  "metaDescription": "Por qué conviene mantener actualizado el sistema operativo antes de los exámenes oficiales y cómo hacerlo con el cable USB sin borrar archivos.",
+  "primaryKeyword": "actualizar firmware casio fx-cg50 ti-nspire",
+  "secondaryKeywords": [
+    "actualizar firmware casio fx-cg50 ti-nspire espana",
+    "actualizar firmware casio fx-cg50 ti-nspire latinoamerica",
+    "guia actualizar firmware casio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre actualizar firmware casio fx-cg50 ti-nspire en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "TI-Nspire CX II-T"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (IB), Bachillerato y Selectividad",
+    "budgetTier": "Gratuito (solo requiere ordenador y cable USB original)",
+    "compatibility": "Casio fx-CG50 (OS 3.80+) y Texas Instruments TI-Nspire CX II-T (OS 6.0+)",
+    "durability": "Mantenimiento anual recomendado antes de exámenes oficiales"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-17",
+  "publishedAt": "2027-01-17",
+  "updatedAt": "2027-01-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1041,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Actualizar el firmware de la Casio fx-CG50 o la TI-Nspire CX II-T antes de los exámenes de Bachillerato Internacional (IB) o EvAU evita rechazos en la verificación de Modo Examen y añade funciones clave de Python y estadística. El proceso es gratuito: se realiza conectando la calculadora al ordenador por cable USB con el software oficial (Casio FA-124 / arrastrar archivo .g3a o TI-Nspire Computer Link) y no borra documentos si haces copia previa.",
+  "sections": [
+    {
+      "id": "por-que-actualizar-antes-de-examenes-ib",
+      "heading": "Por qué es obligatorio actualizar el sistema operativo antes de exámenes oficiales",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias compran una calculadora gráfica cara en 1.º de Bachillerato y nunca vuelven a conectarla a un ordenador hasta el día previo a los exámenes finales. Sin embargo, organismos como el Bachillerato Internacional (IBO) y las comisiones de evaluación exigen versiones mínimas concretas de firmware para garantizar que el 'Modo Examen' (Exam Mode / Press-to-Test) bloquea correctamente las funciones prohibidas y muestra el indicador LED o marco visual reglamentario.",
+        "Además de la normativa de exámenes, las actualizaciones recientes de Casio (serie OS 3.80 y posteriores) y Texas Instruments (OS 6.0+) corrigen errores en cálculo matricial, mejoran la velocidad del intérprete de Python integrado y añaden distribuciones estadísticas directas."
+      ],
+      "table": {
+        "caption": "Requisitos y herramientas oficiales para actualizar Casio fx-CG50 y TI-Nspire CX II",
+        "headers": [
+          "Modelo de calculadora",
+          "Cable necesario",
+          "Software / método oficial",
+          "Archivo del sistema"
+        ],
+        "rows": [
+          [
+            "Casio fx-CG50",
+            "USB Mini-B (el gris incluido en la caja)",
+            "Instalador oficial Casio OS Update (Windows / macOS)",
+            "Ejecutable oficial desde edu.casio.com"
+          ],
+          [
+            "Texas Instruments TI-Nspire CX II-T",
+            "USB Mini-B o USB-C según revisión",
+            "TI-Nspire CX Student Software o TI-Nspire Computer Link",
+            "Archivo .tco2 (sin CAS) o .tcc2 (con CAS)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "como-actualizar-casio-fx-cg50-paso-a-paso",
+      "heading": "Cómo actualizar la Casio fx-CG50 sin perder programas ni datos",
+      "level": 2,
+      "paragraphs": [
+        "Lo primero es comprobar qué versión tiene instalada tu calculadora: enciende la Casio fx-CG50, entra en el menú 'Sistema' (icono de rueda dentada o tecla F6 según pantalla), pulsa F4 (Versión) y anota el número (por ejemplo, 03.60.0200). Antes de tocar nada, conéctala al PC en modo 'Memoria USB' (F1) y copia toda la carpeta de la unidad externa a tu escritorio como respaldo de seguridad.",
+        "A continuación, descarga el actualizador oficial correspondiente a la fx-CG50 desde la web educativa de Casio (edu.casio.com). Cierra otras aplicaciones, asegúrate de que las pilas AAA estén por encima del 50 % (o usa pilas nuevas para evitar cortes), conecta la calculadora y selecciona F2 (Actualización del sistema) o ejecuta el asistente de Casio en Windows/Mac siguiendo los avisos en pantalla."
+      ],
+      "bullets": [
+        "Usa pilas alcalinas nuevas o baterías NiMH recién cargadas antes de iniciar la actualización.",
+        "Nunca desconectes el cable USB mientras aparezca la barra de progreso 'OS Updating' en la pantalla de la calculadora.",
+        "Tras terminar, vuelve a entrar en Sistema > Versión para confirmar que figura el número de firmware más reciente."
+      ]
+    },
+    {
+      "id": "como-actualizar-ti-nspire-cx-ii-t",
+      "heading": "Cómo actualizar la TI-Nspire CX II-T con el software de Texas Instruments",
+      "level": 2,
+      "paragraphs": [
+        "En el caso de la TI-Nspire CX II-T, el proceso requiere primero cargar la batería interna recargable al menos al 50 % mediante el cargador de pared o el puerto USB del ordenador. Para comprobar la versión actual, pulsa la tecla 'Encendido/Casa' -> 5 (Configuración) -> 4 (Estado).",
+        "Descarga gratuitamente el archivo del sistema operativo (.tco2 para la versión CX II-T estándar permitida en IB, o .tcc2 si es el modelo CAS) desde education.ti.com. Si no tienes instalada la licencia del Student Software, puedes utilizar el programa gratuito TI-Nspire Computer Link o la herramienta web oficial de actualización de TI compatible con Chrome."
+      ],
+      "callout": {
+        "label": "Precaución con la licencia Student Software",
+        "text": "Si compraste la TI-Nspire CX II-T de segunda mano sin el código de licencia del software de PC, no pagues por él solo para actualizar: utiliza el actualizador web gratuito de Texas Instruments (ti-nspire-os-updater) desde Google Chrome o Edge con el cable USB."
+      }
+    },
+    {
+      "id": "errores-frecuentes-cable-usb-y-bateria",
+      "heading": "Errores frecuentes: cables de solo carga y bloqueos en modo examen",
+      "level": 2,
+      "paragraphs": [
+        "El fallo número uno al intentar actualizar cualquiera de estos dos modelos no es el ordenador, sino el cable USB. Muchos cables USB Mini-B genéricos heredados de cámaras o altavoces antiguos solo tienen hilos de alimentación eléctrica y no transmiten datos. Si el ordenador no emite sonido al conectar la calculadora ni aparece el dispositivo, cambia de cable.",
+        "El segundo bloqueo habitual sucede cuando la calculadora sigue en Modo Examen (Press-to-Test). Ninguna calculadora permite actualizar el firmware mientras tiene el bloqueo de examen activado; primero debes salir del Modo Examen conectándola a otra calculadora compatible o esperando las 12/24 horas según el modelo."
+      ]
+    },
+    {
+      "id": "cuando-hacerlo-y-comprobacion-final",
+      "heading": "Cuándo conviene revisar las actualizaciones durante el curso",
+      "level": 2,
+      "paragraphs": [
+        "Lo ideal es revisar la versión del sistema operativo dos veces: al principio de curso en septiembre (o febrero en el calendario sur) y tres semanas antes de los exámenes finales o pruebas de evaluación externa. Hacerlo la noche anterior al examen añade estrés innecesario si surge un problema de drivers en Windows o macOS.",
+        "Una vez completada la actualización, prueba a activar y desactivar el Modo Examen en casa siguiendo las instrucciones de tu profesor de Matemáticas para verificar que el indicador luminoso verde/naranja y el mensaje de pantalla coinciden con lo exigido por el tribunal."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Se borran mis apuntes, programas o archivos Python al actualizar el firmware?",
+      "answer": "En condiciones normales, las actualizaciones oficiales de Casio y Texas Instruments conservan la memoria de almacenamiento del usuario. No obstante, siempre es obligatorio hacer una copia de seguridad previa en el ordenador por si ocurre un corte eléctrico o desconexión accidental durante la escritura."
+    },
+    {
+      "question": "¿Puedo instalar el sistema operativo CAS en una TI-Nspire CX II-T normal?",
+      "answer": "No. La arquitectura interna y el gestor de arranque de la TI-Nspire CX II-T estándar impiden instalar archivos .tcc2 de la versión CAS, ya que de lo contrario no estaría homologada para exámenes del Bachillerato Internacional (IB) o pruebas de acceso universitario."
+    },
+    {
+      "question": "¿Qué hago si mi Mac nuevo solo tiene puertos USB-C y el cable es USB-A?",
+      "answer": "Puedes usar un adaptador USB-C a USB-A estándar o un cable directo USB-C a USB Mini-B con transferencia de datos. Evita hubs multipuerto baratos sin alimentación porque a veces interrumpen la transferencia del firmware."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

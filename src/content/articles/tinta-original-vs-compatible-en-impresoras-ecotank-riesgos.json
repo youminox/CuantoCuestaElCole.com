@@ -1,0 +1,142 @@
+{
+  "id": 192,
+  "slug": "tinta-original-vs-compatible-en-impresoras-ecotank-riesgos",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "Botellas de Tinta Original vs Compatible en EcoTank: ¿Vale la Pena?",
+  "metaDescription": "Cálculo real de ahorro frente al riesgo de obstrucción de cabezales y pérdida de garantía en impresoras de tanque continuo.",
+  "primaryKeyword": "tinta original vs compatible ecotank",
+  "secondaryKeywords": [
+    "tinta original vs compatible ecotank espana",
+    "tinta original vs compatible ecotank latinoamerica",
+    "guia tinta original compatible padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre tinta original vs compatible ecotank en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Epson EcoTank ET-2850"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Coste por página",
+    "compatibility": "Epson EcoTank (series 102 / 104 / 504 / 544)",
+    "durability": "Cabezales MicroPiezo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "5 min de lectura",
+  "wordCount": 1017,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En impresoras de tanque continuo como Epson EcoTank, comprar botellas de tinta compatible genérica casi nunca compensa el riesgo. Un juego completo de cuatro botellas originales Epson (104 o 504/544) rinde entre 4.500 y 7.500 páginas y cuesta unos 35–42 € / USD, es decir, medio céntimo por hoja; ahorrar 15 € en tinta pirata puede obstruir los cabezales fijos MicroPiezo, arruinar la calidad de color y anular la garantía oficial.",
+  "sections": [
+    {
+      "id": "economia-real-botellas-ecotank",
+      "heading": "El cálculo real del ahorro: por qué las EcoTank cambian las reglas frente a los cartuchos",
+      "level": 2,
+      "paragraphs": [
+        "Quienes venimos de impresoras tradicionales de cartuchos estamos acostumbrados a buscar tinta compatible porque cuatro cartuchos originales podían costar 60 € y durar apenas 250 páginas. En ese escenario, la tinta genérica suponía un alivio enorme para el presupuesto escolar.",
+        "Sin embargo, en una impresora de depósitos recargables como la Epson EcoTank ET-2850 (o modelos equivalentes de Canon MegaTank y HP Smart Tank), la matemática es completamente distinta. Una botella original de tinta negra Epson 104 o 504 cuesta alrededor de 10–12 € / USD y rinde unas 4.500 páginas en negro (y hasta 7.500 en color combinado). Para una familia con dos hijos en edad escolar, ese juego de botellas dura entre dos y tres años."
+      ],
+      "table": {
+        "caption": "Coste real anual de tinta en una familia escolar (aprox. 2.000 páginas/año)",
+        "headers": [
+          "Tipo de tinta en EcoTank",
+          "Precio pack 4 botellas",
+          "Coste anual estimado",
+          "Riesgo técnico"
+        ],
+        "rows": [
+          [
+            "Original Epson (104 / 102 / 504)",
+            "36–44 € / USD",
+            "12–16 € / USD al año",
+            "Nulo (garantía oficial intacta)"
+          ],
+          [
+            "Compatible marca reconocida (Amazon)",
+            "16–24 € / USD",
+            "6–9 € / USD al año",
+            "Medio (posible desvío de color / boquilla)"
+          ],
+          [
+            "Genérica ultrabarata sin marca",
+            "8–12 € / USD",
+            "3–5 € / USD al año",
+            "Alto (sedimentos en cabezal fijo)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "riesgo-cabezal-fijo-micropiezo",
+      "heading": "Por qué una tinta mala es más peligrosa en EcoTank que en impresoras de cartucho",
+      "level": 2,
+      "paragraphs": [
+        "En muchas impresoras baratas de cartuchos, el inyector va integrado en el propio cartucho: si una tinta compatible lo tapa, tiras el cartucho y pones otro nuevo. En las impresoras de tanque continuo EcoTank, el cabezal de impresión MicroPiezo es una pieza fija y permanente dentro de la máquina.",
+        "Las tintas genéricas de baja calidad suelen tener viscosidad irregular o partículas que sedimentan en los conductos microscópicos si la impresora pasa dos semanas parada durante las vacaciones escolares. Reparar o sustituir un cabezal obstruido fuera de garantía suele costar más que comprar una impresora nueva."
+      ],
+      "callout": {
+        "label": "Impacto directo en la garantía",
+        "text": "Si llevas una EcoTank al servicio técnico oficial por fallos de impresión y detectan tinta no original en los depósitos o tubos internos, la reparación queda automáticamente excluida de la garantía de fábrica."
+      }
+    },
+    {
+      "id": "problemas-color-y-boquillas-especiales",
+      "heading": "Diferencias de color en trabajos escolares y el detalle de las boquillas EcoFit",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de los atascos, las tintas compatibles baratas fallan con frecuencia en la fidelidad cromática y la resistencia a la luz. Los mapas, gráficos de ciencias y portadas impresas para el colegio tienden a salir con tonos verdosos o apagados, y se corren con facilidad al pasar un subrayador fluorescente encima.",
+        "Otro detalle práctico es el sistema de llenado EcoFit de Epson: las botellas originales tienen una llave física distinta por color que encaja solo en su tanque correspondiente y detiene el flujo automáticamente al llenarse sin manchar las manos. Muchas botellas compatibles traen boquillas universales sin válvula que derraman tinta sobre la mesa o el escritorio."
+      ],
+      "bullets": [
+        "En modelos con tinta negra pigmentada (como serie 102 en ET-2850), la tinta original no se corre al subrayar apuntes.",
+        "Las botellas originales incluyen fecha de caducidad amplia y sellado al vacío.",
+        "Ahorrar 8 € al año no compensa perder una tarde entera haciendo limpiezas de cabezales antes de entregar un trabajo."
+      ]
+    },
+    {
+      "id": "cuando-podria-tener-sentido-compatible",
+      "heading": "El único escenario donde la tinta compatible tiene sentido (y cómo hacerlo bien)",
+      "level": 2,
+      "paragraphs": [
+        "Solo tiene cierto sentido plantearse tinta compatible de marca reputada si la impresora ya ha superado ampliamente su periodo de garantía oficial (más de tres o cuatro años) y además se imprime un volumen altísimo semanal —por ejemplo, una academia en casa o apuntes universitarios masivos de cientos de páginas al mes—.",
+        "Aun en ese caso, nunca mezcles tintas de distinta composición química dentro del mismo tanque sin haber consumido casi por completo el depósito anterior, y huye de ofertas sin marca con precios sospechosamente bajos."
+      ]
+    },
+    {
+      "id": "como-mantener-ecotank-en-vacaciones",
+      "heading": "Cómo cuidar los cabezales en verano para no desperdiciar ni una gota",
+      "level": 2,
+      "paragraphs": [
+        "Tanto con tinta original como compatible, el peor enemigo de cualquier impresora de inyección de tinta en un hogar escolar son los meses de julio y agosto sin imprimir ni una hoja. Cuando el equipo permanece apagado y desconectado varias semanas seguidas, la tinta residual de los inyectores puede resecarse.",
+        "Imprime una página de prueba con texto negro y pequeños bloques de color cada dos semanas durante las vacaciones, y deja la impresora enchufada a la corriente (en modo reposo consume menos de un vatio) para que realice sus microciclos automáticos de mantenimiento sin gastar tinta en limpiezas profundas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Las impresoras Epson EcoTank detectan con chip si la tinta es compatible?",
+      "answer": "No. Las botellas de tinta EcoTank no llevan chip electrónico en el envase como los cartuchos antiguos; la impresora no bloquea la tinta compatible por software, por lo que el riesgo es puramente físico (obstrucción de cabezal, desvío de color y pérdida de garantía en servicio técnico)."
+    },
+    {
+      "question": "¿Qué diferencia hay entre las botellas Epson 102 y 104?",
+      "answer": "Cada familia de impresoras EcoTank usa un código específico según su cabezal y boquilla física. Por ejemplo, la ET-2850 usa serie 102 (con negro pigmentado resistente al agua para textos nítidos), mientras la ET-2810 usa serie 104 (tinta colorante en los cuatro colores). No son intercambiables por su llave física."
+    },
+    {
+      "question": "¿Caduca la tinta original Epson si tardo dos años en gastarla?",
+      "answer": "Las botellas cerradas conservan sus propiedades más de tres años en un lugar fresco. Una vez vertida en los depósitos de la impresora, se mantiene en buen estado durante al menos 18 a 24 meses si se imprime de forma regular."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

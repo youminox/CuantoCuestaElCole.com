@@ -1,0 +1,203 @@
+{
+  "id": 290,
+  "slug": "yumbox-original-vs-yumbox-panino-cual-elegir",
+  "type": "transactional",
+  "transactionalSubtype": "vs-comparison",
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Yumbox Original vs Yumbox Panino: Diferencias de Compartimentos",
+  "metaDescription": "Comparamos 6 compartimentos pequeños frente a 4 más amplios para decidir según la edad y si tu hijo prefiere picoteo variado o sándwich.",
+  "primaryKeyword": "yumbox original vs panino",
+  "secondaryKeywords": [
+    "yumbox original vs panino espana",
+    "yumbox original vs panino latinoamerica",
+    "comparativa yumbox original panino amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (vs-comparison) centrada en analizar y comparar Yumbox Original, Yumbox Panino en Amazon.",
+  "amazonBrandsModels": [
+    "Yumbox Original",
+    "Yumbox Panino"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil y Primaria (3 a 11 años)",
+    "budgetTier": "Gama media-alta (28–36 € / USD)",
+    "compatibility": "Amazon.es y Amazon.com / Libre de BPA",
+    "durability": "3 a 5 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-04",
+  "publishedAt": "2027-04-04",
+  "updatedAt": "2027-04-04",
+  "readTime": "7 min de lectura",
+  "wordCount": 1405,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La Yumbox Original (6 compartimentos) y la Yumbox Panino (4 compartimentos) comparten exactamente las mismas dimensiones exteriores, materiales libres de BPA y cierre hermético de silicona. La diferencia está en la bandeja interior: elige Original para niños de 3 a 7 años que comen variedad en bocados pequeños (fruta, queso, frutos secos), y elige Panino si tu hijo lleva sándwich entero, bocadillo o raciones más grandes.",
+  "comparisonTable": {
+    "caption": "Yumbox Original vs Yumbox Panino: comparación de distribución y uso escolar",
+    "headers": [
+      "Característica",
+      "Yumbox Original (6 huecos)",
+      "Yumbox Panino (4 huecos)"
+    ],
+    "rows": [
+      [
+        "Número de compartimentos",
+        "6 (5 de media taza + 1 hueco central de salsa)",
+        "4 (1 grande de sándwich + 2 medianos + 1 pequeño)"
+      ],
+      [
+        "¿Cabe un sándwich entero?",
+        "No sin cortarlo en tiras o cuartos",
+        "Sí, pan de molde entero sin aplastar"
+      ],
+      [
+        "Dimensiones exteriores",
+        "21,5 x 16,5 x 4,5 cm",
+        "21,5 x 16,5 x 4,5 cm"
+      ],
+      [
+        "Sellado antifugas",
+        "Sí (silicona moldeada para yogur o purés)",
+        "Sí (silicona moldeada para yogur o hummus)"
+      ],
+      [
+        "Edad ideal recomendada",
+        "3 a 7 años (Infantil y 1º Primaria)",
+        "6 a 12 años (Primaria completa)"
+      ],
+      [
+        "Precio habitual en Amazon",
+        "28–35 € / USD",
+        "28–35 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Yumbox Original",
+      "badge": "Mejor para Picoteo Variado (3–7 años)",
+      "bestFor": "Niños pequeños que prefieren porciones pequeñas de fruta, snacks saludables y salsas",
+      "gradeLevel": "Infantil y 1º–2º de Primaria",
+      "priceRange": "28–35 € / USD",
+      "keySpecs": [
+        "Bandeja extraíble de Tritan con 6 compartimentos independientes",
+        "Capacidad de ~120 ml en cada uno de los cinco huecos principales",
+        "Tapa exterior de ABS con junta de silicona antifugas entre huecos",
+        "Peso ligero de 490 gramos y pestaña frontal grande apta para niños"
+      ],
+      "pros": [
+        "Fomenta la variedad nutricional visual con porciones que no agobian",
+        "Sella individualmente líquidos espesos como yogur, compota o guacamole sin mezclarse",
+        "Las bandejas son intercambiables con el modelo Panino"
+      ],
+      "cons": [
+        "No cabe un sándwich completo ni una pieza de fruta entera sin trocear",
+        "Se queda algo justa en tamaño de ración a partir de los 8 años"
+      ],
+      "analysis": "La Yumbox Original es el estándar de oro en educación infantil cuando el objetivo es que el niño pruebe distintos grupos de alimentos sin sentirse abrumado por un plato gigante. Sus cinco compartimentos de media taza (unos 120 ml cada uno) más el pocillo redondo central permiten enviar fresas, taquitos de queso, tomates cherry, galletas saladas y un poco de hummus o yogur en un único recipiente plano. Gracias a la tapa moldeada con silicona que presiona sobre cada pared de la bandeja, los alimentos húmedos no manchan los secos aunque la mochila dé vueltas en el autobús. Su única limitación real aparece conforme el niño crece: un bocadillo estándar no entra sin cortarlo en cuatro trozos, y para niños con buen apetito de más de siete años puede quedarse corta.",
+      "queryES": "yumbox original lonchera bento",
+      "queryUS": "yumbox original bento lunch box"
+    },
+    {
+      "name": "Yumbox Panino",
+      "badge": "Mejor para Sándwiches y Primaria",
+      "bestFor": "Escolares de primaria que llevan sándwich, wrap, pasta fría o ensalada más dos guarniciones",
+      "gradeLevel": "Primaria (6 a 12 años)",
+      "priceRange": "28–35 € / USD",
+      "keySpecs": [
+        "Bandeja extraíble de 4 compartimentos (1 grande de 2 tazas + 2 de 1/2 taza + 1 pequeño)",
+        "Hueco principal amplio apto para sándwich estándar o media baguette",
+        "Cierre hermético de silicona compartimento a compartimento",
+        "Compatible con las mismas cajas exteriores que la Yumbox Original"
+      ],
+      "pros": [
+        "Permite llevar un sándwich entero, tortilla enrollada o pasta fría sin trocear",
+        "Mucho más versátil desde los 6 hasta los 12 años",
+        "Más rápida de llenar por las mañanas al tener solo 4 huecos"
+      ],
+      "cons": [
+        "Menor separación para niños muy selectivos que odian que los snacks se toquen",
+        "Si solo envías fruta y snacks pequeños, el hueco grande queda desaprovechado"
+      ],
+      "analysis": "La Yumbox Panino mantiene exactamente la misma carcasa exterior robusta, el mismo cierre frontal fácil de abrir y la misma estanqueidad de silicona que la Original, pero reorganiza el interior en cuatro espacios mucho más aprovechables para primaria. El protagonista es su compartimento grande de aproximadamente dos tazas (475 ml), donde cabe perfectamente un sándwich de pan de molde estándar, un bagel, un wrap cortado por la mitad o una ración generosa de ensalada de pasta. A su lado quedan dos huecos medianos para fruta cortada o verdura y el pequeño círculo para frutos secos o un detalle dulce. En el día a día de los padres, además, preparar 4 compartimentos cada mañana lleva la mitad de tiempo que rellenar y lavar 6 huecos pequeños.",
+      "queryES": "yumbox panino lonchera bento",
+      "queryUS": "yumbox panino bento lunch box"
+    }
+  ],
+  "sections": [
+    {
+      "id": "diferencia-bandejas-intercambiables",
+      "heading": "El secreto poco conocido: las bandejas Original y Panino son intercambiables",
+      "level": 2,
+      "paragraphs": [
+        "Mucha gente no sabe que la carcasa exterior de la Yumbox Original y la de la Yumbox Panino miden exactamente lo mismo (21,5 x 16,5 x 4,5 cm) y utilizan el mismo patrón de sellado perimetral. Esto significa que puedes comprar una caja Panino y adquirir aparte una bandeja suelta Original (o viceversa) por unos 12 a 15 euros o dólares.",
+        "Contar con una segunda bandeja de repuesto también agiliza muchísimo la logística entre semana: mientras una bandeja está en el lavavajillas, la otra ya queda preparada por la noche en la nevera lista para meter en la caja exterior por la mañana."
+      ],
+      "bullets": [
+        "Las bandejas interiores de Tritan resisten bien la bandeja superior del lavavajillas.",
+        "La tapa exterior con la goma de silicona conviene lavarla a mano con agua tibia para prolongar la elasticidad de la junta."
+      ]
+    },
+    {
+      "id": "estanqueidad-real-mochila",
+      "heading": "¿Aguantan líquidos de verdad sin derramarse dentro de la mochila?",
+      "level": 2,
+      "paragraphs": [
+        "Tanto la Yumbox Original como la Panino sellan de forma sorprendentemente eficaz los alimentos húmedos y semilíquidos: yogur griego, compota de manzana, hummus, queso crema o fruta muy jugosa como sandía y piña no pasan de un hueco a otro ni gotean hacia fuera.",
+        "Sin embargo, ninguna fiambrera bento de bandeja plana está diseñada para transportar sopa líquida o leche muy fluida. Para esos casos hace falta un termo de rosca específico. En alimentos espesos, la clave es no llenar el compartimento por encima de la línea marcada para que la silicona apoye limpia sobre el borde."
+      ],
+      "callout": {
+        "label": "Truco para la apertura en Infantil",
+        "text": "Durante las primeras semanas, el cierre de silicona viene muy firme de fábrica. Enseña a tu hijo a apoyar la Yumbox sobre la mesa antes de levantar la pestaña frontal, en lugar de intentar abrirla en el aire con las dos manos."
+      }
+    },
+    {
+      "id": "limpieza-y-durabilidad-cierre",
+      "heading": "Facilidad de limpieza y resistencia de la bisagra tras varios cursos",
+      "level": 2,
+      "paragraphs": [
+        "Al estar fabricada con una carcasa exterior de ABS grueso y una bandeja interior extraíble con esquinas redondeadas, la limpieza es mucho más higiénica que en los tuppers con juntas finas desmontables donde se acumula moho.",
+        "Tras dos o tres años de uso diario, el punto que más sufre es la bisagra plástica trasera si se lava repetidamente a alta temperatura en el lavavajillas. Lavar la carcasa exterior a mano y meter solo la bandeja en el lavavajillas garantiza que el cierre siga haciendo clic firme durante toda primaria."
+      ]
+    },
+    {
+      "id": "cuando-mirar-otros-modelos",
+      "heading": "Cuándo elegir Yumbox frente a Bentgo Kids u OmieBox",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas una lonchera con bordes engomados antigolpes porque tu hijo de 4 años tira la mochila constantemente, Bentgo Kids ofrece mayor protección exterior contra caídas. Si necesitas enviar comida caliente en termo integrado junto a fruta fría, OmieBox resuelve esa necesidad específica.",
+        "En cambio, Yumbox destaca por su perfil más fino y ligero (apenas 4,5 cm de grosor), que cabe en cualquier bolsillo térmico estándar sin abultar, y por su sistema de bandejas intercambiables."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía rápida de elección: Original o Panino",
+    "paragraphs": [
+      "Compra la Yumbox Original si tu hijo tiene entre 3 y 6 años, lleva tentempiés de media mañana o come mejor cuando tiene muchos bocaditos variados de frutas, quesos y galletas en porciones pequeñas.",
+      "Compra la Yumbox Panino si tiene más de 6 años, si el almuerzo escolar incluye sándwich, bocadillo, pasta fría o tortilla enrollada, o si simplemente prefieres mayor versatilidad para aprovechar la misma lonchera durante toda la etapa de primaria."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede meter la Yumbox Original o Panino en el microondas?",
+      "answer": "No se recomienda meter la carcasa exterior en el microondas. La bandeja interior de Tritan resiste calor moderado, pero Yumbox está pensada principalmente para alimentos fríos o a temperatura ambiente."
+    },
+    {
+      "question": "¿Cuántos años dura el cierre frontal de la Yumbox?",
+      "answer": "Con un lavado a mano de la tapa exterior (evitando el calor extremo del secado del lavavajillas), la bisagra y el pestillo frontal duran entre 3 y 5 cursos escolares sin perder firmeza."
+    },
+    {
+      "question": "¿Qué bolsa térmica necesito para llevar la Yumbox al colegio?",
+      "answer": "Cualquier bolsa isotérmica escolar rectangular de al menos 23 x 18 cm de base permite guardarla en horizontal, lo que ayuda a que la comida quede siempre presentada en su sitio al abrirla."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

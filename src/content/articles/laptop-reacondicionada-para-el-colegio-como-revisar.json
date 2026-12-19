@@ -1,0 +1,159 @@
+{
+  "id": 237,
+  "slug": "laptop-reacondicionada-para-el-colegio-como-revisar",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Portátil Reacondicionado para el Colegio: Checklist de Compra",
+  "metaDescription": "Cómo evaluar ciclos de batería, garantía mínima, estado del teclado y año del procesador antes de ahorrar con un equipo reacondicionado.",
+  "primaryKeyword": "portatil reacondicionado colegio",
+  "secondaryKeywords": [
+    "portatil reacondicionado colegio espana",
+    "portatil reacondicionado colegio latinoamerica",
+    "guia portatil reacondicionado colegio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre portatil reacondicionado colegio en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Apple MacBook Air M2"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria y Bachillerato",
+    "budgetTier": "220 – 750 € / USD según gama",
+    "compatibility": "Amazon Renewed / ThinkPad / Latitude / MacBook",
+    "durability": "3 a 5 cursos adicionales si pasa el checklist"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-10",
+  "publishedAt": "2027-03-10",
+  "updatedAt": "2027-03-10",
+  "readTime": "5 min de lectura",
+  "wordCount": 1011,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Comprar un portátil reacondicionado para el colegio permite ahorrar entre un 30 % y un 50 % si verificas cinco puntos antes de que venza el plazo de devolución: salud de batería superior al 80 % (idealmente < 250 ciclos), procesador moderno (Intel Core 11.ª gen o superior / AMD Ryzen 5000+ / Apple M1 o M2), mínimo 8 GB de RAM y 256 GB SSD, teclado en español real (con Ñ) y al menos 12 meses de garantía.",
+  "sections": [
+    {
+      "id": "cuando-compensa-reacondicionado-vs-nuevo",
+      "heading": "Cuándo merece la pena un portátil reacondicionado frente a uno nuevo barato",
+      "level": 2,
+      "paragraphs": [
+        "Con un presupuesto de 300 a 400 euros o dólares, un portátil nuevo de gama de entrada suele montar chasis de plástico endeble, pantallas TN apagadas y procesadores Intel Celeron o N100 justos. Por ese mismo dinero, el mercado reacondicionado ofrece equipos corporativos (como Lenovo ThinkPad T14 o Dell Latitude) con bisagras metálicas, teclados resistentes a derrames y pantallas IPS Full HD que originalmente costaban más de 1.100 euros.",
+        "En la gama alta ocurre algo similar: un Apple MacBook Air M2 reacondicionado o certificado cuesta bastante menos que el modelo del año en curso y ofrece potencia y batería sobradas para todo Bachillerato y la universidad."
+      ],
+      "bullets": [
+        "Gama profesional Windows (ThinkPad / Latitude / EliteBook): imbatible entre 250 y 400 €.",
+        "Apple Silicon (MacBook Air M1 / M2): excelente longevidad entre 600 y 850 €.",
+        "Evita reacondicionados de Chromebooks muy antiguos: comprueba antes la fecha de fin de actualizaciones (AUE) de Google."
+      ]
+    },
+    {
+      "id": "checklist-tecnico-al-recibir-equipo",
+      "heading": "Checklist de 6 puntos que debes revisar el mismo día que llega a casa",
+      "level": 2,
+      "paragraphs": [
+        "Ya compres en Amazon Renewed o en un especialista certificado, dispones normalmente de 14 a 30 días de devolución gratuita. Dedica quince minutos nada más abrir la caja a pasar estas seis comprobaciones objetivas; si falla la batería o la pantalla tiene píxeles muertos, pide cambio de unidad sin dudarlo."
+      ],
+      "table": {
+        "caption": "Verificación técnica obligatoria al recibir un portátil reacondicionado",
+        "headers": [
+          "Componente",
+          "Cómo comprobarlo rápido",
+          "Criterio mínimo aceptable para el colegio"
+        ],
+        "rows": [
+          [
+            "Salud de batería",
+            "Mac: Ajustes/Informe del sistema; Win: `powercfg /batteryreport`",
+            "Capacidad real >= 80 % de la original (< 300 ciclos)"
+          ],
+          [
+            "Procesador y año",
+            "Propiedades del sistema / Acerca de este Mac",
+            "Intel Core 10.ª–11.ª gen+, Ryzen 5 4500U+, o Apple M1/M2"
+          ],
+          [
+            "Memoria y disco",
+            "Administrador de tareas / Almacenamiento",
+            "Mínimo 8 GB RAM (16 GB ideal) + 256 GB SSD NVMe"
+          ],
+          [
+            "Teclado físico",
+            "Probar todas las teclas en bloc de notas",
+            "Distribución ES/Latam con Ñ real (no pegatinas borrosas)"
+          ],
+          [
+            "Pantalla y bisagra",
+            "Abrir/cerrar tapa + fondo blanco/negro",
+            "Sin manchas blancas de presión, sin holgura en bisagras"
+          ],
+          [
+            "Puertos y webcam",
+            "Conectar USB-C cargador, HDMI, Wi-Fi y cámara",
+            "Carga firme sin bailar el conector; cámara y micro limpios"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "peligro-teclados-extranjeros-con-pegatinas",
+      "heading": "Cuidado con los teclados extranjeros reetiquetados con pegatinas",
+      "level": 2,
+      "paragraphs": [
+        "Muchos portátiles reacondicionados provienen de flotas empresariales de Estados Unidos, Reino Unido o Alemania. Algunos vendedores simplemente pegan adhesivos blancos con la «Ñ» y los acentos sobre teclas inglesas o alemanas. Con el uso diario en el colegio, esas pegatinas se despegan o pierden la tinta en tres meses, y además el teclado físico US/ANSI carece de la tecla `< >` junto al Shift izquierdo.",
+        "Lee la letra pequeña del anuncio antes de comprar: busca explícitamente «Teclado QWERTY Español» o «Teclado Español original», no «adaptado con stickers»."
+      ],
+      "callout": {
+        "label": "Regla de la batería escolar",
+        "text": "En el colegio el alumno rara vez tiene un enchufe junto al pupitre. Si el informe de batería marca por debajo del 75 % de salud original, el equipo no aguantará una jornada lectiva de 6 horas: devuélvelo o exige reemplazo."
+      }
+    },
+    {
+      "id": "windows-11-oficial-y-garantia",
+      "heading": "Compatibilidad con Windows 11 y garantía mínima de 12 meses",
+      "level": 2,
+      "paragraphs": [
+        "En portátiles Windows, asegúrate de que el procesador sea compatible oficialmente con Windows 11 (Intel Core de 8.ª generación en adelante o AMD Ryzen 3000/4000 en adelante), ya que Windows 10 finalizó su soporte estándar en octubre de 2025 y los colegios exigen sistemas actualizados por seguridad.",
+        "Asimismo, exige factura con al menos 1 año de garantía (en España la normativa fija mínimo 1 año por defecto en bienes de segunda mano/reacondicionados si así se pacta, o más según vendedor) que cubra placa base y pantalla, evitando vendedores particulares sin respaldo."
+      ],
+      "bullets": [
+        "En Amazon Renewed, revisa la etiqueta de estado: «Excelente» garantiza ausencia de marcas visibles a 30 cm y batería > 80 %.",
+        "No compres equipos con discos duros mecánicos (HDD) ni con solo 4 GB de RAM en Windows."
+      ]
+    },
+    {
+      "id": "como-prepararlo-antes-del-primer-dia",
+      "heading": "Puesta a punto rápida antes de llevarlo a clase",
+      "level": 2,
+      "paragraphs": [
+        "Una vez verificado que el hardware está sano, instala todas las actualizaciones pendientes de sistema operativo, configura la cuenta escolar del centro sin permisos de administrador para menores si es Primaria/ESO inicial, y mete el equipo en una funda antigolpes ajustada a sus pulgadas antes de estrenarlo en la mochila."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es seguro comprar en Amazon Renewed para un portátil escolar?",
+      "answer": "Sí, siempre que compres productos gestionados por Amazon Renewed que ofrecen garantía comercial de 1 año y devolución sencilla si la batería o el estado estético no cumplen lo prometido. Aun así, conviene ejecutar el test de batería nada más recibirlo."
+    },
+    {
+      "question": "¿Cuántos ciclos de carga son aceptables en un MacBook Air reacondicionado?",
+      "answer": "Apple diseña las baterías de sus MacBook para conservar el 80 % de capacidad hasta los 1.000 ciclos. Un equipo reacondicionado óptimo debería llegar con menos de 200–300 ciclos y una capacidad máxima superior al 85 %."
+    },
+    {
+      "question": "¿Qué grado estético conviene elegir: Excelente, Muy Bueno o Correcto?",
+      "answer": "Para un estudiante que lo va a meter en la mochila cada día, el grado «Muy Bueno» suele ofrecer el mejor equilibrio entre precio y estado: puede tener algún microarañazo invisible en la tapa exterior pero la pantalla y el teclado están impecables."
+    },
+    {
+      "question": "¿Merece la pena comprar un portátil reacondicionado de 4 GB de RAM?",
+      "answer": "No para Windows ni macOS. Con 4 GB de RAM el sistema se vuelve lento en cuanto se abren Google Classroom, Meet y cinco pestañas de Chrome. El mínimo recomendable hoy es 8 GB de RAM (y 16 GB si va a durar hasta Bachillerato)."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

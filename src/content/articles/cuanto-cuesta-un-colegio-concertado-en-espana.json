@@ -1,0 +1,159 @@
+{
+  "id": 122,
+  "slug": "cuanto-cuesta-un-colegio-concertado-en-espana",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Cuánto Cuesta un Colegio Concertado en España: Cuotas y Extras",
+  "metaDescription": "Desglose real del gasto mensual en un colegio concertado en España: aportaciones voluntarias, comedor, horario ampliado, uniforme y actividades.",
+  "primaryKeyword": "cuanto cuesta un colegio concertado en espana",
+  "secondaryKeywords": [
+    "cuanto cuesta un colegio concertado en espana espana",
+    "cuanto cuesta un colegio concertado en espana latinoamerica",
+    "guia cuanto cuesta colegio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre cuanto cuesta un colegio concertado en espana en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Colegio Retamar",
+    "Finocam Agenda"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria, ESO y Bachillerato (según concierto)",
+    "budgetTier": "180 a 450 €/mes de media real (10 meses al año)",
+    "compatibility": "Comparativa por comunidades autónomas en España",
+    "durability": "Planificación financiera de 12 a 15 años escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-15",
+  "publishedAt": "2027-01-15",
+  "updatedAt": "2027-01-15",
+  "readTime": "6 min de lectura",
+  "wordCount": 1188,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Aunque la enseñanza obligatoria en un colegio concertado es formalmente gratuita al estar financiada por las comunidades autónomas, el gasto real promedio por hijo en España oscila entre 180 y 450 euros mensuales durante 10 meses. Este monto se compone de aportaciones voluntarias a fundaciones (40–180 €), comedor escolar (110–160 €), actividades complementarias y horario ampliado, además de uniforme y material al inicio de curso.",
+  "sections": [
+    {
+      "id": "por-que-un-colegio-concertado-tiene-cuotas",
+      "heading": "Por qué se paga en un colegio concertado si la enseñanza es gratuita",
+      "level": 2,
+      "paragraphs": [
+        "En España, los centros concertados reciben fondos públicos para cubrir el sueldo del profesorado y los gastos básicos de funcionamiento en las etapas concertadas (habitualmente segundo ciclo de Infantil, Primaria y ESO; el Bachillerato suele ser privado en muchas comunidades). Sin embargo, las asociaciones y fundaciones titulares de estos centros —como ocurre en colegios religiosos o laicos de Madrid, Cataluña o País Vasco, incluido el modelo de centros como el Colegio Retamar en Pozuelo o cooperativas de enseñanza— cobran cuotas por servicios no cubiertos por el concierto.",
+        "Legalmente, las aportaciones a la fundación del colegio o al proyecto educativo deben tener carácter voluntario, aunque en la práctica más del 85 % de las familias las abona para sostener refuerzos de idiomas, gabinetes psicopedagógicos, plataformas digitales o instalaciones deportivas."
+      ],
+      "table": {
+        "caption": "Desglose mensual estimado por alumno en un colegio concertado en España (10 cuotas)",
+        "headers": [
+          "Concepto de gasto",
+          "Media nacional",
+          "Madrid / Cataluña (zonas urbanas)",
+          "Carácter del pago"
+        ],
+        "rows": [
+          [
+            "Cuota o aportación voluntaria fundación",
+            "45–90 €/mes",
+            "100–190 €/mes",
+            "Voluntario (no puede condicionar plaza)"
+          ],
+          [
+            "Comedor escolar (20 días/mes)",
+            "115–140 €/mes",
+            "135–165 €/mes",
+            "Opcional si come en casa"
+          ],
+          [
+            "Horario ampliado / desayunos / tardes",
+            "35–60 €/mes",
+            "50–85 €/mes",
+            "Opcional según conciliación"
+          ],
+          [
+            "Actividades complementarias y excursiones",
+            "20–40 €/mes",
+            "30–60 €/mes",
+            "Opcional (salvo salidas curriculares)"
+          ],
+          [
+            "Ruta escolar (si se contrata)",
+            "95–130 €/mes",
+            "120–160 €/mes",
+            "Opcional según distancia"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "diferencias-por-comunidad-autonoma",
+      "heading": "Grandes diferencias entre comunidades autónomas",
+      "level": 2,
+      "paragraphs": [
+        "El presupuesto familiar cambia radicalmente según el código postal. Según estudios recurrentes de asociaciones de consumidores (OCU) y sindicatos educativos, Cataluña y la Comunidad de Madrid concentran las cuotas más altas de España, donde la suma de aportación base, comedor y extraescolares supera con facilidad los 350 euros mensuales por niño.",
+        "En cambio, en comunidades como Andalucía, Castilla y León, Galicia o Comunidad Valenciana, las aportaciones voluntarias suelen situarse entre 30 y 75 euros al mes, y muchas familias prescinden del comedor o reciben ayudas autonómicas para libros de texto (como los programas de gratuidad Xarxa Llibres o Accede). En el País Vasco y Navarra, las ikastolas y centros concertados presentan tarifas intermedias pero con fuerte implantación de servicio de comedor y transporte."
+      ],
+      "bullets": [
+        "Madrid y Barcelona: mayor peso de cuotas por bilingüismo ampliado, auxiliar de conversación nativo y proyectos tecnológicos.",
+        "Comunidades con banco de libros gratuito (Valencia, Madrid, Castilla-La Mancha): ahorro de 180 a 300 € cada septiembre en Primaria y ESO.",
+        "Bachillerato en centro concertado: si la etapa no tiene concierto en esa región, la mensualidad pasa a tarifa privada pura (entre 350 y 650 €/mes)."
+      ]
+    },
+    {
+      "id": "gastos-de-septiembre-y-costes-ocultos",
+      "heading": "Los gastos de septiembre y los extras que desajustan el presupuesto",
+      "level": 2,
+      "paragraphs": [
+        "Más allá de la mensualidad fija, septiembre y octubre concentran pagos anuales que conviene prorratear en el presupuesto familiar. El uniforme completo (dos polos, pantalón o falda, jersey, chándal deportivo y calzado específico) supone entre 180 y 280 euros el primer año, reduciéndose a unos 90 euros anuales de reposición por talla.",
+        "A esto se suman las licencias digitales o dispositivos BYOD (iPad o Chromebook a partir de 5.º de Primaria o 1.º de ESO), el seguro escolar o de accidentes, las cuotas del AMPA (20–40 € al año) y material básico de organización como agendas escolares tipo Finocam Agenda o mochilas ergonómicas. Si se prorratean todos estos conceptos entre 12 meses, añaden unos 45 a 75 euros extra cada mes."
+      ],
+      "callout": {
+        "label": "Cómo calcular el coste real anual",
+        "text": "Multiplica la cuota mensual prometida en la jornada de puertas abiertas por 10, suma 1.350 € de comedor anual si trabajas fuera de casa, añade 250 € de uniforme/libros y divide el total entre 12. Así sabrás el impacto real en tu nómina mensual."
+      }
+    },
+    {
+      "id": "desgravaciones-fiscales-y-ayudas-disponibles",
+      "heading": "Deducciones autonómicas en el IRPF y becas de comedor",
+      "level": 2,
+      "paragraphs": [
+        "Un aspecto que muchas familias pasan por alto es la fiscalidad. Algunas comunidades autónomas permiten deducir gastos educativos en la declaración de la Renta (IRPF). En la Comunidad de Madrid, por ejemplo, existe una deducción del 15 % por gastos de escolaridad (en etapas no gratuitas o privadas), del 10 % por enseñanza de idiomas y del 5 % por vestuario de uso exclusivo escolar, con límites por hijo.",
+        "Comunidades como Asturias, Aragón, Baleares, Canarias, Extremadura o Murcia también contemplan deducciones por compra de libros de texto, material escolar o guardería/Infantil (0–3 años). Además, conviene comprobar si la cuota a la fundación del colegio se emite como donativo deducible en el IRPF (algo sobre lo que Hacienda ha puesto especial vigilancia para distinguir donaciones puras de contraprestaciones por servicios)."
+      ]
+    },
+    {
+      "id": "concertado-vs-publico-vs-privado",
+      "heading": "Comparativa de presupuesto: público, concertado y privado",
+      "level": 2,
+      "paragraphs": [
+        "Frente a un colegio público —donde el gasto anual con comedor y material ronda los 1.100 a 1.500 euros al año—, un concertado promedio eleva la factura hasta los 2.400–4.200 euros anuales por hijo. Sigue siendo notablemente más económico que un colegio privado internacional o británico, cuyas colegiaciones parten de 6.500 euros y superan con frecuencia los 12.000 euros anuales.",
+        "La clave antes de matricular es pedir por escrito la hoja informativa de precios aprobada para el curso siguiente, verificando qué servicios son estrictamente voluntarios y cuál es el coste de la etapa de Bachillerato si se desea que el estudiante permanezca en el mismo centro hasta los 18 años."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Es obligatorio pagar la aportación voluntaria de un colegio concertado?",
+      "answer": "Legalmente es voluntaria y ningún colegio concertado puede expulsar a un alumno, negarle notas o discriminarlo por no abonarla. No obstante, en la práctica la mayoría de las familias la paga porque financia actividades complementarias, desdobles de idiomas o mejoras de aula que no cubre el concierto público."
+    },
+    {
+      "question": "¿Cuánto cuesta el comedor escolar en un colegio concertado?",
+      "answer": "El precio habitual oscila entre 115 y 165 euros al mes (alrededor de 6 a 8 euros por día lectivo), dependiendo de si el centro cuenta con cocina propia o servicio de catering y de la comunidad autónoma. En etapas obligatorias existen becas de comedor para rentas bajas."
+    },
+    {
+      "question": "¿Los colegios concertados cobran matrícula o reserva de plaza?",
+      "answer": "Está prohibido cobrar derechos de matrícula o reserva de plaza en las etapas sostenidas con fondos públicos (Infantil 3–6 años, Primaria y ESO). Si un centro solicita un pago inicial por ese concepto en etapa concertada, vulnera la normativa de conciertos educativos."
+    },
+    {
+      "question": "¿Se puede deducir la cuota del colegio concertado en la Renta?",
+      "answer": "Solo en casos muy concretos previstos por cada comunidad autónoma (como enseñanza de idiomas extraescolar o vestuario escolar obligatorio) o si corresponde a etapas no concertadas. Las cuotas que encubren servicios obligatorios no pueden declararse como donativos deducibles ante la Agencia Tributaria."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

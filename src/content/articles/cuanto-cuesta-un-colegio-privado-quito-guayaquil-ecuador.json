@@ -1,0 +1,147 @@
+{
+  "id": 272,
+  "slug": "cuanto-cuesta-un-colegio-privado-quito-guayaquil-ecuador",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "pensiones-colegios-y-presupuesto-escolar",
+  "title": "Cuánto Cuesta un Colegio Privado en Quito y Guayaquil (Ecuador)",
+  "metaDescription": "Pensiones, matrículas y deducción de gastos personales educativos en el SRI para colegios bilingües de Cumbayá, Quito y Samborondón.",
+  "primaryKeyword": "cuanto cuesta un colegio privado quito guayaquil",
+  "secondaryKeywords": [
+    "cuanto cuesta un colegio privado quito guayaquil espana",
+    "cuanto cuesta un colegio privado quito guayaquil latinoamerica",
+    "guia cuanto cuesta colegio padres"
+  ],
+  "searchIntentSummary": "Familias en Ecuador (y familias expatriadas que se mudan a Quito, Cumbayá, Guayaquil o Samborondón) buscan rangos reales de matrícula, pensión mensual (10 meses), costos extra de transporte/IB y deducción en el SRI.",
+  "amazonBrandsModels": [
+    "Colegio Americano de Quito"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Inicial, EGB y Bachillerato (Régimen Sierra y Costa)",
+    "budgetTier": "Presupuesto familiar anual",
+    "compatibility": "Ecuador (Quito, Cumbayá, Guayaquil, Samborondón)",
+    "durability": "Planificación financiera plurianual"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-03-27",
+  "publishedAt": "2027-03-27",
+  "updatedAt": "2027-03-27",
+  "readTime": "5 min de lectura",
+  "wordCount": 937,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En Quito (incluyendo Cumbayá y Los Chillos) y Guayaquil (incluido Samborondón), un colegio privado de gama media cuesta entre 250 y 500 USD de pensión mensual (en 10 cuotas al año), mientras que los colegios bilingües internacionales con Bachillerato Internacional (IB) o currículo estadounidense oscilan entre 650 y 1.350 USD mensuales, más matrícula anual y posibles cuotas de ingreso en los de mayor demanda.",
+  "sections": [
+    {
+      "id": "rangos-pensiones-quito-cumbaya-guayaquil-samborondon",
+      "heading": "Rangos reales de pensión mensual según segmento de colegio en Ecuador",
+      "level": 2,
+      "paragraphs": [
+        "En Ecuador, las pensiones educativas de colegios particulares están reguladas en sus topes de incremento por el Ministerio de Educación y se cobran habitualmente en diez mensualidades por año lectivo (septiembre a junio en régimen Sierra/Quito, y mayo a febrero o abril a enero según calendario en régimen Costa/Guayaquil).",
+        "La diferencia de precio entre un colegio particular tradicional y un colegio bilingüe internacional de primer nivel es muy amplia, y responde principalmente al porcentaje de profesorado nativo o certificado, certificaciones como el Programa del Diploma IB, infraestructura deportiva y tamaño de las aulas."
+      ],
+      "table": {
+        "caption": "Presupuesto orientativo de colegios privados en Quito y Guayaquil (en USD)",
+        "headers": [
+          "Segmento Escolar",
+          "Pensión Mensual (10 meses)",
+          "Matrícula Anual",
+          "Perfil Típico"
+        ],
+        "rows": [
+          [
+            "Particular tradicional / laico o religioso",
+            "150 – 300 USD",
+            "100 – 200 USD",
+            "Norte/Centro/Sur de Quito y Guayaquil"
+          ],
+          [
+            "Bilingüe de gama media",
+            "320 – 600 USD",
+            "200 – 400 USD",
+            "Valles de Quito, Urdesa, Ceibos, Vía a la Costa"
+          ],
+          [
+            "Internacional / IB / Americano-Británico",
+            "650 – 1.350 USD",
+            "400 – 900 USD",
+            "Cumbayá, Tumbaco, Samborondón (ej. Americano, Menor, Torremar, Javier)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gastos-adicionales-matricula-bonos-transporte",
+      "heading": "Los gastos ocultos fuera de la pensión: matrícula, transporte, lunch y libros",
+      "level": 2,
+      "paragraphs": [
+        "Al calcular el presupuesto familiar anual, fijarse únicamente en la pensión mensual lleva a sorpresas en agosto o abril. La matrícula anual equivale por normativa hasta un 75 % del valor de la pensión mensual en la mayoría de casos, aunque algunos colegios internacionales cobran además derechos de inscripción o bonos de desarrollo para familias nuevas.",
+        "A ello se suman servicios opcionales pero casi imprescindibles en zonas residenciales como Cumbayá o Samborondón, donde las distancias obligan a contratar recorrido puerta a puerta."
+      ],
+      "bullets": [
+        "Transporte escolar (recorrido): entre 85 y 160 USD mensuales según distancia.",
+        "Servicio de comedor o lunch escolar: entre 70 y 130 USD al mes.",
+        "Uniformes, libros importados de editoriales bilingües y plataformas digitales: 350 a 700 USD al inicio del año.",
+        "Derechos de exámenes internacionales (IB, Cambridge, AP) en los últimos años de bachillerato."
+      ]
+    },
+    {
+      "id": "regimen-sierra-vs-regimen-costa-calendario",
+      "heading": "Diferencias prácticas entre Quito (Sierra) y Guayaquil (Costa)",
+      "level": 2,
+      "paragraphs": [
+        "Si te trasladas entre ciudades o llegas desde el extranjero, ten presente que Quito y la Sierra operan con calendario de septiembre a junio, similar al europeo y estadounidense, lo que facilita las convalidaciones directas con colegios de España o EE. UU.",
+        "Guayaquil y la Costa siguen el calendario de mayo a febrero/marzo, con vacaciones largas entre febrero y abril. En ambos regímenes, los colegios con acreditación internacional suelen abrir procesos de admisión con entre seis y diez meses de antelación."
+      ],
+      "callout": {
+        "label": "Tip de admisión anticipada",
+        "text": "En colegios de alta demanda en Cumbayá y Samborondón conviene iniciar la solicitud de cupo al menos un año antes, especialmente para grados de ingreso temprano o Bachillerato Internacional."
+      }
+    },
+    {
+      "id": "deduccion-gastos-personales-sri-educacion",
+      "heading": "Cómo aprovechar la deducción de gastos educativos en el SRI",
+      "level": 2,
+      "paragraphs": [
+        "En Ecuador, las familias contribuyentes del Impuesto a la Renta pueden incluir las pensiones, matrículas, uniformes, útiles escolares, libros y transporte escolar dentro del rubro de gastos personales de educación para obtener la rebaja tributaria correspondiente en el SRI.",
+        "Para que las facturas sean válidas en la proyección y anexo de gastos personales, solicita siempre que el colegio emita la factura electrónica a nombre y cédula/RUC del padre o madre que declara, y conserva los comprobantes de libros y tecnología educativa vinculados."
+      ]
+    },
+    {
+      "id": "consejos-optimizar-presupuesto-escolar-ecuador",
+      "heading": "Cómo equilibrar el presupuesto sin sacrificar calidad académica",
+      "level": 2,
+      "paragraphs": [
+        "Para familias con dos o más hijos, la diferencia entre pagar 500 USD y 1.000 USD por alumno se traduce en más de 10.000 USD al año. Pregunta siempre en secretaría si el colegio ofrece descuentos por segundo o tercer hermano (habituales entre el 5 % y el 15 % en la pensión) y descuentos por pronto pago anual.",
+        "Asimismo, compara si el inglés intensivo o la preparación de certificaciones Cambridge puede complementarse desde casa con libros de referencia y material de estudio bien elegido cuando se opta por un colegio particular de gama media."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas pensiones al año se pagan en un colegio privado en Ecuador?",
+      "answer": "En el sistema educativo ecuatoriano las pensiones de colegios particulares se cobran en 10 cuotas mensuales por año lectivo, más una matrícula anual al inicio del curso. No se cobran pensiones durante los dos meses de vacaciones."
+    },
+    {
+      "question": "¿Cuánto cuesta en promedio un colegio bilingüe bueno en Quito o Guayaquil?",
+      "answer": "Un colegio bilingüe de gama media-alta en sectores como Quito norte, Los Chillos o Vía a la Costa suele costar entre 350 y 600 USD al mes. Los colegios internacionales de élite en Cumbayá o Samborondón oscilan entre 750 y 1.350 USD mensuales."
+    },
+    {
+      "question": "¿Qué gastos escolares se pueden deducir en el SRI?",
+      "answer": "Se pueden incluir en el cálculo de rebaja por gastos personales las facturas de matrícula, pensión escolar, útiles, textos, uniformes y transporte escolar autorizados, siempre emitidos a nombre del contribuyente o sus cargas familiares."
+    },
+    {
+      "question": "¿Los colegios privados en Ecuador cobran cuota de ingreso?",
+      "answer": "Los colegios particulares tradicionales no suelen cobrar cuota de ingreso alta, pero varios colegios internacionales y de alta demanda en Cumbayá y Samborondón sí solicitan un pago único de admisión o bono familiar al ingresar por primera vez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-libros-preparacion-cambridge-b1-b2-colegios",
+    "english-grammar-in-use-raymond-murphy-analisis",
+    "mejores-diccionarios-bilingues-ingles-espanol-colegio",
+    "mejores-agendas-escolares-planificadores-estudiantes"
+  ]
+}

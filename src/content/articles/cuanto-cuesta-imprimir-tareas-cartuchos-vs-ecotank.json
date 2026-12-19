@@ -1,0 +1,156 @@
+{
+  "id": 37,
+  "slug": "cuanto-cuesta-imprimir-tareas-cartuchos-vs-ecotank",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "impresoras-etiquetadoras-y-accesorios-estudio",
+  "title": "Cuánto Cuesta Imprimir Tareas Escolares: Cartuchos vs Tanque Continuo",
+  "metaDescription": "Cálculo real del costo por página a color y blanco y negro durante un curso escolar completo y en cuántos meses se amortiza una EcoTank.",
+  "primaryKeyword": "costo imprimir tareas cartuchos vs ecotank",
+  "secondaryKeywords": [
+    "costo imprimir tareas cartuchos vs ecotank espana",
+    "costo imprimir tareas cartuchos vs ecotank latinoamerica",
+    "guia costo imprimir tareas padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre costo imprimir tareas cartuchos vs ecotank en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Epson EcoTank ET-2850"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Familias con hijos en Primaria, Secundaria o Bachillerato",
+    "budgetTier": "Ahorro de 180 € – 320 € cada curso frente a cartuchos",
+    "compatibility": "Epson EcoTank, Canon MegaTank y HP Smart Tank",
+    "durability": "Amortización habitual entre 5 y 9 meses de curso escolar"
+  },
+  "seoStatus": "indexed",
+  "releaseAt": "2026-12-19",
+  "publishedAt": "2026-12-19",
+  "updatedAt": "2026-12-19",
+  "readTime": "5 min de lectura",
+  "wordCount": 1050,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Imprimir tareas escolares con cartuchos tradicionales cuesta entre 0,12 € y 0,25 € (o USD) por página a color, mientras que una impresora de tanque continuo como la Epson EcoTank ET-2850 reduce el gasto a menos de 0,01 € por hoja. Con un volumen escolar medio de 120 páginas mensuales, la diferencia inicial de precio se amortiza en unos 6 a 8 meses.",
+  "sections": [
+    {
+      "id": "trampa-economica-impresoras-cartuchos-baratas",
+      "heading": "Por qué las impresoras de 60 euros con cartuchos salen carísimas en un solo trimestre",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias compran en septiembre una impresora multifunción de 55 a 75 € (o USD) pensando que ahorrarán dinero frente a un modelo de tanque continuo de 220 €. El problema aparece en noviembre: los cartuchos de cortesía incluidos en la caja apenas rinden entre 60 y 100 páginas reales, y el primer juego de recambio original cuesta entre 45 € y 65 €.",
+        "Además, en la mayoría de impresoras de cartuchos tricolores (un solo cartucho para cian, magenta y amarillo), si el estudiante imprime un trabajo de Ciencias Naturales con mucho azul y se agota el cian, el equipo bloquea el cartucho entero aunque quede tinta amarilla y magenta."
+      ],
+      "bullets": [
+        "Un cartucho estándar negro suele contener entre 3 ml y 5 ml de tinta (150–180 páginas reales al 5 % de cobertura).",
+        "Las láminas, mapas y presentaciones escolares superan el 20 % de cobertura de color, agotando el cartucho tricolor en menos de 60 hojas.",
+        "Las suscripciones de tinta por páginas suelen cobrar penalizaciones si en época de exámenes se supera el cupo mensual."
+      ]
+    },
+    {
+      "id": "calculo-real-costo-curso-escolar",
+      "heading": "Desglose real del gasto anual: 1.200 páginas escolares con cartuchos frente a EcoTank",
+      "level": 2,
+      "paragraphs": [
+        "Un hogar con dos hijos en Primaria y Secundaria imprime de media unas 100 a 130 hojas al mes durante los diez meses lectivos: fichas de inglés, trabajos con fotografías, guías de estudio, autorizaciones y resúmenes. La tabla siguiente compara el desembolso acumulado real sumando equipo y consumibles originales en los primeros 24 meses."
+      ],
+      "table": {
+        "caption": "Comparativa de gasto total acumulado a 2 años (2.400 páginas mixtas negro y color)",
+        "headers": [
+          "Concepto de gasto",
+          "Impresora de cartuchos (gama económica)",
+          "Tanque continuo (Ej. Epson EcoTank ET-2850)"
+        ],
+        "rows": [
+          [
+            "Precio de compra inicial",
+            "65 € / USD",
+            "235 € / USD"
+          ],
+          [
+            "Tinta incluida en la caja",
+            "~100 páginas",
+            "Hasta 4.500 páginas B/N y 7.500 color"
+          ],
+          [
+            "Recambios necesarios en 2 años",
+            "11–14 juegos de cartuchos (~480 € / USD)",
+            "0 € (la tinta de fábrica dura más de 2 años)"
+          ],
+          [
+            "Costo medio por página a color",
+            "0,18 € – 0,24 €",
+            "0,004 € – 0,008 €"
+          ],
+          [
+            "Gasto total acumulado en 2 años",
+            "~545 € / USD",
+            "~235 € / USD"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "en-cuantos-meses-se-amortiza-ecotank",
+      "heading": "En cuántos meses se amortiza la inversión según el número de hijos",
+      "level": 2,
+      "paragraphs": [
+        "La diferencia de precio inicial entre una impresora doméstica de cartuchos y una de depósitos recargables (Epson EcoTank, Canon PIXMA MegaTank o HP Smart Tank) ronda los 150 € a 170 €. Dividiendo ese sobrecoste entre el ahorro de unos 0,16 € por página, el punto de equilibrio se alcanza exactamente al imprimir unas 1.000 páginas.",
+        "En familias con un solo hijo en los últimos cursos de Primaria o en ESO, ese volumen se alcanza en unos 8 a 10 meses (es decir, antes de terminar el primer curso escolar). Con dos o más hijos en casa, o en Bachillerato con apuntes extensos, el equipo queda amortizado en apenas 5 meses."
+      ],
+      "callout": {
+        "label": "Factor clave: doble cara automática",
+        "text": "Al comparar modelos de tanque continuo, prioriza uno con impresión dúplex automática (como la Epson EcoTank ET-2850 frente a la ET-2810). Reduce el consumo de folios a la mitad en trabajos largos y evita que los niños giren el papel al revés."
+      }
+    },
+    {
+      "id": "mitos-sobre-botellas-tinta-y-cartuchos-compatibles",
+      "heading": "Botellas de tinta original frente a cartuchos compatibles baratos",
+      "level": 2,
+      "paragraphs": [
+        "Muchos padres intentan abaratar la impresora de cartuchos comprando recambios compatibles genéricos en internet. Aunque el precio baja, este atajo suele traer dos problemas frecuentes en mitad de una semana de entregas escolares: actualizaciones de firmware que bloquean el chip del cartucho y tintas de densidad irregular que atascan los cabezales.",
+        "En cambio, un juego completo de cuatro botellas originales para sistemas de tanque continuo cuesta entre 35 € y 45 € en total y rinde varios miles de hojas. Al ser tan económicas de origen, no tiene ningún sentido arriesgar la garantía del equipo usando botellas de marca blanca."
+      ],
+      "bullets": [
+        "Las botellas originales incluyen boquilla antiderrame con llave física para no equivocar el color.",
+        "La tinta negra pigmentada (presente en modelos superiores) resiste el agua y los subrayadores fluorescentes sin emborronarse.",
+        "No dependen de chips de caducidad agresivos que desperdicien tinta útil."
+      ]
+    },
+    {
+      "id": "cuando-conviene-laser-monocromo-en-lugar-de-tinta",
+      "heading": "Cuándo conviene mejor una impresora láser en blanco y negro",
+      "level": 2,
+      "paragraphs": [
+        "Si tu hijo ya está en 2º de Bachillerato o en la universidad y únicamente imprime apuntes de texto, exámenes antiguos de Selectividad o ensayos sin gráficos en color, una impresora láser monocromo (como las Brother HL-L2350DW o equivalentes) puede ser incluso más práctica. El tóner no se seca nunca aunque pase todo el verano apagada.",
+        "Sin embargo, para Infantil, Primaria y toda la Secundaria, donde abundan portadas ilustradas, cartulinas finas, mapas geográficos y proyectos bilingües, el tanque continuo a color sigue siendo la opción más equilibrada y económica por página."
+      ],
+      "bullets": [
+        "Elige tanque continuo si imprimes más de 50 páginas al mes con color habitual.",
+        "Elige láser monocromo si imprimes solo texto esporádicamente y quieres olvidarte del mantenimiento de inyectores."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántas páginas reales imprime un juego de botellas EcoTank en tareas escolares?",
+      "answer": "Aunque la ficha técnica anuncia hasta 4.500 páginas en negro y 7.500 en color al 5 % de cobertura, en uso escolar real (con fotos, gráficos y portadas) un juego completo rinde fácilmente entre 2.500 y 3.500 hojas antes de tener que rellenar."
+    },
+    {
+      "question": "¿Qué ocurre si paso varias semanas sin imprimir con una impresora de tanque continuo?",
+      "answer": "Como toda impresora de inyección de tinta, si permanece parada más de un mes en ambientes cálidos, los inyectores pueden resecarse. Basta con imprimir una hoja de prueba a color cada dos semanas para mantener el cabezal en perfecto estado."
+    },
+    {
+      "question": "¿Aceptan papel grueso o cartulina para manualidades del colegio?",
+      "answer": "La mayoría de modelos EcoTank y MegaTank de alimentación trasera aceptan papel fotográfico y cartulina ligera de hasta 200–300 g/m² sin atascarse, algo muy útil para láminas y portadas escolares."
+    }
+  ],
+  "relatedSlugs": [
+    "epson-ecotank-impresora-tareas-escolares-analisis",
+    "brother-p-touch-pt-h110-etiquetadora-utiles-y-uniformes",
+    "mejores-auriculares-infantiles-limitador-85-db-clases",
+    "mejores-impresoras-tanque-tinta-para-estudiantes-casa"
+  ]
+}

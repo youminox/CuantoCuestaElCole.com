@@ -1,0 +1,160 @@
+{
+  "id": 124,
+  "slug": "cuanto-almacenamiento-necesita-ipad-tablet-escolar-64-vs-128",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "tablets-ipads-y-lectores-educativos",
+  "title": "64 GB vs 128 GB en un iPad o Tablet Escolar: Cuánto Necesitas",
+  "metaDescription": "Cálculo real del espacio ocupado por iPadOS, libros interactivos, presentaciones y videos escolares durante 4 años de uso.",
+  "primaryKeyword": "64 gb vs 128 gb ipad escolar",
+  "secondaryKeywords": [
+    "64 gb vs 128 gb ipad escolar espana",
+    "64 gb vs 128 gb ipad escolar latinoamerica",
+    "guia ipad escolar padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre 64 gb vs 128 gb ipad escolar en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Apple iPad 10ª Generación"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria alta (5.º–6.º), Secundaria y Bachillerato",
+    "budgetTier": "Diferencia de 80 a 120 € entre modelos base y 128/256 GB",
+    "compatibility": "iPadOS, Android (Samsung Galaxy Tab) y apps escolares",
+    "durability": "Capacidad calculada para 4 a 5 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-16",
+  "publishedAt": "2027-01-16",
+  "updatedAt": "2027-01-16",
+  "readTime": "6 min de lectura",
+  "wordCount": 1143,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para un estudiante de Secundaria o Bachillerato que utilizará la tablet durante 4 o 5 cursos, 128 GB es el estándar mínimo recomendable y 64 GB se queda corto a partir del segundo año. El sistema operativo (iPadOS o Android) junto con sus cachés consume entre 18 y 24 GB desde el primer día, dejando apenas 40 GB reales para libros digitales offline, apuntes en PDF, apps de edición de vídeo y actualizaciones.",
+  "sections": [
+    {
+      "id": "espacio-real-disponible-en-64-gb",
+      "heading": "Cuánto espacio libre queda realmente en una tablet de 64 GB",
+      "level": 2,
+      "paragraphs": [
+        "Cuando compras un Apple iPad 10ª Generación de 64 GB o una tablet Android equivalente, el almacenamiento disponible nunca es de 64 GB. Entre la conversión de unidades binarias y el espacio reservado para el sistema operativo, la partición utilizable arranca alrededor de los 59,6 GB.",
+        "Solo iPadOS (más los datos del sistema y las actualizaciones descargadas en segundo plano) ocupa entre 17 y 23 GB según la versión instalada. En el momento en que el colegio instala su perfil de gestión (MDM) con el paquete básico de Google Workspace o Microsoft 365, el almacenamiento libre real baja a unos 35–38 GB antes de que el alumno haya descargado un solo libro."
+      ],
+      "table": {
+        "caption": "Desglose realista de ocupación de almacenamiento escolar tras 2 cursos de uso",
+        "headers": [
+          "Categoría de datos",
+          "Uso ligero (Primaria)",
+          "Uso intensivo (Secundaria / Bachillerato)",
+          "Notas de consumo"
+        ],
+        "rows": [
+          [
+            "Sistema operativo + datos del sistema",
+            "18–21 GB",
+            "20–25 GB",
+            "Crece con cada actualización anual"
+          ],
+          [
+            "Apps escolares (Classroom, Drive, Office, Kahoot)",
+            "5–7 GB",
+            "8–12 GB",
+            "Incluye caché de archivos abiertos"
+          ],
+          [
+            "Libros digitales y cuadernos offline",
+            "4–8 GB",
+            "10–18 GB",
+            "Cada libro interactivo pesa 300–900 MB"
+          ],
+          [
+            "Apuntes GoodNotes / Notability + PDFs",
+            "1–3 GB",
+            "6–12 GB",
+            "Anotaciones con imágenes incrustadas"
+          ],
+          [
+            "Proyectos multimedia (iMovie, Canva, fotos)",
+            "3–5 GB",
+            "12–25 GB",
+            "Principal causa de disco lleno"
+          ],
+          [
+            "Total ocupado estimado",
+            "31–44 GB",
+            "56–92 GB",
+            "Requiere margen de 10 GB para actualizar"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-basta-64-gb-y-cuando-es-un-error",
+      "heading": "Cuándo basta con 64 GB y cuándo te dará problemas constantes",
+      "level": 2,
+      "paragraphs": [
+        "No todas las familias necesitan gastar más dinero en el salto de capacidad, pero conviene ser realistas con la etapa escolar. Un modelo de 64 GB funciona sin agobios si el estudiante está en 3.º o 4.º de Primaria, trabaja casi siempre conectado al Wi-Fi del colegio con documentos en Google Drive y no guarda vídeos ni juegos pesados en el dispositivo.",
+        "Por el contrario, a partir de 6.º de Primaria o 1.º de ESO los colegios suelen pedir trabajos en vídeo (exposiciones grabadas, proyectos en iMovie o CapCut), descarga de libros completos de editoriales para usar sin conexión y aplicaciones de dibujo o diseño 3D. En ese escenario, una tablet de 64 GB obliga a borrar archivos cada trimestre simplemente para poder instalar la actualización anual de iPadOS."
+      ],
+      "bullets": [
+        "Elige 64 GB solo si: el presupuesto es muy ajustado, el colegio usa casi todo en la nube y el niño no instalará juegos ni grabará vídeos largos.",
+        "Elige 128 GB (o 256 GB en iPad 10ª Gen) si: quieres que la tablet dure 4–5 cursos sin mantenimiento constante, usan GoodNotes con muchos PDFs o cursa Secundaria/Bachillerato.",
+        "Alternativa Android: modelos como la Samsung Galaxy Tab S9 FE parten directamente de 128 GB e incluyen ranura microSD para ampliar archivos multimedia."
+      ]
+    },
+    {
+      "id": "el-truco-de-la-nube-icloud-y-google-drive",
+      "heading": "¿Se puede compensar 64 GB pagando almacenamiento en la nube?",
+      "level": 2,
+      "paragraphs": [
+        "Pagar iCloud+ (0,99 €/mes por 50 GB) o aprovechar la cuenta ilimitada o amplia de Google Drive del colegio ayuda a descargar fotos y trabajos antiguos, pero no resuelve el problema principal: las aplicaciones instaladas, los libros descargados dentro de apps editoriales (como BlinkLearning o Snappet) y el sistema operativo siempre ocupan memoria física interna.",
+        "Además, en muchos centros escolares la red Wi-Fi se satura cuando 30 alumnos intentan descargar un PDF de 80 MB a la vez. Tener los materiales cacheados localmente en 128 GB evita bloqueos en mitad de clase."
+      ],
+      "callout": {
+        "label": "Margen mínimo obligatorio para actualizaciones",
+        "text": "iPadOS necesita entre 8 y 12 GB libres libres temporales para descargar y descomprimir una actualización grande del sistema. Si un iPad de 64 GB tiene 55 GB ocupados, quedará bloqueado sin poder actualizar salvo que borres aplicaciones temporalmente."
+      }
+    },
+    {
+      "id": "comparativa-ipad-vs-tablets-android-128-gb",
+      "heading": "La brecha de precios: el salto de 64 GB a 128/256 GB según marca",
+      "level": 2,
+      "paragraphs": [
+        "En el catálogo de Apple existe una particularidad presupuestaria importante: modelos como el iPad de 10ª generación saltan directamente de 64 GB a 256 GB, encareciendo la compra en unos 150–170 euros, mientras que el iPad Air M2 ya parte de 128 GB como base. Por eso muchas familias dudan frente al modelo de entrada.",
+        "En tablets Android escolares de gama media (Samsung Galaxy Tab S9 FE, Lenovo Tab P12 o Xiaomi Pad 6), los 128 GB vienen de serie en el precio base y suelen permitir tarjeta microSD para guardar películas, fotos o archivos de lectura sin tocar la memoria principal."
+      ]
+    },
+    {
+      "id": "consejos-para-liberar-espacio-en-tablets-64-gb",
+      "heading": "Cómo sobrevivir con 64 GB si el colegio ya te entregó ese modelo",
+      "level": 2,
+      "paragraphs": [
+        "Si ya compraste o heredaste una tablet de 64 GB para el curso, puedes evitar colapsos aplicando una limpieza de cinco minutos al final de cada trimestre. La mayor parte del espacio invisible se acumula en archivos temporales de WhatsApp/Telegram (si están instalados), vídeos duplicados en la app Fotos y copias de seguridad antiguas dentro de editores de vídeo.",
+        "Activa la opción 'Desinstalar apps no utilizadas' en Ajustes > App Store (mantiene los documentos guardados pero libera el peso del programa), limita las descargas de música o series offline para viajes y vacía la carpeta 'Eliminado' de Fotos y Archivos cada mes."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Sirve una tarjeta microSD para instalar aplicaciones escolares en una tablet Android?",
+      "answer": "En la mayoría de tablets Android modernas (incluidas las Samsung Galaxy Tab), la tarjeta microSD sirve para guardar fotos, vídeos, PDFs y música, pero las aplicaciones y los datos internos del sistema siguen instalándose en la memoria interna. Por eso conviene partir de 128 GB internos aunque haya ranura microSD."
+    },
+    {
+      "question": "¿Cuántos gigas ocupa un curso entero de apuntes en GoodNotes o Notability?",
+      "answer": "Un cuaderno digital con texto manuscrito ocupa muy poco (20–50 MB), pero si el estudiante importa libros completos en PDF de 400 páginas, diapositivas con fotos y grabaciones de audio sincronizadas, un solo curso de Secundaria puede consumir entre 2 y 5 GB de notas."
+    },
+    {
+      "question": "¿Vale la pena comprar el iPad de 10ª generación de 256 GB para el colegio?",
+      "answer": "Si la diferencia de precio respecto al iPad Air M2 de 128 GB es inferior a 60 euros, suele compensar más dar el salto al iPad Air M2 de 128 GB, ya que obtienes mejor pantalla laminada, procesador M2 mucho más longevo y el almacenamiento justo para toda la etapa escolar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-tablets-educativas-para-ninos-y-secundaria",
+    "samsung-galaxy-tab-s9-fe-con-s-pen-colegio-analisis",
+    "apple-ipad-10-generacion-para-estudiantes-analisis",
+    "mejores-ebooks-lectores-electronicos-para-ninos-colegio"
+  ]
+}

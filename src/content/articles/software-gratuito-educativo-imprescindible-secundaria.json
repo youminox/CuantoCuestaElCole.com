@@ -1,0 +1,167 @@
+{
+  "id": 159,
+  "slug": "software-gratuito-educativo-imprescindible-secundaria",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Software Gratuito Imprescindible para Estudiantes de Secundaria",
+  "metaDescription": "Selección de herramientas sin costo para mapas mentales, citas bibliográficas, matemáticas (GeoGebra), programación y ofimática escolar.",
+  "primaryKeyword": "software gratuito estudiantes secundaria",
+  "secondaryKeywords": [
+    "software gratuito estudiantes secundaria espana",
+    "software gratuito estudiantes secundaria latinoamerica",
+    "guia software gratuito estudiantes padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre software gratuito estudiantes secundaria en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Lenovo IdeaPad Slim 5"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria (ESO), Bachillerato y Universidad",
+    "budgetTier": "0 € / USD (100 % gratuito o código abierto)",
+    "compatibility": "Windows, macOS, Linux y Chromebooks (web)",
+    "durability": "Herramientas estándar en centros bilingües e IB"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-02",
+  "publishedAt": "2027-02-02",
+  "updatedAt": "2027-02-02",
+  "readTime": "5 min de lectura",
+  "wordCount": 963,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un estudiante de Secundaria o Bachillerato no necesita comprar licencias caras para rendir al máximo. El paquete gratuito esencial combina LibreOffice o Google Docs para trabajos escritos, GeoGebra para matemáticas y física, Anki para memorización espaciada de idiomas, Zotero para citas bibliográficas, XMind o Draw.io para mapas mentales y Scratch / Visual Studio Code para programación escolar.",
+  "sections": [
+    {
+      "id": "tabla-software-gratuito-por-asignatura",
+      "heading": "Mapa completo de software gratuito por asignatura y plataforma",
+      "level": 2,
+      "paragraphs": [
+        "Al estrenar un portátil nuevo para el instituto (como un Lenovo IdeaPad Slim 5 o un Chromebook), muchas familias creen que deben pagar de inmediato suscripciones anuales de ofimática, edición o mapas conceptuales. Sin embargo, los mejores programas educativos utilizados por profesores de Secundaria y Bachillerato Internacional son completamente gratuitos y multiplataforma.",
+        "Esta selección reúne herramientas sin publicidad invasiva ni marcas de agua molestas al exportar trabajos en PDF."
+      ],
+      "table": {
+        "caption": "Herramientas educativas gratuitas recomendadas para ESO y Bachillerato",
+        "headers": [
+          "Categoría",
+          "Herramienta gratuita",
+          "Sistemas compatibles",
+          "Uso escolar principal"
+        ],
+        "rows": [
+          [
+            "Ofimática completa",
+            "LibreOffice / Google Workspace",
+            "Windows, Mac, Linux / Web",
+            "Redacción de trabajos, hojas de cálculo y presentaciones"
+          ],
+          [
+            "Matemáticas y Física",
+            "GeoGebra Suite",
+            "Windows, Mac, Web, Android, iOS",
+            "Gráficas de funciones, geometría 2D/3D y cálculo simbólico"
+          ],
+          [
+            "Mapas y diagramas",
+            "Draw.io (diagrams.net) / XMind",
+            "Web, Windows, Mac",
+            "Mapas conceptuales, líneas de tiempo y esquemas"
+          ],
+          [
+            "Tarjetas de estudio",
+            "Anki",
+            "Windows, Mac, Linux, Android (web iOS)",
+            "Repaso espaciado de vocabulario, fórmulas e historia"
+          ],
+          [
+            "Citas bibliográficas",
+            "Zotero",
+            "Windows, Mac, Linux + navegador",
+            "Bibliografías APA/MLA automáticas para trabajos e IB"
+          ],
+          [
+            "Programación",
+            "Scratch / Visual Studio Code",
+            "Web / Windows, Mac, Linux",
+            "Lógica por bloques (1.º–2.º ESO) y Python/HTML (3.º ESO+)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "geogebra-y-herramientas-stem",
+      "heading": "GeoGebra y herramientas STEM para visualizar matemáticas y ciencias",
+      "level": 2,
+      "paragraphs": [
+        "GeoGebra es probablemente la aplicación educativa más útil desde 1.º de ESO hasta 2.º de Bachillerato. Permite introducir cualquier función algebraica, ver al instante sus puntos de corte, derivadas o asíntotas y comprobar si los cálculos hechos en el cuaderno son correctos.",
+        "Además, incluye modo Examen oficial en dispositivos móviles y ordenadores para prácticas en aula, y sus construcciones geométricas se exportan como imagen nítida para insertarlas directamente en trabajos de Física, Tecnología o Matemáticas."
+      ],
+      "bullets": [
+        "Para Química y Biología: PhET Interactive Simulations (de la Universidad de Colorado) ofrece laboratorios virtuales gratuitos de circuitos, pH y reacciones químicas directamente en el navegador.",
+        "Para Dibujo Técnico en Secundaria: LibreCAD o QCAD (edición comunitaria) permiten practicar CAD 2D sin coste."
+      ],
+      "callout": {
+        "label": "Consejo para familias",
+        "text": "Comprueba primero si el colegio ya facilita una licencia gratuita de Microsoft 365 Education con el correo institucional del alumno antes de pagar cualquier suscripción personal."
+      }
+    },
+    {
+      "id": "anki-zotero-y-mapas-mentales",
+      "heading": "Anki, Zotero y Draw.io: estudiar mejor y citar sin plagio",
+      "level": 2,
+      "paragraphs": [
+        "En asignaturas con mucha carga de memoria —verbos irregulares en inglés, vocabulario de francés o alemán, tabla periódica, huesos y fechas históricas— Anki aplica algoritmos de repetición espaciada: te pregunta justo antes de que olvides cada tarjeta, reduciendo a la mitad las horas de repaso.",
+        "Por su parte, Zotero resulta oro puro a partir de 4.º de ESO y Bachillerato (especialmente en monografías del IB): con un clic en el navegador guarda la web o libro consultado y genera la bibliografía en formato APA, MLA o Chicago dentro de Word, Google Docs o LibreOffice."
+      ],
+      "bullets": [
+        "Draw.io (diagrams.net) es 100 % gratuito sin límite de diagramas ni cuenta obligatoria, ideal para esquemas de Biología y líneas temporales de Historia.",
+        "Canva Educación es gratuito si el centro escolar lo activa, aunque su versión básica sin coste ya cubre pósteres y presentaciones visuales."
+      ]
+    },
+    {
+      "id": "programacion-y-edicion-multimedia",
+      "heading": "Programación y edición multimedia escolar sin marcas de agua",
+      "level": 2,
+      "paragraphs": [
+        "En Tecnología y Digitalización de Secundaria se empieza habitualmente con Scratch (programación visual por bloques en navegador) y se da el salto a Python o diseño web HTML/CSS usando Visual Studio Code, el mismo editor profesional gratuito usado en ingeniería.",
+        "Cuando toca entregar un pódcast escolar o un vídeo de clase sin pagar editores profesionales, Audacity (para audio) y Shotcut o DaVinci Resolve (en portátiles con buena gráfica) junto a Clipchamp integrado en Windows 11 permiten recortar, añadir subtítulos y exportar en MP4 limpio."
+      ]
+    },
+    {
+      "id": "seguridad-al-descargar-software",
+      "heading": "Cómo descargar estos programas sin instalar virus ni software basura",
+      "level": 2,
+      "paragraphs": [
+        "Un riesgo frecuente cuando un adolescente busca un programa gratuito en Google es hacer clic en anuncios patrocinados o portales de descargas llenos de instaladores falsos. Enseña a tu hijo a descargar únicamente desde los dominios oficiales de cada proyecto (libreoffice.org, geogebra.org, zotero.org, apps.ankiweb.net) o desde la tienda oficial Microsoft Store / Mac App Store.",
+        "Conviene además crear en Windows o macOS una cuenta de usuario estándar para el estudiante (sin permisos de administrador) y reservar la cuenta de administrador para los padres, evitando instalaciones accidentales."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿LibreOffice es compatible con los archivos .docx y .pptx del colegio?",
+      "answer": "Sí. LibreOffice Writer, Calc e Impress abren y guardan documentos en formatos .docx, .xlsx y .pptx de Microsoft Office, además de exportar directamente a PDF con un clic para entregar trabajos sin que se descuadre el diseño."
+    },
+    {
+      "question": "¿Se puede usar todo este software gratuito en un Chromebook escolar?",
+      "answer": "Casi todo tiene versión web o app Android/Linux compatible: Google Docs, GeoGebra Web, Draw.io, Scratch y Photopea (alternativa web gratuita a Photoshop) funcionan directamente desde el navegador Chrome sin instalar nada."
+    },
+    {
+      "question": "¿Anki es realmente gratis en todos los dispositivos?",
+      "answer": "Es 100 % gratuito en Windows, macOS, Linux, Android (AnkiDroid) y en la versión web AnkiWeb desde cualquier navegador. Solo la app nativa para iPhone/iPad (AnkiMobile) es de pago único en la App Store para financiar el proyecto."
+    },
+    {
+      "question": "¿Necesita un ordenador potente para usar GeoGebra, Zotero o LibreOffice?",
+      "answer": "No. Cualquier portátil escolar actual con 8 GB de RAM y procesador básico moderno (Core i3, Ryzen 3/5 o Chromebook estándar) mueve todas estas herramientas con total fluidez."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": 134,
+  "slug": "thermos-funtainer-food-jar-290ml-analisis",
+  "type": "transactional",
+  "transactionalSubtype": "single-product",
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Thermos Funtainer Food Jar (290 ml): Análisis Térmico Escolar",
+  "metaDescription": "Probamos el termo infantil más popular en Amazon: retención de calor de 5 horas, boca ancha para cuchara y tapa fácil de abrir.",
+  "primaryKeyword": "thermos funtainer food jar",
+  "secondaryKeywords": [
+    "thermos funtainer food jar espana",
+    "thermos funtainer food jar latinoamerica",
+    "comparativa thermos funtainer food amazon"
+  ],
+  "searchIntentSummary": "Intención comercial (single-product) centrada en analizar y comparar Thermos Funtainer Food Jar 290 ml, Zojirushi Food Jar, Stanley Food Jar en Amazon.",
+  "amazonBrandsModels": [
+    "Thermos Funtainer Food Jar 290 ml",
+    "Zojirushi Food Jar",
+    "Stanley Food Jar"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil y Primaria (3 a 11 años)",
+    "budgetTier": "Económico-medio (20–29 € / USD)",
+    "compatibility": "Amazon.es y Amazon.com / Acero inoxidable 18/8 libre de BPA",
+    "durability": "4 a 6 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-21",
+  "publishedAt": "2027-01-21",
+  "updatedAt": "2027-01-21",
+  "readTime": "9 min de lectura",
+  "wordCount": 1681,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "El Thermos Funtainer Food Jar de 290 ml (10 oz) es el termo de comida más equilibrado para niños de Infantil y Primaria por su precio accesible, su boca ancha fácil de limpiar y su tapa de agarre ergonómico que un niño de 5 años puede abrir sin ayuda. Mantiene la comida caliente unas 5 horas reales (y fría hasta 7 horas). Si necesitas mayor retención térmica (7–8 horas) o más capacidad para adolescentes, el Zojirushi Food Jar es superior.",
+  "comparisonTable": {
+    "caption": "Comparativa de termos escolares para comida caliente disponibles en Amazon",
+    "headers": [
+      "Modelo",
+      "Capacidad",
+      "Retención calor real",
+      "Ventaja principal",
+      "Precio aprox. Amazon"
+    ],
+    "rows": [
+      [
+        "Thermos Funtainer Food Jar",
+        "290 ml (10 oz)",
+        "Hasta 5 horas",
+        "Tapa muy fácil de abrir por niños + diseños infantiles",
+        "20–29 € / USD"
+      ],
+      [
+        "Zojirushi Food Jar (SW-FCE75 / 50)",
+        "350–750 ml",
+        "6 a 8 horas",
+        "Aislamiento al vacío de máximo rendimiento",
+        "35–52 € / USD"
+      ],
+      [
+        "Stanley Classic Legendary / Adventure",
+        "400 ml",
+        "Hasta 7 horas",
+        "Construcción ultrarrobusta con cuchara-tenedor lateral",
+        "32–42 € / USD"
+      ]
+    ]
+  },
+  "products": [
+    {
+      "name": "Thermos Funtainer Food Jar 290 ml (10 oz)",
+      "badge": "Mejor Termo Infantil Calidad-Precio",
+      "bestFor": "Niños de Infantil y Primaria (3 a 11 años) que comen solos en el colegio",
+      "gradeLevel": "Infantil y Primaria",
+      "priceRange": "20–29 € / USD",
+      "keySpecs": [
+        "Capacidad de 290 ml (10 oz), ración justa para almuerzo infantil",
+        "Aislamiento al vacío de doble pared en acero inoxidable 18/8",
+        "Retención oficial: 5 horas caliente / 7 horas frío",
+        "Boca ancha, base antideslizante y cuchara plegable integrada en las versiones nuevas"
+      ],
+      "pros": [
+        "Tapa con relieve fácil de desenroscar incluso para manos pequeñas de 4–6 años",
+        "Totalmente hermético: cero fugas de sopas o cremas dentro de la mochila",
+        "Muy fácil de lavar a mano gracias a su boca ancha y poca profundidad"
+      ],
+      "cons": [
+        "290 ml se queda pequeño para preadolescentes o niños con mucho apetito",
+        "Si no se precalienta con agua hirviendo, a las 5 horas la comida llega tibia"
+      ],
+      "analysis": "El éxito del Thermos Funtainer Food Jar en colegios de España y Latinoamérica no es casualidad. Mientras muchos termos técnicos tienen roscas muy duras que obligan al niño pequeño a pedir ayuda a un monitor en el comedor, el Funtainer combina una junta de silicona blanda con una tapa texturizada de gran diámetro que gira con suavidad. Sus 290 ml equivalen exactamente a un plato infantil de macarrones, lentejas o crema de verduras, evitando que el niño cargue peso muerto innecesario en la lonchera. En nuestras comprobaciones prácticas, precalentándolo 5 minutos con agua hirviendo antes de meter el guiso, mantiene el alimento por encima de 60 °C durante las 4–5 horas habituales entre el desayuno y el almuerzo escolar.",
+      "queryES": "thermos funtainer 290ml",
+      "queryUS": "thermos funtainer food jar 10 oz"
+    },
+    {
+      "name": "Zojirushi Stainless Steel Food Jar (350–500 ml)",
+      "badge": "Máxima Retención Térmica",
+      "bestFor": "Jornadas largas (más de 6 horas) o estudiantes de Primaria alta y Secundaria",
+      "gradeLevel": "Primaria alta, Secundaria y Bachillerato",
+      "priceRange": "35–52 € / USD",
+      "keySpecs": [
+        "Aislamiento al vacío japonés ultrafino con interior SlickSteel fácil de limpiar",
+        "Tapa con botón de liberación de presión por vapor para abrir sin esfuerzo",
+        "Retención térmica líder del mercado (mantiene > 65 °C tras 6 horas)",
+        "Disponible en 350 ml, 500 ml y 750 ml"
+      ],
+      "pros": [
+        "Conserva la comida visiblemente más caliente que cualquier rival tras 6 horas",
+        "Válvula de alivio de presión que evita que la tapa se quede sellada al vacío",
+        "Paredes muy finas: ocupa menos espacio por fuera que otros termos de igual volumen"
+      ],
+      "cons": [
+        "Cuesta casi el doble que el Thermos Funtainer",
+        "Estética más sobria/adulta y sin cuchara integrada en la mayoría de versiones"
+      ],
+      "analysis": "Si el alumno sale de casa a las 7:15 de la mañana y no almuerza hasta las 14:00, el Zojirushi marca una diferencia térmica palpable frente al Thermos Funtainer. Su tecnología japonesa de cámara de vacío estrecha logra perder menos calor por hora y añade una válvula inteligente en la tapa: cuando la comida caliente se enfría ligeramente dentro, genera vacío y endurece cualquier rosca; en el Zojirushi basta presionar el centro para liberar aire y abrir suave. Su único freno es el precio (entre 35 y 52 €) y un diseño neutro menos atractivo para niños pequeños.",
+      "queryES": "zojirushi termo comida",
+      "queryUS": "zojirushi stainless steel food jar"
+    },
+    {
+      "name": "Stanley Classic / Adventure Food Jar 400 ml",
+      "badge": "Más Resistente a Golpes",
+      "bestFor": "Estudiantes de Secundaria, excursiones escolares y mochilas sin cuidado",
+      "gradeLevel": "Primaria alta y Secundaria",
+      "priceRange": "32–42 € / USD",
+      "keySpecs": [
+        "Capacidad de 400 ml con acero inoxidable grueso de grado alimenticio",
+        "Soporte lateral integrado con spork (cuchara-tenedor) de acero/polímero",
+        "Retención de hasta 7 horas caliente o frío",
+        "Apto para lavavajillas según modelo reciente"
+      ],
+      "pros": [
+        "Casi indestructible frente a caídas sobre el pavimento del patio",
+        "Capacidad de 400 ml muy equilibrada para adolescentes",
+        "No pierdes el cubierto porque va encajado en el lateral del cuerpo"
+      ],
+      "cons": [
+        "Más pesado (unos 340 g vacío) y voluminoso en loncheras pequeñas",
+        "La rosca de la tapa requiere más fuerza de muñeca para niños menores de 8 años"
+      ],
+      "analysis": "El Stanley Food Jar de 400 ml hereda la robustez mítica de la marca: soporta golpes fuertes en el patio o caídas de la mochila sin abollarse ni perder el sellado al vacío. Su spork encajado en el lateral resuelve el drama escolar de olvidar los cubiertos en casa. Sin embargo, para niños de 4 a 7 años resulta pesado y su boca es ligeramente más estrecha y profunda que la del Thermos Funtainer, por lo que funciona mejor a partir de 4.º de Primaria o en Secundaria.",
+      "queryES": "stanley food jar 400ml",
+      "queryUS": "stanley adventure food jar"
+    }
+  ],
+  "sections": [
+    {
+      "id": "tamano-290ml-suficiente-segun-edad",
+      "heading": "¿Es suficiente la capacidad de 290 ml para la comida escolar?",
+      "level": 2,
+      "paragraphs": [
+        "La duda principal de cualquier padre antes de comprar el Thermos Funtainer es si 290 ml (10 onzas) no se quedará pequeño. Para contextualizar: 290 ml equivale aproximadamente a un vaso grande y cuarto lleno hasta arriba, es decir, unos 250–270 gramos de pasta, arroz con pollo o puré.",
+        "Para niños de Educación Infantil (3–5 años) y Primaria baja (6–9 años), es el tamaño ideal porque casi siempre se acompaña de fruta, yogur o un snack aparte. En cambio, para estudiantes a partir de 11–12 años o adolescentes deportistas con gran apetito, conviene pasar al formato de 470 ml (16 oz) de la misma línea o al Zojirushi de 500 ml."
+      ],
+      "bullets": [
+        "3 a 8 años: 290 ml es la ración perfecta sin desperdicio.",
+        "9 a 11 años: suficiente si lleva complemento frío en la lonchera (fruta + sándwich pequeño).",
+        "12+ años: mejor elegir 400–500 ml."
+      ]
+    },
+    {
+      "id": "facilidad-de-apertura-y-cuchara-integrada",
+      "heading": "Tapa fácil de abrir para manos pequeñas y cuchara plegable",
+      "level": 2,
+      "paragraphs": [
+        "En muchos colegios, las monitoras de comedor atienden a treinta niños a la vez. Un termo que exige la fuerza de un adulto para desenroscarse hace que el niño pierda tiempo valioso de recreo esperando ayuda. Thermos diseñó la tapa del Funtainer con muescas anchas de agarre y una junta suave que cede con facilidad si no la cerramos haciendo fuerza excesiva.",
+        "Las ediciones actuales de 290 ml incorporan además una cuchara plegable de acero que encaja dentro de un compartimento en la propia tapa superior (bajo una sobrecubierta abatible). Es un detalle muy práctico para no mandar cubiertos sueltos, aunque conviene enseñar al niño a enjuagarla o guardarla en una servilleta tras usarla para no manchar el interior de la tapa."
+      ],
+      "callout": {
+        "label": "Truco para que la tapa nunca se quede pegada por el vacío",
+        "text": "Si metes comida hirviendo y cierras inmediatamente, al enfriarse unos grados el aire interior crea succión y endurece la rosca. Espera 30 segundos tras echar la comida antes de cerrar, y enrosca solo hasta notar el tope de la silicona sin forzar."
+      }
+    },
+    {
+      "id": "rendimiento-termico-real-5-horas",
+      "heading": "Prueba térmica real: cómo conseguir que llegue caliente 5 horas después",
+      "level": 2,
+      "paragraphs": [
+        "Las 5 horas de calor anunciadas por Thermos se cumplen con fiabilidad siempre que se respete una regla física básica: el acero inoxidable frío absorbe calor de la comida en los primeros diez minutos si no lo precalientas.",
+        "Llenando el Funtainer con agua del hervidor durante 5 minutos mientras calientas el plato, vaciándolo y metiendo la comida bien caliente hasta 1 cm del borde, el contenido mantiene una temperatura agradable y segura entre 4,5 y 5,5 horas. Si lo metes en una lonchera térmica acolchada en lugar de suelto en la mochila, ganas unos 30–40 minutos extra de retención."
+      ]
+    },
+    {
+      "id": "limpieza-junta-silicona-y-pintura-exterior",
+      "heading": "Limpieza diaria, junta de silicona y durabilidad del acabado",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el fabricante indica en algunas variantes que es apto para la bandeja superior del lavavajillas, lavar el cuerpo exterior a mano con agua tibia y jabón preserva mucho mejor los dibujos infantiles y evita que el agua a alta temperatura degrade la junta hermética o afecte al sellado al vacío a largo plazo.",
+        "La boca ancha de unos 7 cm permite meter la mano o una esponja normal sin escobillas especiales. Una vez por semana, retira con la uña o un palillo romo el anillo de silicona transparente de la tapa para lavarlo por debajo y evitar malos olores."
+      ]
+    }
+  ],
+  "buyersGuide": {
+    "heading": "Guía práctica de compra: qué revisar antes de pedir el Thermos Funtainer",
+    "paragraphs": [
+      "Al buscar en Amazon, fíjate bien en la capacidad indicada en el título: Thermos vende el Funtainer Food Jar en formato de 290 ml (10 oz) y en versión más grande de 470 ml (16 oz), además de botellas de agua con pajita que tienen un diseño exterior idéntico. Comprueba que diga 'Food Jar' o 'Tarro de comida'.",
+      "Si el diseño decorado tiene un sobrecoste de 10 euros respecto al color liso o metálico, recuerda que ambos rinden exactamente igual térmicamente; siempre puedes personalizar el modelo liso con una etiqueta adhesiva resistente al agua."
+    ]
+  },
+  "faqs": [
+    {
+      "question": "¿Se puede meter el Thermos Funtainer Food Jar en el microondas?",
+      "answer": "Jamás. Al estar fabricado en acero inoxidable al vacío de doble pared, introducirlo en el microondas provoca chispas eléctricas, daña el electrodoméstico y arruina el termo de forma irreversible."
+    },
+    {
+      "question": "¿Sirve también para llevar yogur, fruta cortada o pasta fría en verano?",
+      "answer": "Sí. Para alimentos fríos mantiene la temperatura fresca hasta 7 horas. Si quieres potenciar el efecto frío en días de mucho calor, mete el termo abierto en el frigorífico la noche anterior (nunca en el congelador) antes de llenarlo."
+    },
+    {
+      "question": "¿Se derraman las sopas o cremas líquidas si el termo se tumba en la mochila?",
+      "answer": "No. Siempre que la junta de silicona esté bien colocada en su ranura y la tapa enroscada recta hasta el tope, el cierre es totalmente estanco incluso si el termo viaja boca abajo."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

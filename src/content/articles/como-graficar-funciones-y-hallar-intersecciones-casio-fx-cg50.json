@@ -1,0 +1,153 @@
+{
+  "id": 111,
+  "slug": "como-graficar-funciones-y-hallar-intersecciones-casio-fx-cg50",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Graficar Funciones y Hallar Raíces en la Casio fx-CG50",
+  "metaDescription": "Atajos clave de G-Solv en la Casio fx-CG50 para encontrar máximos, mínimos, puntos de corte e integrales definidas en segundos durante el examen IB.",
+  "primaryKeyword": "graficar funciones casio fx-cg50",
+  "secondaryKeywords": [
+    "graficar funciones casio fx-cg50 espana",
+    "graficar funciones casio fx-cg50 latinoamerica",
+    "guia graficar funciones casio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre graficar funciones casio fx-cg50 en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-CG50"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Bachillerato Internacional (IB), AP y Universidad",
+    "budgetTier": "Guía práctica de examen",
+    "compatibility": "Casio fx-CG50 / Modo Examen IB",
+    "durability": "Habilidad clave de cálculo"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-01-10",
+  "publishedAt": "2027-01-10",
+  "updatedAt": "2027-01-10",
+  "readTime": "6 min de lectura",
+  "wordCount": 1057,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Para graficar funciones y hallar raíces o intersecciones en la Casio fx-CG50, entra en el menú 5 (Graph), introduce las ecuaciones en Y1 e Y2, pulsa F6 (DRAW) para dibujarlas y presiona F5 (G-Solv). Desde ahí obtendrás al instante raíces (ROOT), máximos (MAX), mínimos (MIN), intersecciones (INTSECT) e integrales definidas.",
+  "sections": [
+    {
+      "id": "introducir-funciones-y-ajustar-ventana-v-window",
+      "heading": "Paso 1: Introducir la función y ajustar la ventana (V-Window) sin perder la curva",
+      "level": 2,
+      "paragraphs": [
+        "El error número uno de los estudiantes en un examen de Bachillerato Internacional (IB) es introducir correctamente la ecuación, pulsar dibujar y encontrarse la pantalla completamente en blanco. Casi nunca es un fallo de la calculadora: simplemente la curva pasa fuera del rango visible en los ejes X e Y.",
+        "Para empezar con buen pie, pulsa la tecla MENU y selecciona el icono 5 (Graph). Escribe tu función en la línea Y1= usando la tecla dedicada [X,θ,T] para la variable independiente y pulsa EXE. Antes o después de pulsar F6 (DRAW), presiona SHIFT + F3 (V-Window) para definir los límites reales del problema (por ejemplo, Xmin: -10, Xmax: 10, o el dominio que indique el enunciado del examen)."
+      ],
+      "bullets": [
+        "Pulsa F3 (STD) dentro de V-Window para volver rápidamente al rango estándar (-10 a 10 en ambos ejes).",
+        "Pulsa F2 (TRIG) dentro de V-Window cuando trabajes con funciones seno, coseno o tangente; ajusta automáticamente el eje X en múltiplos de π o grados según tu configuración.",
+        "Si necesitas cambiar entre radianes y grados, pulsa SHIFT + MENU (SET UP) y baja hasta Angle."
+      ]
+    },
+    {
+      "id": "atajos-g-solv-para-raices-maximos-intersecciones",
+      "heading": "Paso 2: Dominar el menú G-Solv (F5) para resolver en segundos",
+      "level": 2,
+      "paragraphs": [
+        "Una vez que la gráfica aparece nítida en la pantalla a color, casi todo lo que preguntan los exámenes de Matemáticas AA y AI del IB se resuelve desde una única tecla: F5 (G-Solv). No intentes mover el cursor manualmente con Trace para adivinar un punto de corte, porque siempre te dará una aproximación imprecisa.",
+        "Al pulsar F5 (G-Solv) se despliegan en la parte inferior de la pantalla las funciones de cálculo numérico exacto. Si la curva tiene varias raíces o varios máximos visibles, usa las flechas izquierda y derecha del pad circular para saltar de una solución a la siguiente."
+      ],
+      "table": {
+        "caption": "Atajos esenciales del menú G-Solv (F5) en la Casio fx-CG50",
+        "headers": [
+          "Tecla tras pulsar F5",
+          "Función matemática",
+          "Qué calcula exactamente"
+        ],
+        "rows": [
+          [
+            "F1 (ROOT)",
+            "Raíces o ceros",
+            "Puntos donde la función corta el eje X (y = 0)"
+          ],
+          [
+            "F2 (MAX) / F3 (MIN)",
+            "Extremos locales",
+            "Coordenadas exactas (x, y) de máximos y mínimos en pantalla"
+          ],
+          [
+            "F4 (Y-ICEPT)",
+            "Ordenada en el origen",
+            "Punto de corte con el eje Y (cuando x = 0)"
+          ],
+          [
+            "F5 (INTSECT)",
+            "Intersección entre curvas",
+            "Puntos donde Y1 = Y2 (resuelve cualquier ecuación gráficamente)"
+          ],
+          [
+            "F6 > F1 (Y-CAL) / F2 (X-CAL)",
+            "Evaluación directa",
+            "Halla Y dado un valor de X, o halla X dado un valor de Y"
+          ],
+          [
+            "F6 > F3 (∫dx)",
+            "Integral definida",
+            "Calcula y sombrea el área bajo la curva entre dos límites"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "resolver-ecuaciones-complejas-mediante-interseccion",
+      "heading": "Truco de examen: resolver cualquier ecuación usando INTSECT (Y1 e Y2)",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un examen IB presenta una ecuación trascendente imposible de despejar a mano —por ejemplo, e^x = 3x + 2—, el método más rápido y sin errores de signo consiste en escribir el lado izquierdo en Y1= (e^x) y el lado derecho en Y2= (3x + 2).",
+        "Al pulsar F6 (DRAW) verás ambas gráficas en colores distintos (azul y rojo). Luego pulsa F5 (G-Solv) y F5 (INTSECT). La calculadora saltará directamente al primer punto de intersección mostrando sus coordenadas X e Y; si hay más cortes visibles, basta con pulsar la flecha derecha para leer todas las soluciones con precisión completa."
+      ],
+      "callout": {
+        "label": "Cuidado con el zoom y el Modo Examen",
+        "text": "G-Solv solo detecta raíces e intersecciones que estén dentro de la ventana visible en pantalla. Si sabes que falta una solución, aléjate con F2 (Zoom) > F4 (OUT) o amplía Xmax en V-Window. Además, recuerda que estas funciones de G-Solv siguen 100 % operativas con el Modo Examen IB activado."
+      }
+    },
+    {
+      "id": "integrales-definidas-y-areas-entre-curvas",
+      "heading": "Cómo sombrear y calcular integrales definidas y áreas entre dos curvas",
+      "level": 2,
+      "paragraphs": [
+        "En cálculo integral, la fx-CG50 permite visualizar el área que estás integrando para evitar errores de concepto. Dentro de G-Solv (F5), pulsa F6 para pasar a la segunda página de opciones y elige F3 (∫dx). Si solo quieres la integral entre a y b, pulsa F1 (∫dx), escribe el límite inferior directamente con el teclado numérico (pulsa EXE) y luego el límite superior (pulsa EXE).",
+        "Si el problema pide el área encerrada entre dos funciones Y1 e Y2, selecciona F4 (INTSECT) dentro del submenú de integrales: la calculadora buscará automáticamente los puntos de corte inferior y superior, sombreará la región encerrada entre ambas gráficas y mostrará tanto el valor de la integral neta como el área positiva."
+      ]
+    },
+    {
+      "id": "errores-frecuentes-que-cuestan-puntos",
+      "heading": "Tres errores típicos en la fx-CG50 que cuestan puntos en exámenes",
+      "level": 2,
+      "paragraphs": [
+        "El primer despiste clásico es tener seleccionada una desigualdad o un tipo de función distinto en Y1= (por ejemplo, gráfica paramétrica o X= en lugar de Y=): verifica pulsando F3 (TYPE) que estás en modo Y= estándar. El segundo es olvidar cerrar paréntesis en exponentes o denominadores compuestos al escribir fracciones.",
+        "El tercer error es confundir el signo negativo unario [(-)] (debajo del número 3) con el botón de resta [-]. Para escribir -x^2, usa siempre la tecla [(-)] para evitar el mensaje de 'Syntax ERROR' en mitad de la prueba."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El menú G-Solv sigue funcionando cuando activo el Modo Examen del IB?",
+      "answer": "Sí. El Modo Examen de la Casio fx-CG50 desactiva la memoria de programas externos, archivos guardados y ciertas conversiones no permitidas, pero mantiene intactas todas las funciones de graficado y G-Solv necesarias para el Paper 2 y Paper 3."
+    },
+    {
+      "question": "¿Cómo borro una función anterior para que no estorbe en la gráfica?",
+      "answer": "En la pantalla donde escribes Y1, Y2, Y3, sitúate sobre la línea que no quieres usar y pulsa F2 (DEL) y F1 (Yes) para borrarla, o pulsa F1 (SEL) para desactivarla temporalmente sin borrar la fórmula."
+    },
+    {
+      "question": "¿Por qué no me aparece la opción de calcular áreas entre curvas en G-Solv?",
+      "answer": "Debes tener al menos dos funciones activas y dibujadas en pantalla (Y1 y Y2) que se crucen al menos dos veces dentro del rango visible de V-Window; de lo contrario, la calculadora mostrará un aviso de 'Not Found'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": 189,
+  "slug": "que-calculadora-exigen-pruebas-ingreso-universidad-latam",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Qué Calculadoras Permiten en Exámenes Universitarios (PAES, ICFES, UNI)",
+  "metaDescription": "Repaso por las normas de uso de calculadora en exámenes de ingreso y olimpiadas científicas en Perú, Chile, Colombia y México.",
+  "primaryKeyword": "calculadoras permitidas examenes universidad latam",
+  "secondaryKeywords": [
+    "calculadoras permitidas examenes universidad latam espana",
+    "calculadoras permitidas examenes universidad latam latinoamerica",
+    "guia calculadoras permitidas examenes padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre calculadoras permitidas examenes universidad latam en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-82SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Secundaria alta y Preuniversitario",
+    "budgetTier": "Guía normativa LATAM",
+    "compatibility": "Chile, Colombia, Perú y México",
+    "durability": "Ciclo escolar y admisión"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-16",
+  "publishedAt": "2027-02-16",
+  "updatedAt": "2027-02-16",
+  "readTime": "5 min de lectura",
+  "wordCount": 983,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "En las principales pruebas nacionales de ingreso universitario de Latinoamérica —como la PAES en Chile, Saber 11 (ICFES) en Colombia, EXANI-II / UNAM en México o los exámenes ordinarios de la UNI y San Marcos en Perú— está prohibido el uso de cualquier calculadora, incluso científica básica. Sin embargo, dentro de los propios exámenes parciales universitarios, colegios IB y olimpiadas científicas, suelen admitirse calculadoras científicas no programables como la Casio fx-82 o fx-991.",
+  "sections": [
+    {
+      "id": "reglas-pruebas-nacionales-latam",
+      "heading": "Normativa real en PAES (Chile), ICFES (Colombia), UNAM/CENEVAL (México) y Perú",
+      "level": 2,
+      "paragraphs": [
+        "Muchas familias compran una calculadora científica avanzada en el último año de colegio pensando que su hijo podrá usarla el día del examen nacional de admisión a la universidad. En Latinoamérica, a diferencia de Estados Unidos (SAT/ACT) o España (Selectividad), las pruebas estandarizadas masivas de acceso diseñan sus preguntas para resolverse íntegramente a mano con lápiz y papel.",
+        "Llevar una calculadora en la mochila o en el bolsillo durante la PAES, Saber 11 o el examen de admisión de la UNAM, IPN, San Marcos o UNI puede considerarse falta grave y motivo de anulación inmediata de la prueba. Solo existen excepciones puntuales en ciertas pruebas internas de universidades privadas o programas de admisión especial de ingeniería."
+      ],
+      "table": {
+        "caption": "Uso de calculadora en los principales exámenes de admisión en Latinoamérica",
+        "headers": [
+          "País y prueba",
+          "¿Permiten calculadora?",
+          "Qué está permitido llevar",
+          "Observación clave"
+        ],
+        "rows": [
+          [
+            "Chile: PAES (DEMRE)",
+            "No (prohibida)",
+            "Lápiz grafito N.º 2, goma y cédula",
+            "Aplica a Competencia Matemática M1, M2 y Ciencias"
+          ],
+          [
+            "Colombia: Saber 11 (ICFES)",
+            "No (prohibida)",
+            "Lápiz N.º 2, borrador y tajalápiz",
+            "Prohibido cualquier dispositivo electrónico o reloj inteligente"
+          ],
+          [
+            "México: UNAM / IPN / EXANI-II",
+            "No en UNAM/IPN; EXANI-II solo básica en algunos casos",
+            "Lápiz 2 o 2 1/2 y hoja impresa",
+            "EXANI-II en línea incluye calculadora básica en pantalla"
+          ],
+          [
+            "Perú: UNI / UNMSM / PUCP",
+            "No en UNI/UNMSM; PUCP según modalidad",
+            "Lápiz 2B, borrador y carné",
+            "La UNI entrega útiles básicos en el aula y prohíbe calculadoras"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuando-si-necesita-calculadora-en-colegio-y-universidad",
+      "heading": "Cuándo sí conviene comprar una buena calculadora científica o gráfica",
+      "level": 2,
+      "paragraphs": [
+        "Que las pruebas nacionales de ingreso prohíban la calculadora no significa que el estudiante no la necesite durante 10.º, 11.º o 12.º grado. En colegios bilingües con currículo Bachillerato Internacional (IB), programas AP o Cambridge, la calculadora gráfica o científica es obligatoria en clase y en los exámenes oficiales externos.",
+        "Además, en cuanto el estudiante ingresa al primer semestre de Ingeniería, Economía, Medicina o Arquitectura en universidades como la PUCP, Tec de Monterrey, Universidad de los Andes o Pontificia Universidad Católica de Chile, las cátedras de Cálculo, Física y Estadística exigen calculadora científica desde la primera semana."
+      ],
+      "bullets": [
+        "Para colegio regular nacional: una científica básica no programable (como Casio fx-82) cubre todo el currículo.",
+        "Para colegios IB o sistema americano (SAT/ACT/AP): se requiere gráfica aprobada (Casio fx-CG50 o TI-84 Plus CE).",
+        "Para preparación preuniversitaria (PAES, ICFES, UNI): conviene entrenar sin calculadora los últimos seis meses para ganar agilidad mental."
+      ]
+    },
+    {
+      "id": "olimpiadas-cientificas-y-universidades-privadas",
+      "heading": "Olimpiadas de Matemáticas, Física, Química y exámenes de universidades privadas",
+      "level": 2,
+      "paragraphs": [
+        "En olimpiadas nacionales de Matemáticas casi siempre se prohíbe todo tipo de calculadora porque los problemas son de ingenio y demostración. En cambio, en olimpiadas de Física y Química (donde hay constantes con notación científica y logaritmos de pH), las bases suelen autorizar calculadoras científicas no programables sin capacidad gráfica.",
+        "Por su parte, algunas universidades privadas con exámenes de admisión propios —o pruebas de nivelación de matemáticas— permiten modelos científicos sencillos de dos líneas o escritura natural sin memoria alfanumérica ni conectividad Bluetooth."
+      ],
+      "callout": {
+        "label": "Cuidado con los relojes inteligentes",
+        "text": "En todos los exámenes de ingreso universitario en Latinoamérica los smartwatches están tan prohibidos como las calculadoras y los celulares. Es mejor usar un reloj analógico clásico de pulsera el día de la prueba."
+      }
+    },
+    {
+      "id": "como-preparar-calculo-sin-calculadora",
+      "heading": "Cómo evitar la dependencia de la calculadora antes de la prueba de admisión",
+      "level": 2,
+      "paragraphs": [
+        "El choque más duro para alumnos que vienen de colegios privados con mucho uso de tablet y calculadora llega cuando preparan la PAES, el ICFES o el examen de la UNAM: pierden minutos preciosos haciendo multiplicaciones decimales, simplificando fracciones o estimando raíces cuadradas a mano.",
+        "Durante los simulacros en casa, retira la calculadora del escritorio al menos dos trimestres antes del examen oficial. Practicar el cálculo mental aproximado, la simplificación previa de quebrados y las potencias de diez reduce drásticamente los errores tontos bajo presión."
+      ]
+    },
+    {
+      "id": "que-modelo-comprar-para-transicion",
+      "heading": "Qué modelo elegir si el estudiante va a pasar del colegio a Ingeniería o Ciencias",
+      "level": 2,
+      "paragraphs": [
+        "Si buscas una sola compra inteligente para acompañar los últimos años de colegio y los primeros semestres de universidad sin gastar demasiado, una científica no programable moderna como la Casio fx-82SP CW (o la versión latinoamericana fx-82LA CW) o una fx-991LA CW ofrecen el mejor equilibrio.",
+        "La serie 82 es aceptada en prácticamente cualquier parcial universitario donde prohíban calculadoras avanzadas, mientras que la 991 añade matrices, sistemas de ecuaciones y estadística avanzada para carreras técnicas donde permiten científicas completas."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El examen EXANI-II en México permite llevar calculadora propia?",
+      "answer": "Cuando el EXANI-II se aplica en modalidad presencial en papel, por lo general no se permite calculadora científica ni programable (en algunas sedes únicamente básica de 4 operaciones si lo indica el pase de ingreso). En la modalidad desde casa o en línea, la propia plataforma incluye una calculadora básica en pantalla."
+    },
+    {
+      "question": "¿En la PAES de Chile dejan usar calculadora en el examen de Física o Química?",
+      "answer": "No. El DEMRE prohíbe expresamente el uso de cualquier tipo de calculadora en todas las pruebas PAES, incluyendo Competencia Matemática M1, M2 y la prueba electiva de Ciencias."
+    },
+    {
+      "question": "¿Qué diferencia hay entre Casio fx-82SP CW y fx-82LA CW?",
+      "answer": "Son esencialmente la misma calculadora científica: las siglas SP corresponden a la distribución oficial de España (con idiomas cooficiales) y LA a la versión de Latinoamérica en español y portugués."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

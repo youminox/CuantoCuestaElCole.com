@@ -1,0 +1,148 @@
+{
+  "id": 297,
+  "slug": "envases-aptos-microondas-vs-prohibidos-colegios",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Envases Aptos para Microondas en Colegios: Símbolos y Precauciones",
+  "metaDescription": "Cómo leer los códigos de reciclaje (PP #5, Tritan) en fiambreras cuando el colegio permite calentar tupper en el comedor.",
+  "primaryKeyword": "envases aptos microondas colegios",
+  "secondaryKeywords": [
+    "envases aptos microondas colegios espana",
+    "envases aptos microondas colegios latinoamerica",
+    "guia envases aptos microondas padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre envases aptos microondas colegios en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Monbento MB Tresor"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria",
+    "budgetTier": "Económico / Gama media",
+    "compatibility": "Comedores escolares con microondas",
+    "durability": "2 a 5 cursos escolares"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-04-08",
+  "publishedAt": "2027-04-08",
+  "updatedAt": "2027-04-08",
+  "readTime": "5 min de lectura",
+  "wordCount": 975,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Si el comedor del colegio calienta la comida en microondas, busca envases marcados con el código de reciclaje #5 (Polipropileno PP), Tritan o vidrio borosilicato templado (si el centro lo permite), acompañados del símbolo oficial de ondas. Evita calentar plásticos #3 (PVC), #6 (PS), #7 genéricos o acero inoxidable, y retira siempre las juntas de silicona o tapas herméticas antes de pulsar inicio.",
+  "sections": [
+    {
+      "id": "como-leer-simbolos-base-fiambrera",
+      "heading": "Cómo interpretar los símbolos grabados en el fondo de la fiambrera",
+      "level": 2,
+      "paragraphs": [
+        "Cuando un colegio permite llevar comida casera para calentarla al mediodía en el comedor, la responsabilidad de elegir un recipiente seguro recae en la familia. Que un tupper ponga 'Libre de BPA' en la etiqueta comercial no significa automáticamente que soporte temperaturas de microondas sin deformarse o liberar aditivos.",
+        "Dale la vuelta a la lonchera y busca el triángulo de reciclaje con un número en el centro junto a los pictogramas de uso alimentario. El icono internacional de aptitud para microondas muestra tres líneas onduladas horizontales o un pequeño plato dentro de un recuadro con ondas."
+      ],
+      "table": {
+        "caption": "Códigos de materiales en fiambreras escolares y su seguridad en microondas",
+        "headers": [
+          "Material / Código",
+          "¿Apto microondas?",
+          "Uso escolar recomendado"
+        ],
+        "rows": [
+          [
+            "PP (#5 Polipropileno)",
+            "Sí (hasta 110–120 °C)",
+            "El estándar más seguro y ligero para comedor escolar"
+          ],
+          [
+            "Tritan (Copoliéster)",
+            "Sí (resistente al calor)",
+            "Muy duradero y transparente, ideal tipo Monbento"
+          ],
+          [
+            "Acero inoxidable 18/8",
+            "No (prohibido en microondas)",
+            "Solo para termos de comida ya caliente desde casa"
+          ],
+          [
+            "PS (#6 Poliestireno) o PVC (#3)",
+            "No (se deforma y migra)",
+            "Evitar por completo en comida escolar caliente"
+          ],
+          [
+            "Vidrio borosilicato",
+            "Sí (excelente térmica)",
+            "Muchos colegios lo prohíben por riesgo de rotura"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "por-que-los-colegios-prohiben-vidrio-y-acero",
+      "heading": "Por qué muchos centros prohíben el vidrio y qué pasa con el acero",
+      "level": 2,
+      "paragraphs": [
+        "Aunque el vidrio es el material más neutro para calentar guisos o pasta con tomate, la mayoría de colegios de primaria lo prohíben expresamente en su reglamento de comedor. Un descuido en el patio o una mochila que cae al suelo bastan para llenar el comedor de cristales rotos.",
+        "Por su parte, los envases de acero inoxidable han ganado popularidad por su resistencia, pero jamás deben entrar en un microondas escolar convencional: reflejan las microondas, generan chispas y pueden averiar el aparato del centro. Si usas acero inoxidable, que sea en formato termo precalentado desde casa."
+      ],
+      "callout": {
+        "label": "Precaución con las tapas y válvulas de vapor",
+        "text": "Incluso en fiambreras aptas como la Monbento MB Tresor o modelos de PP #5, las tapas con goma de silicona hermética no deben cerrarse al calentar. La presión del vapor puede deformar la tapa o hacer saltar el envase al abrirlo; enseña a tu hijo a dejar la tapa solo apoyada encima o quitarla por completo."
+      }
+    },
+    {
+      "id": "alimentos-que-manchan-y-sobrecalientan",
+      "heading": "Cuidado con salsas grasas, azúcares y tiempos largos de calentamiento",
+      "level": 2,
+      "paragraphs": [
+        "Las ondas del microondas no calientan el plástico PP #5 directamente, sino el agua, las grasas y los azúcares del alimento. Sin embargo, cuando se calienta una salsa boloñesa muy aceitosa o queso fundido durante más de dos minutos seguidos, la grasa supera los 130 grados y provoca pequeñas picaduras blanquecinas en el plástico.",
+        "Esas marcas rugosas en el fondo del tupper indican degradación térmica y facilitan que los olores y pigmentos queden atrapados para siempre. Para evitarlo, basta con usar intervalos cortos de 45 a 60 segundos a potencia media y remover a mitad del tiempo."
+      ],
+      "bullets": [
+        "Renueva cualquier fiambrera plástica que presente grietas, superficie pegajosa o rayaduras profundas de cuchillo.",
+        "En comidas con salsa de tomate o cúrcuma, engrasar ligeramente el interior o usar recipientes oscuros evita manchas permanentes.",
+        "Comprueba si el colegio calienta en bloque o microondas individual para adaptar el tamaño del recipiente."
+      ]
+    },
+    {
+      "id": "bento-de-varios-compartimentos-en-microondas",
+      "heading": "El problema de las cajas bento todo-en-uno frente al microondas",
+      "level": 2,
+      "paragraphs": [
+        "Las loncheras estilo bento con cinco o seis huecos integrados son fantásticas para el recreo frío, pero poco prácticas si el alumno necesita calentar el almuerzo. Si metes toda la bandeja en el microondas, acabarás calentando también las fresas, el yogur o el queso fresco que iban en los compartimentos vecinos.",
+        "Para alumnos que comen de tupper caliente en el colegio, funcionan mucho mejor los sistemas modulares con vasitos interiores extraíbles (como Monbento MB Tresor) o llevar un recipiente principal de PP #5 para el plato caliente y una cajita pequeña aparte para la fruta."
+      ]
+    },
+    {
+      "id": "higiene-y-lavavajillas-escolar",
+      "heading": "Limpieza diaria para conservar las gomas y válvulas en buen estado",
+      "level": 2,
+      "paragraphs": [
+        "El lavado en la bandeja superior del lavavajillas a temperaturas moderadas mantiene higienizados los recipientes de polipropileno y Tritan sin dañarlos. No obstante, las juntas de silicona extraíbles deben retirarse dos veces por semana para limpiar el surco donde se acumula humedad.",
+        "Si notas olor persistente a comida tras lavar el envase, déjalo en remojo nocturno con agua tibia y una cucharada de bicarbonato sódico antes de volver a usarlo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El plástico Tritan es seguro para calentar comida de niños en microondas?",
+      "answer": "Sí, el Tritan es un copoliéster libre de BPA, BPS y ftalatos con alta resistencia térmica. Aun así, debes verificar que el fabricante indique explícitamente el símbolo de microondas en la base y evitar tiempos excesivos con salsas muy grasas."
+    },
+    {
+      "question": "¿Qué hago si el colegio no tiene microondas o no permite que los niños lo usen?",
+      "answer": "En ese caso la mejor alternativa es un termo sólido de acero inoxidable de boca ancha (350 a 500 ml). Si lo precalientas cinco minutos con agua hirviendo antes de meter la comida bien caliente por la mañana, mantendrá el almuerzo a temperatura agradable hasta el mediodía."
+    },
+    {
+      "question": "¿Cada cuánto tiempo conviene cambiar los tuppers plásticos de comedor?",
+      "answer": "Con un uso diario y calentamiento frecuente en microondas, una fiambrera de buena calidad suele durar entre 2 y 3 cursos escolares. Cámbiala antes si notas el plástico opaco, rayado por dentro o con olores que no salen al lavar."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}

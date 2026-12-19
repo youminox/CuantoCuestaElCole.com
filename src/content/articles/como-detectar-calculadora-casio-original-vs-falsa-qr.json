@@ -1,0 +1,149 @@
+{
+  "id": 89,
+  "slug": "como-detectar-calculadora-casio-original-vs-falsa-qr",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "calculadoras-cientificas-y-graficas",
+  "title": "Cómo Saber si una Calculadora Casio Es Original o Falsificada",
+  "metaDescription": "Guía visual de verificación oficial mediante código QR en pantalla, calidad de teclas, holograma y embalaje antes de comprar online.",
+  "primaryKeyword": "como saber si calculadora casio es original",
+  "secondaryKeywords": [
+    "como saber si calculadora casio es original espana",
+    "como saber si calculadora casio es original latinoamerica",
+    "guia como saber calculadora padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre como saber si calculadora casio es original en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Casio fx-991SP CW"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "ESO / Secundaria, Bachillerato y Universidad",
+    "budgetTier": "Guía práctica de compra segura",
+    "compatibility": "Casio ClassWiz CW, ClassWiz X II y serie ES PLUS",
+    "durability": "Verificación en 2 minutos al recibir el paquete"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-31",
+  "publishedAt": "2026-12-31",
+  "updatedAt": "2026-12-31",
+  "readTime": "6 min de lectura",
+  "wordCount": 1134,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "La forma más fiable de comprobar si una calculadora Casio ClassWiz (como la fx-82SP CW, fx-991SP CW o fx-991EX) es original consiste en generar su código QR de autenticidad en pantalla y escanearlo con el móvil para verificar que redirige a la web oficial wes.casio.com. Si el menú no genera QR o apunta a una dirección falsa, es una imitación.",
+  "sections": [
+    {
+      "id": "por-que-hay-tantas-casio-falsificadas-online",
+      "heading": "Por qué abundan las copias de Casio y qué riesgos tienen en examen",
+      "level": 2,
+      "paragraphs": [
+        "Cada septiembre y enero, las calculadoras científicas Casio más solicitadas por los institutos —especialmente las series fx-82, fx-570 y fx-991— sufren una oleada de falsificaciones en marketplaces de terceros. A simple vista, la caja de cartón, el color de las teclas y la serigrafía del modelo imitan casi a la perfección al producto auténtico, logrando engañar a familias que buscan ahorrar cuatro o cinco euros.",
+        "El problema no es solo ético o estético: una calculadora falsificada utiliza placas electrónicas económicas sin control de calidad. En pruebas reales aparecen errores graves en operaciones trigonométricas o estadísticas, pantallas con contraste tan tenue que resultan ilegibles bajo la luz del aula, pilas que se agotan en dos semanas y paneles solares falsos (simples pegatinas oscuras sin célula fotovoltaica conectada)."
+      ],
+      "bullets": [
+        "Teclas que se atascan o registran pulsaciones dobles durante un examen cronometrado.",
+        "Cálculos incorrectos en potencias negativas, notación científica o regresiones estadísticas.",
+        "Ausencia total de garantía oficial ante fallos en los primeros meses del curso."
+      ]
+    },
+    {
+      "id": "prueba-definitiva-codigo-qr-en-pantalla",
+      "heading": "La prueba definitiva: verificación oficial con el código QR en pantalla",
+      "level": 2,
+      "paragraphs": [
+        "Para frenar las imitaciones, Casio integró en toda la familia ClassWiz (tanto la anterior serie X / EX como la actual generación CW) una función de verificación de autenticidad mediante código QR dinámico directamente en la pantalla LCD.",
+        "Para ejecutar esta comprobación nada más abrir la caja, sigue estos pasos exactos según el modelo:"
+      ],
+      "bullets": [
+        "En la serie ClassWiz CW (fx-82SP CW, fx-991SP CW): pulsa el botón HOME, entra en la aplicación 'Calcular' o pulsa SHIFT + [QR] (o accede a Settings > Authenticity / QR según versión regional) para desplegar el código bidimensional en pantalla.",
+        "En la serie ClassWiz anterior (fx-82SP X II, fx-991EX): pulsa SHIFT y luego la tecla OPTN en la pantalla inicial de menú o modo cálculo.",
+        "Escanea el código con la cámara de tu teléfono móvil o con la app oficial Casio ClassPad / CASIO EDU+.",
+        "Comprueba la URL exacta antes de pulsar: debe apuntar exclusivamente al dominio oficial wes.casio.com y mostrar una confirmación verde de producto genuino."
+      ],
+      "callout": {
+        "label": "Señal de alerta inmediata",
+        "text": "Muchas copias recientes sí muestran un código QR en pantalla, pero al escanearlo no abren nada o redirigen a dominios sospechosos parecidos (como casio-check.net o páginas chinas). Verifica letra por letra que el dominio sea wes.casio.com."
+      }
+    },
+    {
+      "id": "senales-fisicas-holograma-teclas-y-panel-solar",
+      "heading": "Cinco señales físicas en la carcasa, el holograma y el panel solar",
+      "level": 2,
+      "paragraphs": [
+        "En modelos clásicos sin pantalla de alta resolución ni función QR (como la veterana fx-82MS o algunas ES PLUS), la inspección física sigue siendo esencial. Una Casio original destaca por la nitidez de la tipografía serigrafiada sobre cada botón y el tacto firme pero suave al pulsar.",
+        "Además, las cajas originales actuales incorporan una etiqueta holográfica tridimensional en el frontal o lateral y un código de barras limpio sin pegatinas superpuestas de importadores dudosos. En los modelos con doble alimentación solar y pila (como fx-85 o fx-991), puedes tapar por completo el panel solar con el dedo: en una máquina genuina el icono del sol en la esquina superior izquierda desaparece al instante y la pantalla mantiene la nitidez usando la pila."
+      ],
+      "table": {
+        "caption": "Comparativa visual rápida entre calculadora Casio original y falsificación",
+        "headers": [
+          "Elemento a revisar",
+          "Casio Original",
+          "Copia / Falsificación habitual"
+        ],
+        "rows": [
+          [
+            "Código QR de pantalla",
+            "Redirige a wes.casio.com con sello válido",
+            "No genera QR, da error o abre web ajena a casio.com"
+          ],
+          [
+            "Panel solar (modelos 85 / 991)",
+            "Reacciona al taparlo con el dedo (cambia icono solar)",
+            "Plástico brillante decorativo sin cables internos"
+          ],
+          [
+            "Contraste LCD y ángulo de visión",
+            "Números negros definidos desde varios ángulos",
+            "Texto grisáceo borroso que desaparece al inclinarla"
+          ],
+          [
+            "Tornillos traseros y tapa deslizante",
+            "Tornillos finos bien enrasados; tapa desliza suave",
+            "Tornillos toscos o desalineados; plástico con rebabas"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "prueba-matematica-rapida-y-pantalla-contraste",
+      "heading": "El test matemático de 10 segundos para detectar placas piratas",
+      "level": 2,
+      "paragraphs": [
+        "Incluso antes de revisar el manual, existe una comprobación matemática muy sencilla que delata a la mayoría de clones baratos porque utilizan procesadores genéricos con distinta jerarquía de cálculo o menor precisión decimal interna.",
+        "Enciende la calculadora en modo cálculo estándar (COMP / Calculate) y teclea operaciones de comprobación como 1 dividido entre 3 multiplicado por 3, o el cálculo trigonométrico clásico sin(30) en grados sexagesimales (asegúrate de ver la 'D' de Degrees arriba). Una Casio original devuelve 0.5 exacto y, al calcular raíces complejas o fracciones en escritura natural, dibuja las líneas de fracción limpias sin cortes de píxeles. Si notas retraso de casi un segundo al mostrar el resultado de una raíz cuadrada sencilla, sospecha de copia."
+      ]
+    },
+    {
+      "id": "donde-comprar-con-seguridad-en-amazon",
+      "heading": "Cómo evitar falsificaciones al comprar en Amazon España o Latinoamérica",
+      "level": 2,
+      "paragraphs": [
+        "El origen de casi todas las falsificaciones en Amazon no está en la plataforma en sí, sino en vendedores externos de marketplace con precios sospechosamente bajos (por ejemplo, una fx-991SP CW o fx-991EX a 14 euros cuando su precio oficial ronda los 30–35 euros).",
+        "Antes de pulsar en comprar, revisa siempre la línea 'Vendido por' y 'Enviado por' debajo del botón del carrito. Prioriza unidades vendidas directamente por Amazon, por Casio Oficial o por papelerías educativas consolidadas con miles de valoraciones verificadas. Si recibes una unidad sospechosa, guarda el embalaje completo y solicita la devolución inmediata por producto no auténtico."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Todas las calculadoras Casio originales tienen código QR?",
+      "answer": "No todas las gamas antiguas. El código QR de autenticidad está presente en toda la familia ClassWiz (series X, EX y las nuevas CW). Los modelos clásicos más básicos como la fx-82MS o las primeras ES PLUS no generan código QR, por lo que en esos casos hay que revisar holograma, calidad de pantalla y vendedor oficial."
+    },
+    {
+      "question": "¿Por qué hay calculadoras Casio fx-991EX muy baratas en internet?",
+      "answer": "La serie fx-991EX fue sustituida oficialmente por la nueva generación fx-991CW / fx-991SP CW. Al haber poco stock original nuevo de la antigua EX, muchos vendedores externos aprovechan la alta demanda estudiantil para colocar copias falsas a mitad de precio. Hoy conviene comprar directamente la serie CW actual."
+    },
+    {
+      "question": "¿Qué hago si el código QR me lleva a una web que no es wes.casio.com?",
+      "answer": "No uses esa calculadora para exámenes oficiales y tramita la devolución inmediatamente en Amazon o la tienda donde la compraste. Si el dominio no pertenece exactamente a casio.com, se trata con toda seguridad de una falsificación sin garantía de precisión matemática."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-calculadoras-cientificas-secundaria-y-bachillerato",
+    "casio-fx-cg50-calculadora-grafica-ib-analisis",
+    "texas-instruments-ti-nspire-cx-ii-t-ib-analisis",
+    "mejores-calculadoras-graficas-aprobadas-bachillerato-internacional-ib"
+  ]
+}

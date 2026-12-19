@@ -1,0 +1,148 @@
+{
+  "id": 73,
+  "slug": "chromebook-funciona-sin-internet-tareas-escolares",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "laptops-y-chromebooks-escolares",
+  "title": "Cómo Usar un Chromebook Sin Internet para Tareas del Colegio",
+  "metaDescription": "Configuración del modo sin conexión en Google Drive, Docs y Classroom para que los estudiantes trabajen sin Wi-Fi en casa o en ruta.",
+  "primaryKeyword": "chromebook sin internet tareas",
+  "secondaryKeywords": [
+    "chromebook sin internet tareas espana",
+    "chromebook sin internet tareas latinoamerica",
+    "guia chromebook internet tareas padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre chromebook sin internet tareas en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "Lenovo IdeaPad Slim 3 Chromebook"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Primaria, Secundaria y Bachillerato",
+    "budgetTier": "Guía de configuración gratuita",
+    "compatibility": "ChromeOS / Google Workspace for Education",
+    "durability": "Válido para cualquier Chromebook vigente"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2026-12-23",
+  "publishedAt": "2026-12-23",
+  "updatedAt": "2026-12-23",
+  "readTime": "5 min de lectura",
+  "wordCount": 973,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un Chromebook sí funciona sin internet para redactar trabajos, preparar presentaciones, leer PDFs y editar hojas de cálculo, siempre que actives previamente el modo sin conexión en Google Drive y marques los archivos clave como disponibles offline. Cuando el alumno vuelva a conectarse al Wi-Fi del colegio o de casa, todos los cambios guardados en la memoria local se sincronizarán automáticamente en la nube.",
+  "sections": [
+    {
+      "id": "mito-chromebook-inutil-sin-wifi",
+      "heading": "Por qué existe el mito de que un Chromebook no sirve sin Wi-Fi",
+      "level": 2,
+      "paragraphs": [
+        "En sus primeras generaciones hace más de diez años, los Chromebooks dependían casi por completo de una conexión permanente porque apenas tenían memoria interna ni aplicaciones locales. Sin embargo, ChromeOS ha evolucionado hacia un sistema híbrido que combina almacenamiento local de 64 o 128 GB con sincronización inteligente en segundo plano.",
+        "El problema habitual en las familias ocurre cuando el estudiante sale de casa o sube al autobús escolar sin haber activado la opción de acceso sin conexión antes de perder el Wi-Fi. Si no se configura previamente en Drive, al intentar abrir un documento en el navegador aparecerá el aviso de error de red."
+      ],
+      "bullets": [
+        "Puedes escribir en Google Docs, editar hojas de cálculo y crear diapositivas sin conexión.",
+        "Los archivos descargados en formato PDF, Word o imágenes en la carpeta 'Descargas' siempre están disponibles sin internet.",
+        "Lo único que requiere Wi-Fi obligatorio es buscar en Google, ver vídeos de YouTube o entregar la tarea en Classroom."
+      ]
+    },
+    {
+      "id": "pasos-activar-modo-sin-conexion-google-drive",
+      "heading": "Cómo activar el modo sin conexión paso a paso en Google Drive",
+      "level": 2,
+      "paragraphs": [
+        "La configuración inicial debe hacerse una sola vez mientras el Chromebook está conectado a la red Wi-Fi de casa o del colegio. Abre el navegador Chrome con la cuenta escolar o personal del estudiante y entra en drive.google.com.",
+        "Pulsa en el icono del engranaje (Configuración) en la esquina superior derecha, entra en 'Configuración' y marca la casilla 'Sin conexión: Crea, abre y edita tus archivos recientes de Documentos, Hojas de cálculo y Presentaciones de Google en este dispositivo sin conexión'."
+      ],
+      "callout": {
+        "label": "Aviso importante en cuentas escolares",
+        "text": "Algunos colegios bloquean el modo sin conexión en ordenadores compartidos del aula, pero lo permiten en Chromebooks personales. Si la casilla aparece en gris, pide al departamento TIC del centro que habilite el acceso offline para la cuenta del alumno."
+      }
+    },
+    {
+      "id": "seleccionar-archivos-especificos-para-la-ruta-o-viaje",
+      "heading": "Cómo guardar trabajos concretos y PDFs de Classroom antes de salir",
+      "level": 2,
+      "paragraphs": [
+        "La opción general sincroniza automáticamente los documentos abiertos recientemente, pero si el estudiante necesita trabajar en un proyecto antiguo o en un temario en PDF que subió el profesor a Google Classroom, conviene asegurarlo manualmente.",
+        "Para ello, haz clic derecho sobre el documento deseado dentro de Google Drive y activa el interruptor 'Disponible sin conexión'. En el caso de archivos PDF o presentaciones adjuntas en Classroom, ábrelas antes de salir de casa y pulsa el icono de descarga para guardarlas en la carpeta local 'Archivos > Descargas' del Chromebook."
+      ]
+    },
+    {
+      "id": "que-aplicaciones-funcionan-offline-y-cuales-no",
+      "heading": "Qué tareas escolares funcionan sin internet y cuáles dependen de red",
+      "level": 2,
+      "paragraphs": [
+        "Además de la suite ofimática de Google, los Chromebooks modernos admiten aplicaciones Android y herramientas nativas de ChromeOS que operan al 100 % en local. Por ejemplo, el visor de PDF nativo de Chrome permite subrayar, añadir notas y rellenar formularios sin Wi-Fi.",
+        "Si el estudiante utiliza editores de texto alternativos como LibreOffice (vía Linux integrado en Chromebooks con 8 GB de RAM) o aplicaciones de dibujo instaladas desde Google Play, podrá trabajar sin interrupciones durante un viaje largo o en zonas rurales con mala cobertura."
+      ],
+      "table": {
+        "caption": "Disponibilidad de herramientas escolares en Chromebook sin conexión Wi-Fi",
+        "headers": [
+          "Herramienta o tarea",
+          "¿Funciona sin internet?",
+          "Requisito previo"
+        ],
+        "rows": [
+          [
+            "Google Docs, Sheets y Slides",
+            "Sí (lectura y edición)",
+            "Activar modo 'Sin conexión' en Drive estando conectado"
+          ],
+          [
+            "Lectura y anotación de PDFs",
+            "Sí",
+            "Descargar el PDF previamente a la carpeta local"
+          ],
+          [
+            "Google Classroom (entregar tarea)",
+            "No",
+            "Requiere Wi-Fi al final para subir el archivo terminado"
+          ],
+          [
+            "Plataformas editoriales (BlinkLearning)",
+            "Parcial",
+            "Descargar los temas del libro dentro de la app antes de salir"
+          ],
+          [
+            "Calculadora, cámara y grabadora",
+            "Sí",
+            "Ninguno (funcionan de forma nativa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cuidado-al-usar-varios-usuarios-o-modo-invitado",
+      "heading": "Precauciones para no perder trabajos hechos sin conexión",
+      "level": 2,
+      "paragraphs": [
+        "Los cambios realizados sin Wi-Fi se almacenan encriptados dentro del perfil de usuario concreto del Chromebook. Por eso es fundamental que el estudiante trabaje siempre en su sesión habitual y nunca en el 'Modo Invitado', ya que el modo invitado borra todos los archivos locales en cuanto se cierra la tapa o se apaga el equipo.",
+        "Tampoco se debe hacer clic en 'Borrar datos de navegación > Datos de aplicaciones alojadas' mientras haya documentos pendientes de sincronizar. Basta con volver a conectarse al Wi-Fi de casa o del colegio y dejar el portátil encendido un par de minutos con la pestaña de Drive abierta para comprobar que aparece el icono de la nube con el tic de guardado."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿Cuántos archivos caben en el modo sin conexión de un Chromebook?",
+      "answer": "Depende del almacenamiento libre del equipo. En un Chromebook escolar estándar de 64 GB, suelen quedar unos 40 GB libres tras el sistema, espacio suficiente para almacenar miles de documentos de texto, presentaciones y cientos de libros en PDF sin problemas."
+    },
+    {
+      "question": "¿Se puede usar Microsoft Word sin internet en un Chromebook?",
+      "answer": "La versión web de Microsoft 365 (Word, Excel) requiere conexión a internet para funcionar. Si el alumno necesita trabajar offline con archivos .docx, la opción más sencilla es abrirlos y editarlos con Google Docs en modo sin conexión o usar aplicaciones compatibles instaladas localmente."
+    },
+    {
+      "question": "¿Qué pasa si dos compañeros editan el mismo trabajo mientras uno está sin conexión?",
+      "answer": "Al recuperar la conexión Wi-Fi, Google Drive fusiona automáticamente los cambios en párrafos distintos. Si ambos modificaron exactamente la misma frase, prevalecerá la sincronización más reciente, pero el estudiante puede recuperar cualquier texto anterior desde el 'Historial de versiones'."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-laptops-y-chromebooks-para-estudiantes-colegio",
+    "lenovo-ideapad-slim-3-chromebook-estudiantes-analisis",
+    "apple-macbook-air-m3-13-bachillerato-analisis",
+    "mejores-portatiles-estudiantes-menos-400-euros-dolares"
+  ]
+}

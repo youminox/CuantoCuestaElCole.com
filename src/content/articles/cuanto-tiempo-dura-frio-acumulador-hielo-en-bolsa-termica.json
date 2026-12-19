@@ -1,0 +1,149 @@
+{
+  "id": 191,
+  "slug": "cuanto-tiempo-dura-frio-acumulador-hielo-en-bolsa-termica",
+  "type": "informational",
+  "transactionalSubtype": null,
+  "cluster": "loncheras-bento-y-termos-escolares",
+  "title": "Cuántas Horas Mantiene el Frío un Acumulador en Bolsa Térmica",
+  "metaDescription": "Prueba práctica según temperatura ambiente (verano vs invierno) y dónde colocar la placa de hielo (arriba vs abajo de la fiambrera).",
+  "primaryKeyword": "cuanto dura frio acumulador lonchera",
+  "secondaryKeywords": [
+    "cuanto dura frio acumulador lonchera espana",
+    "cuanto dura frio acumulador lonchera latinoamerica",
+    "guia cuanto dura frio padres"
+  ],
+  "searchIntentSummary": "Intención informativa práctica para padres sobre cuanto dura frio acumulador lonchera en España y Latinoamérica.",
+  "amazonBrandsModels": [
+    "PackIt Freezable Lunch Bag"
+  ],
+  "schoolSpecBadge": {
+    "stageRecommended": "Infantil, Primaria y Secundaria",
+    "budgetTier": "Seguridad alimentaria",
+    "compatibility": "Loncheras térmicas y fiambreras bento",
+    "durability": "Reutilizable varios cursos"
+  },
+  "seoStatus": "vault",
+  "releaseAt": "2027-02-17",
+  "publishedAt": "2027-02-17",
+  "updatedAt": "2027-02-17",
+  "readTime": "6 min de lectura",
+  "wordCount": 1068,
+  "requiresImage": false,
+  "image": null,
+  "imageAlt": null,
+  "imageWidth": null,
+  "imageHeight": null,
+  "directAnswer": "Un acumulador de frío rígido estándar (200–350 g) mantiene una temperatura segura por debajo de 8 °C dentro de una bolsa térmica escolar entre 4 y 6 horas en primavera/verano (25–30 °C ambiente) y entre 7 y 9 horas en invierno. Para maximizar el rendimiento, coloca la placa de hielo siempre arriba de la fiambrera (el aire frío desciende por convección) o usa una bolsa con gel integrado en las paredes como PackIt.",
+  "sections": [
+    {
+      "id": "duracion-real-segun-temperatura-y-tipo",
+      "heading": "Duración real del frío según el tipo de acumulador y la época del año",
+      "level": 2,
+      "paragraphs": [
+        "La pregunta que se hacen muchos padres cuando el niño come a las 13:30 o 14:00 después de haber salido de casa a las 8:00 de la mañana es si el yogur, el queso fresco o la pechuga de pollo siguen siendo seguros para comer. La respuesta depende directamente de tres variables: la masa térmica del acumulador, la calidad del aislamiento de la lonchera y la temperatura del aula o pasillo donde cuelgan las mochilas.",
+        "Las placas rígidas azules rellenas de gel eutéctico aguantan bastante más que las bolsitas flexibles pequeñas de gel, porque tienen mayor grosor y tardan más en absorber calor. A su vez, las bolsas térmicas que integran gel congelable en todas sus caras —como la PackIt Freezable Lunch Bag— rodean la comida de frío uniforme y superan con holgura a un único acumulador suelto."
+      ],
+      "table": {
+        "caption": "Horas reales por debajo de 8 °C en bolsa térmica escolar estándar",
+        "headers": [
+          "Tipo de acumulador",
+          "Invierno (aula 18–20 °C)",
+          "Verano / Calor (aula 27–32 °C)",
+          "Peso añadido"
+        ],
+        "rows": [
+          [
+            "Bolsita gel flexible pequeña (150 g)",
+            "4–5 horas",
+            "2,5–3,5 horas",
+            "150 g"
+          ],
+          [
+            "Placa rígida fina bentos (250–300 g)",
+            "7–8 horas",
+            "4,5–5,5 horas",
+            "250–300 g"
+          ],
+          [
+            "Dos placas finas (arriba y abajo)",
+            "9–11 horas",
+            "6–7 horas",
+            "500 g"
+          ],
+          [
+            "Bolsa congelable integral (tipo PackIt)",
+            "8–10 horas",
+            "5,5–7 horas",
+            "~450 g (bolsa completa)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "arriba-o-abajo-fisica-del-frio",
+      "heading": "Dónde colocar la placa de hielo: por qué arriba funciona mejor que abajo",
+      "level": 2,
+      "paragraphs": [
+        "Por pura costumbre, casi todo el mundo coloca el acumulador plano en el fondo de la bolsa térmica y apoya la fiambrera encima. Desde el punto de vista físico, ese orden es poco eficiente: el aire frío es más denso y tiende a bajar, mientras que el aire cálido sube hacia la tapa.",
+        "Si pones el acumulador arriba del táper o bento (o en un bolsillo de malla superior de la tapa), el aire enfriado desciende de forma natural rodeando toda la caja de comida. La diferencia práctica entre poner la placa arriba o abajo suele rondar los 2 a 3 grados centígrados más frescos en la comida del mediodía."
+      ],
+      "callout": {
+        "label": "No mezcles termo caliente y placa de hielo",
+        "text": "Si tu hijo lleva un termo con sopa o pasta caliente y un yogur frío, jamás los metas pegados dentro de la misma bolsa térmica: el termo calentará el acumulador y el acumulador enfriará el termo. Lleva un separador o dos compartimentos."
+      }
+    },
+    {
+      "id": "trucos-para-ganar-dos-horas-extra",
+      "heading": "Cuatro trucos sencillos para ganar dos horas extra de frío en verano",
+      "level": 2,
+      "paragraphs": [
+        "En meses de calor o excursiones al aire libre donde la mochila pasa horas al sol, cinco horas pueden quedarse justas si la comida salió a temperatura ambiente de la encimera. El secreto para estirar el frío sin cargar placas pesadas es enfriar la comida y el envase antes de cerrar la bolsa.",
+        "Preparar la fiambrera la noche anterior y dejarla en la nevera a 4 °C hace que el acumulador no tenga que gastar su energía en bajar la temperatura inicial de los alimentos, sino únicamente en mantenerla."
+      ],
+      "bullets": [
+        "Mete la fiambrera ya montada en la nevera por la noche y añade el acumulador justo antes de salir.",
+        "Congela la botella de agua a un tercio y rellénala por la mañana: actúa como segundo acumulador gratuito.",
+        "Llena los huecos vacíos de la bolsa térmica con fruta fresca o servilletas: el aire vacío se calienta más rápido.",
+        "Elige bolsas térmicas con forro interior PEVA reflectante grueso y cremallera bien sellada."
+      ]
+    },
+    {
+      "id": "alimentos-seguros-sin-riesgo",
+      "heading": "Qué alimentos aguantan bien hasta el mediodía y cuáles conviene evitar",
+      "level": 2,
+      "paragraphs": [
+        "Incluso con un buen acumulador, la seguridad alimentaria escolar exige sentido común cuando no hay frigorífico en el colegio. Alimentos como salsas con huevo crudo (mayonesa casera), mariscos, pescados crudos o postres lácteos muy delicados pierden estabilidad si la jornada supera las seis horas con calor intenso.",
+        "Para días largos o excursiones sin sombra, funcionan mucho mejor quesos curados, yogures bebibles congelados parcialmente la noche anterior, fruta entera, frutos secos, embutidos curados, humus o ensaladas de pasta con aliño de aceite de oliva y limón."
+      ]
+    },
+    {
+      "id": "mantenimiento-y-cuando-reemplazar-placas",
+      "heading": "Cuándo cambiar un acumulador de hielo y cómo evitar que sude",
+      "level": 2,
+      "paragraphs": [
+        "Los acumuladores rígidos de polietileno de alta densidad (HDPE) duran varios cursos escolares sin perder capacidad térmica. Solo debes desecharlos si notas grietas en el plástico por donde se filtre el gel azul, o si la tapa termosellada se ha abombado tras una caída.",
+        "Si notas que la placa genera mucha condensación por fuera y moja las servilletas o el pan del bocadillo, envuelve el acumulador en una funda fina de neopreno o en una bolsita de tela absorbente: el frío traspasa igual y la comida llega seca."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "¿El gel de los acumuladores escolares es tóxico si se rompe la bolsa?",
+      "answer": "La mayoría de placas rígidas y bolsas escolares modernas utilizan gel no tóxico a base de agua y celulosa o polímeros seguros, aunque no es apto para ingerir. Si una bolsita flexible se pincha dentro de la lonchera, conviene desechar la comida que haya tenido contacto directo y tirar la placa."
+    },
+    {
+      "question": "¿Cuántas horas antes hay que meter el acumulador en el congelador?",
+      "answer": "Una placa fina de 250 gramos necesita entre 6 y 8 horas a -18 °C para congelarse por completo en su núcleo. Lo más práctico es tener dos juegos: uno en el congelador y otro en rotación, o lavar y secar la placa nada más volver del colegio."
+    },
+    {
+      "question": "¿Una bolsa térmica sin acumulador sirve de algo para mantener el frío?",
+      "answer": "Muy poco. Una bolsa térmica aislada retrasa el intercambio de calor con el exterior, pero si no metes una fuente de frío dentro (placa de hielo o botella congelada), los alimentos fríos alcanzarán temperatura ambiente en menos de dos horas."
+    }
+  ],
+  "relatedSlugs": [
+    "mejores-loncheras-bento-hermeticas-para-ninos",
+    "omiebox-lonchera-bento-con-termo-escolar-analisis",
+    "mejores-termos-para-comida-caliente-escolar",
+    "mejores-botellas-termicas-acero-inoxidable-ninos-colegio"
+  ]
+}
