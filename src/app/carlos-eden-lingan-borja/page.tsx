@@ -7,9 +7,9 @@ export const revalidate = 86400;
 const PAGE_URL = `${SITE_URL}/carlos-eden-lingan-borja/`;
 
 export const metadata: Metadata = {
-  title: `Carlos Eden Lingan Borja (Charlie Lingan) — Propietario de ${SITE_DOMAIN}`,
+  title: `Carlos Eden Lingan Borja (Charlie Lingan) — Titular de ${SITE_DOMAIN}`,
   description:
-    "Conoce la titularidad legal, el propósito editorial, las credenciales empresariales y el contacto oficial de CuantoCuestaElCole.com, proyecto propiedad de Carlos Eden Lingan Borja (Charlie Lingan).",
+    "Declaración de titularidad legal, propósito editorial en presupuestos escolares, trayectoria con You Minox, Venzzio y Proflimsa y contacto oficial de Carlos Eden Lingan Borja en CuantoCuestaElCole.com.",
   alternates: {
     canonical: PAGE_URL,
   },
@@ -18,9 +18,9 @@ export const metadata: Metadata = {
     locale: "es_ES",
     url: PAGE_URL,
     siteName: SITE_DOMAIN,
-    title: `Carlos Eden Lingan Borja — Titular y Director Editorial de ${SITE_DOMAIN}`,
+    title: `Carlos Eden Lingan Borja — Propietario y Director Editorial de ${SITE_DOMAIN}`,
     description:
-      "Declaración de propiedad, transparencia E-E-A-T y contacto oficial de Carlos Eden Lingan Borja (Charlie Lingan) en CuantoCuestaElCole.com.",
+      "Conoce al fundador y responsable legal de CuantoCuestaElCole.com, guía independiente de pensiones de colegios privados, calculadora escolar anual y equipamiento educativo.",
   },
   robots: { index: true, follow: true },
 };
@@ -30,9 +30,9 @@ const profileSchema = {
   "@type": "ProfilePage",
   "@id": PAGE_URL,
   url: PAGE_URL,
-  name: `Carlos Eden Lingan Borja — Titular y Responsable Editorial de ${SITE_DOMAIN}`,
+  name: `Carlos Eden Lingan Borja — Titular y Director Editorial de ${SITE_DOMAIN}`,
   description:
-    "Página oficial de identificación del propietario, trayectoria empresarial y dirección editorial de CuantoCuestaElCole.com.",
+    "Perfil oficial de titularidad legal, dirección editorial y contacto directo de CuantoCuestaElCole.com.",
   mainEntity: {
     "@type": "Person",
     name: "Carlos Eden Lingan Borja",
@@ -40,12 +40,12 @@ const profileSchema = {
     email: "info@charlielingan.com",
     url: "https://charlielingan.com",
     sameAs: ["https://charlielingan.com"],
-    jobTitle: "Fundador, Titular Legal y Director Editorial",
+    jobTitle: "Fundador, Propietario Legal y Director Editorial",
     knowsAbout: [
-      "Planificación del presupuesto escolar familiar",
-      "Comparación de pensiones y matrículas de colegios privados e internacionales",
-      "Selección técnica de equipamiento educativo y tecnología escolar",
-      "Edición digital independiente bajo estándares E-E-A-T",
+      "Comparación de pensiones, matrículas y cuotas de ingreso de colegios privados e internacionales",
+      "Modelado del presupuesto escolar anual para familias en España y Latinoamérica",
+      "Evaluación técnica de calculadoras IB/EBAU, laptops BYOD y equipamiento educativo",
+      "Edición web independiente bajo directrices Google E-E-A-T",
     ],
     affiliation: [
       { "@type": "Organization", name: "You Minox" },
@@ -71,7 +71,7 @@ export default function OwnerProfilePage() {
             <Link href="/" className="hover:text-white">
               Inicio
             </Link>{" "}
-            / <span className="text-[#eb8228]">Titular y Dirección Editorial</span>
+            / <span className="text-[#eb8228]">Titular de {SITE_DOMAIN}</span>
           </nav>
 
           <div className="mx-auto inline-flex h-16 w-16 items-center justify-center rounded-2xl border border-[#eb8228]/40 bg-[#742215] font-display text-2xl font-extrabold text-[#efe3cf] shadow-lg">
@@ -82,16 +82,17 @@ export default function OwnerProfilePage() {
             CARLOS EDEN LINGAN BORJA
           </h1>
           <p className="mt-3 text-lg font-medium text-[#efe3cf] sm:text-xl">
-            Más conocido como <span className="text-[#eb8228]">Charlie Lingan</span> — Fundador,
-            Propietario Legal y Director Editorial de {SITE_DOMAIN}
+            Más conocido como <span className="text-[#eb8228]">Charlie Lingan</span>, creador,
+            titular legal y director editorial de {SITE_DOMAIN}, portal de referencia en pensiones
+            de colegios y presupuesto escolar anual.
           </p>
 
           <div className="mt-7 flex flex-wrap items-center justify-center gap-2.5">
             <span className="rounded-full border border-white/15 bg-white/5 px-4 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#efe3cf]">
-              Google E-E-A-T
+              Estándar Google E-E-A-T
             </span>
             <span className="rounded-full border border-white/15 bg-white/5 px-4 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#efe3cf]">
-              Google AdSense
+              Políticas de Google AdSense
             </span>
             <span className="rounded-full border border-white/15 bg-white/5 px-4 py-1.5 font-mono text-[11px] font-semibold uppercase tracking-wider text-[#efe3cf]">
               Acuerdo Operativo de Amazon Afiliados
@@ -104,36 +105,39 @@ export default function OwnerProfilePage() {
       <div className="wrap max-w-5xl py-12 sm:py-16 space-y-10">
         {/* Block 1: Clear Identity + Real Niche Purpose */}
         <article className="cole-card p-7 sm:p-10">
-          <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#742215]">
-            Identidad Legal y Misión Educativa
-          </p>
+          <div className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#742215]">
+            Titularidad Legal y Propósito Escolar
+          </div>
           <h2 className="mt-2 font-display text-2xl font-extrabold text-[#161311] sm:text-3xl">
-            Transparencia financiera para familias que eligen colegio y equipamiento escolar
+            Quién dirige {SITE_DOMAIN} y por qué ordenamos el gasto escolar familiar
           </h2>
           <div className="prose-cole mt-5">
             <p>
-              <strong>{SITE_DOMAIN}</strong> es un proyecto editorial independiente cuya titularidad
-              legal, operación y dirección de contenidos recaen directamente en{" "}
-              <strong>CARLOS EDEN LINGAN BORJA, más conocido como Charlie Lingan</strong>, con sede
-              en {LEGAL_OWNER.location}. Publicamos esta ficha verificada para que padres de
-              familia, instituciones educativas y plataformas colaboradoras conozcan con exactitud
-              quién responde por cada dato, cálculo y guía de compra del portal.
+              La propiedad íntegra, administración legal y responsabilidad editorial de{" "}
+              <strong>{SITE_DOMAIN}</strong> pertenecen a{" "}
+              <strong>CARLOS EDEN LINGAN BORJA, más conocido como Charlie Lingan</strong>, radicado
+              en {LEGAL_OWNER.location}. Esta página pública formaliza la autoría institucional del
+              sitio en consonancia con las directrices <strong>E-E-A-T de Google</strong>, las
+              políticas para editores de <strong>Google AdSense</strong> y el{" "}
+              <strong>Acuerdo Operativo de Amazon Afiliados</strong>, garantizando trazabilidad
+              absoluta ante familias, centros educativos y lectores hispanohablantes.
             </p>
             <p>
-              Elegir un colegio privado, concertado, bilingüe o internacional en Latinoamérica o
-              España implica una de las decisiones presupuestarias más exigentes de un hogar. Sin
-              embargo, comparar el costo real del año escolar suele ser complicado: la pensión
-              mensual rara vez refleja por sí sola el peso de la cuota de ingreso, la matrícula
-              anual, los seguros, la movilidad, el comedor, los textos oficiales de Cambridge o IB y
-              el equipamiento obligatorio por grado.
+              El proyecto nació al observar una fricción recurrente cada temporada de admisiones en
+              España y Latinoamérica: los tarifarios de colegios privados, concertados, bilingües e
+              internacionales suelen publicarse de forma fragmentada, y la cuota mensual rara vez
+              permite anticipar el desembolso real del año lectivo cuando se suman la cuota de
+              ingreso, la matrícula anual, el comedor, el transporte escolar, los manuales Cambridge
+              o IB y el equipamiento tecnológico solicitado por grado.
             </p>
             <p>
-              {SITE_NAME} existe para ordenar esa información en un solo lugar con datos claros y
-              herramientas útiles: fichas comparativas de colegios, una calculadora anual de siete
-              rubros y análisis honestos de portátiles BYOD, tablets con lápiz óptico, calculadoras
-              aprobadas para exámenes oficiales, mochilas ergonómicas y útiles escolares en Amazon.
-              Nuestro propósito es ayudar a las familias a planificar con tranquilidad, evitar
-              gastos imprevistos y comprar equipamiento duradero sin pagar de más.
+              En {SITE_NAME} reunimos fichas comparativas verificadas de decenas de colegios, una
+              calculadora escolar anual desglosada en siete rubros y análisis técnicos independientes
+              sobre portátiles BYOD, Chromebooks, tablets con lápiz digital, calculadoras aceptadas
+              en exámenes oficiales, mochilas ergonómicas, loncheras térmicas e impresoras EcoTank en
+              Amazon. Así ayudamos a madres y padres a proyectar su presupuesto educativo con cifras
+              realistas y elegir equipamiento duradero que ahorra tiempo y dinero a lo largo del
+              ciclo escolar.
             </p>
           </div>
         </article>
@@ -141,17 +145,18 @@ export default function OwnerProfilePage() {
         {/* Block 2: Asymmetric Split — Business Trajectory (7) + Editorial Compliance (5) */}
         <div className="grid gap-8 lg:grid-cols-12">
           <section className="cole-card p-7 sm:p-8 lg:col-span-7">
-            <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#b85d10]">
-              Trayectoria Empresarial
-            </p>
+            <div className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#b85d10]">
+              Credenciales Empresariales del Fundador
+            </div>
             <h2 className="mt-2 font-display text-2xl font-extrabold text-[#161311]">
-              Respaldo emprendedor y marcas consolidadas
+              Experiencia empresarial detrás de {SITE_DOMAIN}: You Minox, Venzzio y Proflimsa
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#574e48]">
-              Además de dirigir proyectos editoriales enfocados en decisiones prácticas del
-              consumidor, Charlie Lingan es un emprendedor digital y constructor de marcas
-              consolidadas. Su recorrido empresarial integra operación comercial, creación de
-              productos digitales y gestión orientada al largo plazo a través de referencias como:
+              El rigor organizativo que aplicamos al auditar pensiones escolares y listas de útiles
+              se apoya en la carrera de Charlie Lingan como emprendedor digital y constructor de
+              marcas consolidadas. Su recorrido combina creación de negocios en línea, gestión
+              comercial y dirección de operaciones respaldadas por tres marcas clave de su historial
+              empresarial:
             </p>
 
             <div className="mt-6 space-y-3.5">
@@ -159,12 +164,12 @@ export default function OwnerProfilePage() {
                 <div className="flex items-center justify-between gap-3">
                   <h3 className="font-display text-lg font-extrabold text-[#161311]">You Minox</h3>
                   <span className="rounded-full bg-[#fae8cf] px-3 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#742215]">
-                    Proyectos Digitales
+                    Ecosistema Digital
                   </span>
                 </div>
                 <p className="mt-1.5 text-sm text-[#574e48]">
-                  Estructura emprendedora dedicada a idear, lanzar y escalar plataformas web útiles,
-                  calculadoras especializadas y medios temáticos independientes.
+                  Iniciativa enfocada en desarrollar portales informativos, comparadores de costos y
+                  calculadoras prácticas que resuelven consultas cotidianas con arquitectura limpia.
                 </p>
               </div>
 
@@ -172,12 +177,12 @@ export default function OwnerProfilePage() {
                 <div className="flex items-center justify-between gap-3">
                   <h3 className="font-display text-lg font-extrabold text-[#161311]">Venzzio</h3>
                   <span className="rounded-full bg-[#fae8cf] px-3 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#742215]">
-                    Marca Comercial
+                    Construcción de Marca
                   </span>
                 </div>
                 <p className="mt-1.5 text-sm text-[#574e48]">
-                  Marca consolidada dentro de su portafolio emprendedor, orientada a calidad
-                  percibida, confianza del cliente y ejecución comercial disciplinada.
+                  Marca empresarial forjada con visión de largo plazo, atención al detalle en la
+                  propuesta de valor y estándares de confianza frente al cliente final.
                 </p>
               </div>
 
@@ -185,12 +190,12 @@ export default function OwnerProfilePage() {
                 <div className="flex items-center justify-between gap-3">
                   <h3 className="font-display text-lg font-extrabold text-[#161311]">Proflimsa</h3>
                   <span className="rounded-full bg-[#fae8cf] px-3 py-0.5 font-mono text-[10px] font-bold uppercase tracking-wider text-[#742215]">
-                    Trayectoria Corporativa
+                    Gestión Corporativa
                   </span>
                 </div>
                 <p className="mt-1.5 text-sm text-[#574e48]">
-                  Referente empresarial de operación consolidada que respalda el criterio de rigor,
-                  formalidad y cumplimiento aplicado en cada publicación del sitio.
+                  Referencia de actividad empresarial consolidada que refuerza la disciplina
+                  administrativa, la formalidad documental y la seriedad editorial del proyecto.
                 </p>
               </div>
             </div>
@@ -198,38 +203,37 @@ export default function OwnerProfilePage() {
 
           <aside className="cole-card flex flex-col justify-between p-7 sm:p-8 lg:col-span-5">
             <div>
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#742215]">
-                Política de Transparencia
-              </p>
+              <div className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#742215]">
+                Metodología y Financiación
+              </div>
               <h2 className="mt-2 font-display text-2xl font-extrabold text-[#161311]">
-                Criterio Editorial e Independencia
+                Rigor editorial en nuestras fichas de colegios, calculadoras y comparativas escolares
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#574e48]">
-                {SITE_DOMAIN} opera de forma completamente independiente de los centros educativos y
-                fabricantes reseñados. Nuestros ingresos provienen exclusivamente de{" "}
-                <strong>Google AdSense</strong> y del programa de{" "}
-                <strong>Amazon Afiliados</strong> (bajo el Acuerdo Operativo vigente), lo que nos
-                permite ofrecer calculadoras y comparativas gratuitas sin comprometer la
-                imparcialidad de nuestros análisis.
+                Ninguna institución educativa ni fabricante de papelería o tecnología paga para
+                modificar las fichas o evaluaciones publicadas en {SITE_DOMAIN}. El sostenimiento
+                del buscador de colegios y de la calculadora escolar se cubre mediante anuncios
+                contextuales de <strong>Google AdSense</strong> y comisiones del programa de{" "}
+                <strong>Amazon Afiliados</strong>, sin incrementar el precio para las familias.
               </p>
               <ul className="mt-5 space-y-2.5 text-sm text-[#3a332e]">
                 <li className="flex items-start gap-2">
                   <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#742215]" />
-                  <span>Contraste de tarifas escolares con fuentes institucionales públicas.</span>
+                  <span>Verificación periódica de pensiones y matrículas frente a fuentes oficiales.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#742215]" />
-                  <span>Revisión de normativas reales de exámenes (IB, EBAU/PAU, SAT).</span>
+                  <span>Criterios reales de exámenes IB, EBAU/PAU y SAT al evaluar calculadoras.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <span className="mt-1 h-2 w-2 shrink-0 rounded-full bg-[#742215]" />
-                  <span>Cero pagos de colegios o marcas por posicionamiento en rankings.</span>
+                  <span>Independencia editorial total respecto a colegios y marcas reseñadas.</span>
                 </li>
               </ul>
             </div>
 
             <div className="mt-6 border-t border-[#e4ddd1] pt-4 text-xs text-[#574e48]">
-              Consulta también:{" "}
+              Documentación complementaria:{" "}
               <Link href="/sobre-nosotros/" className="font-semibold text-[#742215] underline">
                 Metodología
               </Link>
@@ -250,16 +254,17 @@ export default function OwnerProfilePage() {
         <section className="overflow-hidden rounded-[24px] border border-[#3b1c15] bg-[#1a0c09] text-[#efe3cf] shadow-md">
           <div className="grid divide-y divide-white/10 md:grid-cols-2 md:divide-x md:divide-y-0">
             <div className="p-7 sm:p-9">
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#eb8228]">
-                Contacto Oficial Directo
-              </p>
+              <div className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#eb8228]">
+                Atención a Familias y Colegios
+              </div>
               <h2 className="mt-2 font-display text-2xl font-extrabold text-white">
-                Escríbenos directamente
+                Canal directo para padres de familia, colegios y correcciones en {SITE_DOMAIN}
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#cfc1b1]">
-                Si eres padre de familia, representante de admisiones de un colegio o tienes una
-                sugerencia editorial, actualización de tarifario o consulta comercial, puedes
-                contactar directamente con el propietario y equipo editorial en:
+                Si deseas reportar la actualización anual de una pensión, sugerir la incorporación de
+                un centro educativo a nuestro directorio, plantear una corrección técnica en las
+                guías escolares o enviar una propuesta comercial, escribe al correo oficial del
+                titular:
               </p>
               <div className="mt-5">
                 <a
@@ -272,26 +277,27 @@ export default function OwnerProfilePage() {
             </div>
 
             <div className="bg-[#25100c] p-7 sm:p-9">
-              <p className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#eb8228]">
-                Portal del Fundador
-              </p>
+              <div className="font-mono text-xs font-bold uppercase tracking-[0.14em] text-[#eb8228]">
+                Sitio Institucional del Titular
+              </div>
               <h2 className="mt-2 font-display text-2xl font-extrabold text-white">
-                Más proyectos y perfil profesional
+                Explora la red editorial de Charlie Lingan más allá del presupuesto escolar
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-[#cfc1b1]">
-                Para conocer en profundidad la trayectoria emprendedora, los proyectos web en
-                marcha y la visión editorial de Carlos Eden Lingan Borja, puedes visitar la{" "}
+                Si te interesa conocer la historia emprendedora, el portafolio completo de marcas y
+                otras publicaciones especializadas creadas por Carlos Eden Lingan Borja, visita la{" "}
                 <a
                   href="https://charlielingan.com"
                   className="font-semibold text-white underline decoration-[#eb8228] decoration-2 underline-offset-4 hover:text-[#fae8cf]"
                 >
                   web oficial de Charlie Lingan
                 </a>
-                , donde se centraliza su actividad profesional y su red de publicaciones digitales.
+                , espacio central donde comparte su trayectoria empresarial y sus proyectos
+                digitales vigentes.
               </p>
-              <p className="mt-5 font-mono text-xs text-[#a89684]">
-                Titular: {LEGAL_OWNER.name} · {LEGAL_OWNER.location}
-              </p>
+              <div className="mt-5 font-mono text-xs text-[#a89684]">
+                Responsable legal: {LEGAL_OWNER.name} · {LEGAL_OWNER.location}
+              </div>
             </div>
           </div>
         </section>
