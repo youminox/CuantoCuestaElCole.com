@@ -17,9 +17,10 @@ export default function Footer() {
               Guía independiente en español para padres de familia de España y Latinoamérica: comparador de pensiones de colegios privados, bilingües e internacionales, calculadora escolar anual y análisis reales de equipamiento en Amazon.
             </p>
             <p className="mt-4 font-mono text-[11px] leading-relaxed text-[#a89684]">
-              Titular: {LEGAL_OWNER.name} · {LEGAL_OWNER.location}
-              <br />
-              Contacto: {LEGAL_OWNER.email}
+              Contacto oficial:{" "}
+              <a href="mailto:info@charlielingan.com" className="underline hover:text-white">
+                info@charlielingan.com
+              </a>
             </p>
           </div>
 
@@ -82,6 +83,11 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
+                <Link href="/carlos-eden-lingan-borja/" className="hover:text-white">
+                  Titular y Dirección Editorial
+                </Link>
+              </li>
+              <li>
                 <Link href="/aviso-legal/" className="hover:text-white">
                   Aviso Legal y Contacto
                 </Link>
@@ -95,7 +101,14 @@ export default function Footer() {
             En calidad de Afiliado de Amazon, {SITE_DOMAIN} obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables, sin coste adicional para el usuario. Las tarifas de colegios mostradas tienen carácter orientativo y editorial; consulta siempre el tarifario oficial vigente con el departamento de admisiones de cada institución.
           </p>
           <p className="mt-2">
-            © {new Date().getFullYear()} {SITE_DOMAIN} — {LEGAL_OWNER.name}. Todos los derechos reservados.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. Esta web es Propiedad de{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-[#efe3cf] underline decoration-[#eb8228] underline-offset-4 hover:text-white"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            . Todos los derechos reservados.
           </p>
         </div>
       </div>
