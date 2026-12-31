@@ -13,6 +13,10 @@ interface AmazonButtonProps {
   queryUS: string;
   asinES?: string;
   asinUS?: string;
+  liveUrl?: string | null;
+  region?: AmazonStoreRegion;
+  onRegionChange?: (next: AmazonStoreRegion) => void;
+  showRegionSwitch?: boolean;
   label?: string;
   articleSlug?: string;
   productTitle?: string;
@@ -25,19 +29,38 @@ export default function AmazonButton({
   queryUS,
   asinES,
   asinUS,
-  label = "Ver precio en Amazon",
+  liveUrl,
+  region: controlledRegion,
+  onRegionChange,
+  showRegionSwitch = true,
+  label = "Ver en Amazon",
   articleSlug,
   productTitle,
   cluster,
   compact = false,
 }: AmazonButtonProps) {
-  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
+  const [internalRegion, setInternalRegion] = useState<AmazonStoreRegion>("ES");
 
   useEffect(() => {
-    setRegion(detectUserAmazonRegion());
-  }, []);
+    if (!controlledRegion) {
+      setInternalRegion(detectUserAmazonRegion());
+    }
+  }, [controlledRegion]);
 
-  const href = buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+  const region = controlledRegion ?? internalRegion;
+  const href =
+    region === "ES" && liveUrl
+      ? liveUrl
+      : buildAmazonUrl({ queryES, queryUS, asinES, asinUS }, region);
+
+  const toggleRegion = () => {
+    const next: AmazonStoreRegion = region === "ES" ? "US" : "ES";
+    if (onRegionChange) {
+      onRegionChange(next);
+    } else {
+      setInternalRegion(next);
+    }
+  };
 
   const trackClick = () => {
     try {
@@ -78,14 +101,16 @@ export default function AmazonButton({
         </span>
       </a>
 
-      <button
-        type="button"
-        onClick={() => setRegion((r) => (r === "ES" ? "US" : "ES"))}
-        className="cursor-pointer rounded-lg border border-[#d6cdc0] bg-white px-2.5 py-1.5 font-mono text-[10px] font-semibold text-[#574e48] transition-colors hover:border-[#742215] hover:text-[#742215]"
-        title="Cambiar tienda de Amazon entre España y USA/Latinoamérica"
-      >
-        {region === "ES" ? "🌎 Cambiar a USA/LatAm" : "🇪🇸 Cambiar a España"}
-      </button>
+      {showRegionSwitch && (
+        <button
+          type="button"
+          onClick={toggleRegion}
+          className="cursor-pointer rounded-lg border border-[#d6cdc0] bg-white px-2.5 py-1.5 font-mono text-[10px] font-semibold text-[#574e48] transition-colors hover:border-[#742215] hover:text-[#742215]"
+          title="Cambiar tienda de Amazon entre España y USA/Latinoamérica"
+        >
+          {region === "ES" ? "🌎 Cambiar a USA/LatAm" : "🇪🇸 Cambiar a España"}
+        </button>
+      )}
     </div>
   );
 }

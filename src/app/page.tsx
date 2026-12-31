@@ -4,6 +4,7 @@ import LogiosPhilosophyHero from "@/components/LogiosPhilosophyHero";
 import SchoolCostCalculator from "@/components/SchoolCostCalculator";
 import SchoolFinder from "@/components/SchoolFinder";
 import MethodologyCompareBlock from "@/components/MethodologyCompareBlock";
+import AmazonHomeShowcase from "@/components/AmazonHomeShowcase";
 import AmazonProductCard from "@/components/AmazonProductCard";
 import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
 import {
@@ -185,6 +186,9 @@ export default function HomePage() {
           <SchoolFinder schools={schools} initialLimit={9} />
         </div>
       </section>
+
+      {/* 4B. LIVE AMAZON HOME SHOWCASE (4 STAR SCHOOL EQUIPMENT PRODUCTS) */}
+      <AmazonHomeShowcase />
 
       {/* 5. MANDATORY FEATURED PHOTO COMPARISONS GALLERY (ONLY 20 requiresImage: true .webp < 100 KB) */}
       {photoComparisons.length > 0 && (

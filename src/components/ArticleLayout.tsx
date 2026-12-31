@@ -1,5 +1,5 @@
 import Link from "next/link";
-import AmazonButton from "@/components/AmazonButton";
+import AmazonLiveComparisonBlock from "@/components/AmazonLiveComparisonBlock";
 import AmazonProductCard from "@/components/AmazonProductCard";
 import ReadingProgress from "@/components/ReadingProgress";
 import { FEATURED_AMAZON_CATALOG } from "@/lib/amazon";
@@ -12,7 +12,24 @@ import {
   type ArticleTable,
 } from "@/lib/types";
 
-function DataTable({ table }: { table: ArticleTable }) {
+function DataTable({
+  table,
+  stripAmazonPriceCol = false,
+}: {
+  table: ArticleTable;
+  stripAmazonPriceCol?: boolean;
+}) {
+  const excludedIndices = new Set<number>();
+  if (stripAmazonPriceCol) {
+    table.headers.forEach((h, i) => {
+      if (/^precio\s*(orientativo|aprox|estimado|referencial|en amazon|amazon)?$/i.test(h.trim())) {
+        excludedIndices.add(i);
+      }
+    });
+  }
+  const visibleHeaders = table.headers.filter((_, i) => !excludedIndices.has(i));
+  const visibleRows = table.rows.map((row) => row.filter((_, i) => !excludedIndices.has(i)));
+
   return (
     <div className="my-6 overflow-x-auto rounded-2xl border border-[#e4ddd1] bg-white shadow-sm">
       <table className="w-full border-collapse text-left text-sm">
@@ -23,7 +40,7 @@ function DataTable({ table }: { table: ArticleTable }) {
         )}
         <thead className="bg-[#1a0c09] text-xs uppercase tracking-wider text-[#efe3cf]">
           <tr>
-            {table.headers.map((h) => (
+            {visibleHeaders.map((h) => (
               <th key={h} className="whitespace-nowrap px-4 py-3 font-mono font-bold">
                 {h}
               </th>
@@ -31,7 +48,7 @@ function DataTable({ table }: { table: ArticleTable }) {
           </tr>
         </thead>
         <tbody className="divide-y divide-[#ece5d9]">
-          {table.rows.map((row, ri) => (
+          {visibleRows.map((row, ri) => (
             <tr key={ri} className={ri % 2 === 1 ? "bg-[#fcfaf6]" : "bg-white"}>
               {row.map((cell, ci) => (
                 <td
@@ -332,101 +349,18 @@ export default function ArticleLayout({
           {article.type === "transactional" && article.comparisonTable && (
             <section id="tabla-comparativa" className="scroll-mt-24">
               <h2>Tabla comparativa rápida</h2>
-              <DataTable table={article.comparisonTable} />
+              <DataTable table={article.comparisonTable} stripAmazonPriceCol />
             </section>
           )}
 
-          {/* Transactional Deep Product Cards */}
+          {/* Transactional Deep Product Cards with Amazon Creators API ES Live Data */}
           {article.type === "transactional" && article.products && article.products.length > 0 && (
-            <section id="modelos-analizados" className="scroll-mt-24 space-y-6">
-              <h2>
-                {article.transactionalSubtype === "single-product"
-                  ? "Análisis detallado del modelo y alternativas reales"
-                  : article.transactionalSubtype === "vs-comparison"
-                  ? "Análisis individual de los modelos enfrentados"
-                  : "Análisis profundo de los mejores modelos en Amazon"}
-              </h2>
-
-              {article.products.map((prod, idx) => (
-                <div
-                  key={`${prod.name}-${idx}`}
-                  className="rounded-2xl border border-[#dfd5c5] bg-white p-5 shadow-sm sm:p-6"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="rounded-full bg-[#742215] px-3 py-1 font-mono text-[10px] font-bold uppercase tracking-wider text-[#efe3cf]">
-                      {prod.badge || `#${idx + 1} Recomendado`}
-                    </span>
-                    {prod.priceRange && (
-                      <span className="font-mono text-xs font-bold text-[#742215]">
-                        {prod.priceRange}
-                      </span>
-                    )}
-                  </div>
-
-                  <h3 className="!mt-3 !mb-1 font-display text-xl font-extrabold text-[#161311]">
-                    {prod.name}
-                  </h3>
-                  <p className="!mb-3 text-xs font-semibold text-[#574e48]">
-                    Ideal para: {prod.bestFor}
-                    {prod.gradeLevel ? ` · Nivel: ${prod.gradeLevel}` : ""}
-                  </p>
-
-                  <p className="text-sm leading-relaxed text-[#3a332e]">{prod.analysis}</p>
-
-                  {prod.keySpecs?.length > 0 && (
-                    <div className="my-4 rounded-xl border border-[#ece5d9] bg-[#fcfaf6] p-3.5">
-                      <p className="!mb-2 font-mono text-[10px] font-bold uppercase tracking-wider text-[#574e48]">
-                        Especificaciones clave
-                      </p>
-                      <ul className="grid gap-1.5 text-xs text-[#2c241f] sm:grid-cols-2">
-                        {prod.keySpecs.map((sp) => (
-                          <li key={sp} className="flex items-start gap-1.5">
-                            <span className="text-[#eb8228]">▪</span>
-                            <span>{sp}</span>
-                          </li>
-                        ))}
-                      </ul>
-                    </div>
-                  )}
-
-                  <div className="grid gap-3 sm:grid-cols-2">
-                    <div className="rounded-xl border border-emerald-200 bg-emerald-50/60 p-3.5">
-                      <p className="!mb-1.5 font-mono text-[10px] font-bold uppercase text-emerald-900">
-                        Puntos fuertes
-                      </p>
-                      <ul className="space-y-1 text-xs text-emerald-950">
-                        {(prod.pros || []).map((pro) => (
-                          <li key={pro}>✓ {pro}</li>
-                        ))}
-                      </ul>
-                    </div>
-                    <div className="rounded-xl border border-amber-200 bg-amber-50/60 p-3.5">
-                      <p className="!mb-1.5 font-mono text-[10px] font-bold uppercase text-amber-950">
-                        Puntos a mejorar
-                      </p>
-                      <ul className="space-y-1 text-xs text-amber-950">
-                        {(prod.cons || []).map((con) => (
-                          <li key={con}>• {con}</li>
-                        ))}
-                      </ul>
-                    </div>
-                  </div>
-
-                  <div className="mt-5">
-                    <AmazonButton
-                      queryES={prod.queryES}
-                      queryUS={prod.queryUS}
-                      asinES={prod.asinES}
-                      asinUS={prod.asinUS}
-                      label={`Ver ${prod.name.split("—")[0].trim()} en Amazon`}
-                      articleSlug={article.slug}
-                      productTitle={prod.name}
-                      cluster={article.cluster}
-                    />
-                  </div>
-                </div>
-              ))}
-            </section>
+            <AmazonLiveComparisonBlock
+              products={article.products}
+              articleSlug={article.slug}
+              cluster={article.cluster}
+              transactionalSubtype={article.transactionalSubtype}
+            />
           )}
 
           {/* Main Editorial Sections */}
