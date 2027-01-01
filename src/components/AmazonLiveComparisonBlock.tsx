@@ -386,7 +386,7 @@ export default function AmazonLiveComparisonBlock({
 
                 <div className="mt-4 grid gap-5 sm:grid-cols-12 sm:items-start">
                   {/* Product HD photo in crisp white frame */}
-                  <div className="sm:col-span-4">
+                  <div className="min-w-0 sm:col-span-4">
                     <div className="flex h-48 w-full items-center justify-center overflow-hidden rounded-xl border border-[#e4ddd1] bg-white p-3">
                       {activeImage ? (
                         /* eslint-disable-next-line @next/next/no-img-element */
@@ -412,7 +412,7 @@ export default function AmazonLiveComparisonBlock({
                     </div>
                   </div>
 
-                  <div className="sm:col-span-8">
+                  <div className="min-w-0 sm:col-span-8">
                     <h3 className="!mt-0 !mb-1 font-display text-xl font-extrabold text-[#161311]">
                       {prod.name}
                     </h3>
